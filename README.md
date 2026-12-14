@@ -106,6 +106,14 @@ GitHub Actions runs all of this on every pull request (`.github/workflows/ci.yml
 - A beat right at 0:00 is currently missed by the beat tracker (the bar-1 position is still found).
 - Saved teardowns don't keep the audio. Re-upload the song for listening tools and the lined-up WAV.
 
+## License
+
+Teardown's own code is under the [MIT License](LICENSE). These files come from others and keep their own licences:
+
+- Basic Pitch model, by Spotify: [Apache-2.0](app/public/models/basic-pitch/LICENSE)
+- Absans font, by Collletttivo: [SIL OFL 1.1](app/src/lib/design/fonts/Absans-LICENSE.txt)
+- Necto Mono font, by Collletttivo: [SIL OFL 1.1](app/src/lib/design/fonts/NectoMono-LICENSE.txt)
+
 ## Credits
 
 Built by Ethan Goodwin with Claude (Anthropic).
