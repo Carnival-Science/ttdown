@@ -252,6 +252,11 @@ jobs:
         env:
           TT_BROWSER: ${{ matrix.browser }}
 
+      - name: "Experiment: levels measured by Linda's WebAssembly in ${{ matrix.browser }} (bench build; docs/LINDA_LEVELS.md)"
+        run: npm --prefix app run build:bench && node tests/run-app-tests.js app-linda.test.js
+        env:
+          TT_BROWSER: ${{ matrix.browser }}
+
       - name: Upload the journey's downloads
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4

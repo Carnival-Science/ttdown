@@ -26,6 +26,7 @@ const TESTS = [
   "app-notes-responsive.test.js", // the page stays usable while the note model runs (worker, forced CPU backend)
   "app-basic-pitch.test.js",    // the note model (Basic Pitch) in the app: opt-in in the bench build, status, notes, roll labels, MIDI, saved data, fallback
   "app-delete-saved.test.js",   // delete one / clear all saved teardowns: confirmed, removed from storage, gone after a reload
+  "app-linda.test.js",          // EXPERIMENT (docs/LINDA_LEVELS.md): level, crest, width and balance measured by Linda: off by default, what it changes, its fallback
   "app-product.test.js",        // what v1 is and is not: labels, timeline, volume, no removed features, nothing leaves the browser
 ];
 (async () => {

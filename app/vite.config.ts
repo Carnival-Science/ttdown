@@ -20,7 +20,9 @@ const SHARED = {
   timingStore: path.join(REPO, "src", "timing-store.js"), // saved-teardown timing contract (docs/PERSISTENCE.md)
   engine: path.join(REPO, "src", "engine.js"),           // the analysis engine (exports a factory: createEngine({ TimeMap }))
   domain: path.join(REPO, "src", "domain.js"),           // plans, ideas, notes, exports, compare, curriculum (factory: createDomain)
+  lindaLevels: path.join(REPO, "src", "linda-levels.js"), // EXPERIMENT: level measurements by Linda (docs/LINDA_LEVELS.md)
 };
+const LINDA = path.join(REPO, "src", "linda"); // Linda itself: an ES module and its WebAssembly, third-party (SOURCE.txt)
 const SHARED_FILES = new Set(Object.values(SHARED));
 
 const sha256 = (file: string) => createHash("sha256").update(readFileSync(file)).digest("hex");
@@ -60,13 +62,13 @@ export default defineConfig(({ mode }) => {
   return {
     base: "./",
     plugins: [canonicalSharedModules(), svelte()],
-    resolve: { alias: { $timemap: SHARED.timemap, $timingstore: SHARED.timingStore, $engine: SHARED.engine, $domain: SHARED.domain } },
+    resolve: { alias: { $timemap: SHARED.timemap, $timingstore: SHARED.timingStore, $engine: SHARED.engine, $domain: SHARED.domain, $lindalevels: SHARED.lindaLevels, $linda: path.join(LINDA, "linda_wasm.js") } },
     define: {
       __BUILD_INFO__: JSON.stringify(build),
       __TEST_HOOKS__: JSON.stringify(mode === "bench"),
     },
     build: { outDir: `dist/${mode}`, emptyOutDir: true, sourcemap: false, target: "es2022" },
-    server: { host: "127.0.0.1", port: 5174, strictPort: true, fs: { strict: true, allow: [APP, ...SHARED_FILES] } },
+    server: { host: "127.0.0.1", port: 5174, strictPort: true, fs: { strict: true, allow: [APP, LINDA, ...SHARED_FILES] } },
     preview: { host: "127.0.0.1", port: 4174, strictPort: true },
   };
 });
