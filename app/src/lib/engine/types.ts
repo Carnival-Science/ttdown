@@ -19,11 +19,11 @@ export interface TimingCorrection {
   recomputed?: boolean;
 }
 
-/** EXPERIMENT (docs/LINDA_LEVELS.md): what Linda measured next to the engine's own values. Attached to a result as a non-enumerable
- *  `linda`, so it is never saved or exported. */
-export type LindaComparison = { engine: Pick<AnalysisResult, "width" | "loudRms" | "crest" | "balance" | "peakDb"> } & (
+/** EXPERIMENT (docs/LINDA_LEVELS.md): what Linda measured, beside the engine's values in the result, never in their place. Attached to a
+ *  result as a non-enumerable `linda`, so it is never saved, exported or compared. */
+export type LindaComparison =
   | { version: string; linda: import("./linda-levels-module").LindaLevels; loadMs: number; measureMs: number; wasmBytes: number; error?: undefined }
-  | { error: string });
+  | { error: string };
 
 export interface AnalysisResult {
   title: string;

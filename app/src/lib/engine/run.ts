@@ -39,7 +39,7 @@ export function analyzeDecodedOffThread(ab: AudioBuffer, onProg: Progress, signa
         if (m.grid) Object.defineProperty(r, "grid", { value: m.grid, enumerable: false, configurable: true });
         if (m.linda) { // like grid and __buf: never saved or exported
           Object.defineProperty(r, "linda", { value: m.linda, enumerable: false, configurable: true });
-          if (m.linda.error) console.warn("Linda could not measure this track, so the engine's measurements are used:", m.linda.error);
+          if (m.linda.error) console.warn("Linda could not measure this track; the teardown is not affected:", m.linda.error);
         }
         Object.defineProperty(r, "__buf", { value: ab, enumerable: false, configurable: true });
         resolve(r);

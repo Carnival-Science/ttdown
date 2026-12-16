@@ -14,6 +14,9 @@
   const { fmtT, BANDS, applyKey } = domain as any;
   const NAMES = engine.NAMES as string[];
   const a = $derived(teardown.result as any);
+  // EXPERIMENT (docs/LINDA_LEVELS.md): there only after an analysis with ?linda=1. Shown beside the engine's values, never in their place.
+  const lm = $derived(a.linda?.linda as any);
+  const measured = (v: number | null, unit = "") => v === null ? "no answer" : v + unit;
   const G = $derived(gridOf(a) as any);
   const tempo = $derived.by(() => { try { return G.map.tempo(); } catch { return null; } });
   const fixes = $derived((a.timingCorrections || []) as any[]);
@@ -118,6 +121,19 @@
         {/each}
       </div>
     </div>
+    {#if lm}
+      <div class="finding" data-finding="linda">
+        <div class="fhead"><h3>Experiment: Linda's measurements</h3><Basis kind="measured" /></div>
+        <p class="small">A second way of measuring, for comparison only. Not saved or exported: the teardown uses the values above.</p>
+        <dl class="facts mono">
+          <dt>Loud-part level</dt><dd>{measured(lm.loudRms, " dBFS")}</dd>
+          <dt>Peak</dt><dd>{measured(lm.peakDb, " dBFS")}</dd>
+          <dt>Crest factor</dt><dd>{measured(lm.crest, " dB")}</dd>
+          <dt>Stereo width</dt><dd>{measured(lm.width)}</dd>
+          {#each lm.balance || [] as v, i (i)}<dt>{BANDS[i]}</dt><dd>{v}%</dd>{/each}
+        </dl>
+      </div>
+    {/if}
   </details>
 </div>
 

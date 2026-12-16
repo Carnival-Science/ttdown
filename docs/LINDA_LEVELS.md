@@ -6,11 +6,11 @@
 
 ## What it replaces, and what it does not
 
-With the experiment on, the worker runs `src/engine.js` as always, then measures the same samples with Linda and puts four values in the result: `loudRms`, `crest`, `width` and `balance`. Tempo, beats, key, chords, drums, sections and notes are the engine's, and are identical with it on or off (`tests/app-linda.test.js`).
+It replaces nothing. With the experiment on, the worker runs `src/engine.js` as always, then measures the same samples with Linda and returns its values **beside** the result. The findings show them in their own block, "Experiment: Linda's measurements". The result itself, and so everything saved, exported or compared, is identical with it on or off (`tests/app-linda.test.js`). Linda's values are gone once the page is reloaded.
 
-**`peakDb` stays the engine's on purpose.** A saved teardown recognises re-attached audio by it, within 0.3 dB, and `attachAudio` measures the file the engine's way. Linda's peak differs by up to 1.1 dB on the real tracks below, so using it would refuse people's own files. Replacing it needs a separate field for the fingerprint first.
+**Why they are not put in the result.** A saved teardown is compared later, on the legacy page, with a file that the engine measures, and nothing in the record says which method made its numbers. An earlier version of this experiment wrote Linda's values into the result: a wide stereo file compared with its own saved teardown then scored 92 % and was called 6.6 dB quieter. The same test now scores 100 % with the experiment on or off.
 
-If Linda cannot load or fails, the engine's values stay and the console says why.
+If Linda cannot load or fails, the console says why and nothing else changes.
 
 `src/linda-levels.js` holds what belongs to this app: regions are bars of the engine's tempo, "the loud part" is the loudest 30 % of 8-bar blocks (4-bar in short songs), and the bands are the engine's. Linda only measures regions.
 
@@ -67,9 +67,9 @@ node tests/run-app-tests.js app-linda.test.js         # the app; TT_BROWSER=fire
 
 ## Before it could become the default
 
-1. **Retune what reads these numbers.** `src/domain.js` compares them with fixed limits (crest below 9 dB, width above 0.45, the `REF` balance). Those were set on the engine's values, so with the same limits some songs would be described differently. Not checked.
-2. **Old and new teardowns would not compare.** A saved teardown keeps the numbers it was made with, and nothing records which method made them.
-3. **Give the fingerprint its own field**, then use Linda's peak too.
+1. **Record the measurement method in saved teardowns** (a version field), and give no score or advice across methods until they are made comparable. Teardowns saved before a switch keep the engine's numbers.
+2. **Retune what reads these numbers.** `src/domain.js` compares them with fixed limits (crest below 9 dB, width above 0.45, the `REF` balance). Those were set on the engine's values, so with the same limits some songs would be described differently. Not checked.
+3. **Give the fingerprint its own field**, then use Linda's peak too. A saved teardown recognises re-attached audio by `peakDb`, within 0.3 dB, measured the engine's way; Linda's peak differs by up to 1.1 dB on the real tracks above.
 4. **Remove the engine's copy** of these measurements, so the work is not done twice. Sections use the engine's band energies, so that part has to be measured again against the benchmark.
 5. **Mobile is untested.** So is any browser without WebAssembly, where the engine's values would stay.
 
