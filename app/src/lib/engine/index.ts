@@ -15,9 +15,9 @@ export function gridOf(r: AnalysisResult | null | undefined): TrackedGrid | unde
 export function bufferOf(r: AnalysisResult | null | undefined): AudioBuffer | undefined {
   return r ? (Object.getOwnPropertyDescriptor(r, "__buf")?.value as AudioBuffer | undefined) : undefined;
 }
-/** A copy of `r` with its enumerable fields and the SAME non-enumerable grid/__buf (for replacement-style updates). */
+/** A copy of `r` with its enumerable fields and the SAME non-enumerable grid/__buf/linda (for replacement-style updates). */
 export function withHidden<T extends AnalysisResult>(from: AnalysisResult, next: T): T {
-  for (const k of ["grid", "__buf"] as const) {
+  for (const k of ["grid", "__buf", "linda"] as const) {
     const d = Object.getOwnPropertyDescriptor(from, k);
     if (d) Object.defineProperty(next, k, { value: d.value, enumerable: false, configurable: true });
   }

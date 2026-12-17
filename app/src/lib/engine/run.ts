@@ -9,6 +9,8 @@ import type { AnalysisResult } from "./types";
 import type { Forced } from "./engine-module";
 
 type Progress = (pct: number, msg: string) => void;
+/** EXPERIMENT: ?linda=1 in the address has the worker measure the sound with Linda (docs/LINDA_LEVELS.md). Off unless asked for. */
+const LINDA = typeof location !== "undefined" && new URLSearchParams(location.search).get("linda") === "1";
 let base = { checkpoints: 0, aborted: 0 };
 
 function workerFor(): Worker | null {
@@ -35,6 +37,10 @@ export function analyzeDecodedOffThread(ab: AudioBuffer, onProg: Progress, signa
       if (m.type === "done") {
         const r = m.result as AnalysisResult;
         if (m.grid) Object.defineProperty(r, "grid", { value: m.grid, enumerable: false, configurable: true });
+        if (m.linda) { // like grid and __buf: never saved or exported
+          Object.defineProperty(r, "linda", { value: m.linda, enumerable: false, configurable: true });
+          if (m.linda.error) console.warn("Linda could not measure this track; the teardown is not affected:", m.linda.error);
+        }
         Object.defineProperty(r, "__buf", { value: ab, enumerable: false, configurable: true });
         resolve(r);
       } else reject(m.limit ? new engine.InputLimitError(m.message) : Object.assign(new Error(m.message), { name: m.name }));
@@ -42,7 +48,7 @@ export function analyzeDecodedOffThread(ab: AudioBuffer, onProg: Progress, signa
     // the worker's script could not load or run (not an analysis error: those arrive as messages): analyse on the page instead
     w.onerror = (e: ErrorEvent) => { e.preventDefault(); end(); if (signal?.aborted) return; if (!started) onPage().then(resolve, reject); else reject(new Error(e.message || "the analysis worker failed")); };
     const L = ab.getChannelData(0).slice(), R = ab.numberOfChannels > 1 ? ab.getChannelData(1).slice() : null;
-    w.postMessage({ L, R, sampleRate: ab.sampleRate, duration: ab.duration, forced: forced ? { ...forced } : undefined }, R ? [L.buffer, R.buffer] : [L.buffer]);
+    w.postMessage({ L, R, sampleRate: ab.sampleRate, duration: ab.duration, forced: forced ? { ...forced } : undefined, linda: LINDA }, R ? [L.buffer, R.buffer] : [L.buffer]);
   });
 }
 
