@@ -1,0 +1,8095 @@
+{
+ "kind": "seventh-bench",
+ "version": 1,
+ "date": "2026-12-19T21:06:48.845Z",
+ "commit": "7e268b3cf4835a8080424be3058c09594c2c4aa7",
+ "srcModified": false,
+ "baseline": "main@2c6a509",
+ "baselineDomainSha256": "6f5cd942fc6ae7c75dcbf5b6a7f6014729a8853e2301d104926c6ee0bed33d9b",
+ "domainSha256": "bc42434f15bdc261efec9b223724c1e9012c3e825f4782f181d756328de31d8c",
+ "sets": [
+  {
+   "manifest": "test-songs/seventh-fixtures/manifest-dev.json",
+   "manifestSha256": "2968f455ddc2beeab7086138ca9ded3cbb8aab96117e34d39d0f47ff903871ca",
+   "name": "seventh-fixtures-dev",
+   "tracks": [
+    {
+     "id": "dev_ii_V_I",
+     "split": "dev",
+     "tags": {
+      "style": "close",
+      "inversion": 0,
+      "bass": "808",
+      "drums": true,
+      "melody": "none",
+      "shape": "ii7 V7 Imaj7 vi7, one per bar"
+     },
+     "readings": {
+      "audio": {
+       "method": "chords-v2",
+       "score": {
+        "frames": 3200,
+        "root": 0.9984375,
+        "majmin": 0.9984375,
+        "sevenths": 0,
+        "seventhFrames": 3200,
+        "seventhRecall": 0,
+        "triadFrames": 0,
+        "falseSeventh": null,
+        "triadOnTriads": null,
+        "counts": {
+         "root": 3195,
+         "majmin": 3195,
+         "sevenths": 0,
+         "rec7": 0,
+         "false7": 0,
+         "tri3": 0
+        },
+        "changes": {
+         "ref": 15,
+         "est": 15,
+         "hit": 15,
+         "P": 1,
+         "R": 1,
+         "F": 1,
+         "perBar": 0.9375
+        },
+        "confusion": {
+         "min7>min": 1596,
+         "min7>maj": 3,
+         "7>maj": 800,
+         "maj7>maj": 800,
+         "min7>N": 1
+        }
+       },
+       "regions": [
+        {
+         "t0": 0,
+         "t1": 1.994,
+         "bar": 0,
+         "beat": 0,
+         "endBar": 1,
+         "endBeat": 0,
+         "c": "Dm"
+        },
+        {
+         "t0": 1.994,
+         "t1": 4.003,
+         "bar": 1,
+         "beat": 0,
+         "endBar": 2,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 4.003,
+         "t1": 6,
+         "bar": 2,
+         "beat": 0,
+         "endBar": 3,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 6,
+         "t1": 7.996,
+         "bar": 3,
+         "beat": 0,
+         "endBar": 4,
+         "endBeat": 0,
+         "c": "Am"
+        },
+        {
+         "t0": 7.996,
+         "t1": 9.993,
+         "bar": 4,
+         "beat": 0,
+         "endBar": 5,
+         "endBeat": 0,
+         "c": "Dm"
+        },
+        {
+         "t0": 9.993,
+         "t1": 12.002,
+         "bar": 5,
+         "beat": 0,
+         "endBar": 6,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 12.002,
+         "t1": 13.999,
+         "bar": 6,
+         "beat": 0,
+         "endBar": 7,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 13.999,
+         "t1": 15.996,
+         "bar": 7,
+         "beat": 0,
+         "endBar": 8,
+         "endBeat": 0,
+         "c": "Am"
+        },
+        {
+         "t0": 15.996,
+         "t1": 17.993,
+         "bar": 8,
+         "beat": 0,
+         "endBar": 9,
+         "endBeat": 0,
+         "c": "Dm"
+        },
+        {
+         "t0": 17.993,
+         "t1": 20.001,
+         "bar": 9,
+         "beat": 0,
+         "endBar": 10,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 20.001,
+         "t1": 21.998,
+         "bar": 10,
+         "beat": 0,
+         "endBar": 11,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 21.998,
+         "t1": 23.995,
+         "bar": 11,
+         "beat": 0,
+         "endBar": 12,
+         "endBeat": 0,
+         "c": "Am"
+        },
+        {
+         "t0": 23.995,
+         "t1": 26.003,
+         "bar": 12,
+         "beat": 0,
+         "endBar": 13,
+         "endBeat": 0,
+         "c": "Dm"
+        },
+        {
+         "t0": 26.003,
+         "t1": 28,
+         "bar": 13,
+         "beat": 0,
+         "endBar": 14,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 28,
+         "t1": 29.997,
+         "bar": 14,
+         "beat": 0,
+         "endBar": 15,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 29.997,
+         "t1": 31.994,
+         "bar": 15,
+         "beat": 0,
+         "endBar": 16,
+         "endBeat": 0,
+         "c": "Am"
+        }
+       ]
+      },
+      "bp": {
+       "method": "chords-from-notes-v2",
+       "score": {
+        "frames": 3200,
+        "root": 0.9984375,
+        "majmin": 0.9984375,
+        "sevenths": 0.9984375,
+        "seventhFrames": 3200,
+        "seventhRecall": 0.9984375,
+        "triadFrames": 0,
+        "falseSeventh": null,
+        "triadOnTriads": null,
+        "counts": {
+         "root": 3195,
+         "majmin": 3195,
+         "sevenths": 3195,
+         "rec7": 3195,
+         "false7": 0,
+         "tri3": 0
+        },
+        "changes": {
+         "ref": 15,
+         "est": 15,
+         "hit": 15,
+         "P": 1,
+         "R": 1,
+         "F": 1,
+         "perBar": 0.9375
+        },
+        "confusion": {
+         "min7>min7": 1596,
+         "min7>7": 3,
+         "7>7": 800,
+         "maj7>maj7": 800,
+         "min7>N": 1
+        }
+       },
+       "regions": [
+        {
+         "t0": 0,
+         "t1": 1.994,
+         "bar": 0,
+         "beat": 0,
+         "endBar": 1,
+         "endBeat": 0,
+         "c": "Dm7"
+        },
+        {
+         "t0": 1.994,
+         "t1": 4.003,
+         "bar": 1,
+         "beat": 0,
+         "endBar": 2,
+         "endBeat": 0,
+         "c": "G7"
+        },
+        {
+         "t0": 4.003,
+         "t1": 6,
+         "bar": 2,
+         "beat": 0,
+         "endBar": 3,
+         "endBeat": 0,
+         "c": "Cmaj7"
+        },
+        {
+         "t0": 6,
+         "t1": 7.996,
+         "bar": 3,
+         "beat": 0,
+         "endBar": 4,
+         "endBeat": 0,
+         "c": "Am7"
+        },
+        {
+         "t0": 7.996,
+         "t1": 9.993,
+         "bar": 4,
+         "beat": 0,
+         "endBar": 5,
+         "endBeat": 0,
+         "c": "Dm7"
+        },
+        {
+         "t0": 9.993,
+         "t1": 12.002,
+         "bar": 5,
+         "beat": 0,
+         "endBar": 6,
+         "endBeat": 0,
+         "c": "G7"
+        },
+        {
+         "t0": 12.002,
+         "t1": 13.999,
+         "bar": 6,
+         "beat": 0,
+         "endBar": 7,
+         "endBeat": 0,
+         "c": "Cmaj7"
+        },
+        {
+         "t0": 13.999,
+         "t1": 15.996,
+         "bar": 7,
+         "beat": 0,
+         "endBar": 8,
+         "endBeat": 0,
+         "c": "Am7"
+        },
+        {
+         "t0": 15.996,
+         "t1": 17.993,
+         "bar": 8,
+         "beat": 0,
+         "endBar": 9,
+         "endBeat": 0,
+         "c": "Dm7"
+        },
+        {
+         "t0": 17.993,
+         "t1": 20.001,
+         "bar": 9,
+         "beat": 0,
+         "endBar": 10,
+         "endBeat": 0,
+         "c": "G7"
+        },
+        {
+         "t0": 20.001,
+         "t1": 21.998,
+         "bar": 10,
+         "beat": 0,
+         "endBar": 11,
+         "endBeat": 0,
+         "c": "Cmaj7"
+        },
+        {
+         "t0": 21.998,
+         "t1": 23.995,
+         "bar": 11,
+         "beat": 0,
+         "endBar": 12,
+         "endBeat": 0,
+         "c": "Am7"
+        },
+        {
+         "t0": 23.995,
+         "t1": 26.003,
+         "bar": 12,
+         "beat": 0,
+         "endBar": 13,
+         "endBeat": 0,
+         "c": "Dm7"
+        },
+        {
+         "t0": 26.003,
+         "t1": 28,
+         "bar": 13,
+         "beat": 0,
+         "endBar": 14,
+         "endBeat": 0,
+         "c": "G7"
+        },
+        {
+         "t0": 28,
+         "t1": 29.997,
+         "bar": 14,
+         "beat": 0,
+         "endBar": 15,
+         "endBeat": 0,
+         "c": "Cmaj7"
+        },
+        {
+         "t0": 29.997,
+         "t1": 31.994,
+         "bar": 15,
+         "beat": 0,
+         "endBar": 16,
+         "endBeat": 0,
+         "c": "Am7"
+        }
+       ]
+      },
+      "exact": {
+       "method": "chords-from-notes-v2",
+       "score": {
+        "frames": 3200,
+        "root": 0.9984375,
+        "majmin": 0.9984375,
+        "sevenths": 0.9984375,
+        "seventhFrames": 3200,
+        "seventhRecall": 0.9984375,
+        "triadFrames": 0,
+        "falseSeventh": null,
+        "triadOnTriads": null,
+        "counts": {
+         "root": 3195,
+         "majmin": 3195,
+         "sevenths": 3195,
+         "rec7": 3195,
+         "false7": 0,
+         "tri3": 0
+        },
+        "changes": {
+         "ref": 15,
+         "est": 15,
+         "hit": 15,
+         "P": 1,
+         "R": 1,
+         "F": 1,
+         "perBar": 0.9375
+        },
+        "confusion": {
+         "min7>min7": 1596,
+         "min7>7": 3,
+         "7>7": 800,
+         "maj7>maj7": 800,
+         "min7>N": 1
+        }
+       },
+       "regions": [
+        {
+         "t0": 0,
+         "t1": 1.994,
+         "bar": 0,
+         "beat": 0,
+         "endBar": 1,
+         "endBeat": 0,
+         "c": "Dm7"
+        },
+        {
+         "t0": 1.994,
+         "t1": 4.003,
+         "bar": 1,
+         "beat": 0,
+         "endBar": 2,
+         "endBeat": 0,
+         "c": "G7"
+        },
+        {
+         "t0": 4.003,
+         "t1": 6,
+         "bar": 2,
+         "beat": 0,
+         "endBar": 3,
+         "endBeat": 0,
+         "c": "Cmaj7"
+        },
+        {
+         "t0": 6,
+         "t1": 7.996,
+         "bar": 3,
+         "beat": 0,
+         "endBar": 4,
+         "endBeat": 0,
+         "c": "Am7"
+        },
+        {
+         "t0": 7.996,
+         "t1": 9.993,
+         "bar": 4,
+         "beat": 0,
+         "endBar": 5,
+         "endBeat": 0,
+         "c": "Dm7"
+        },
+        {
+         "t0": 9.993,
+         "t1": 12.002,
+         "bar": 5,
+         "beat": 0,
+         "endBar": 6,
+         "endBeat": 0,
+         "c": "G7"
+        },
+        {
+         "t0": 12.002,
+         "t1": 13.999,
+         "bar": 6,
+         "beat": 0,
+         "endBar": 7,
+         "endBeat": 0,
+         "c": "Cmaj7"
+        },
+        {
+         "t0": 13.999,
+         "t1": 15.996,
+         "bar": 7,
+         "beat": 0,
+         "endBar": 8,
+         "endBeat": 0,
+         "c": "Am7"
+        },
+        {
+         "t0": 15.996,
+         "t1": 17.993,
+         "bar": 8,
+         "beat": 0,
+         "endBar": 9,
+         "endBeat": 0,
+         "c": "Dm7"
+        },
+        {
+         "t0": 17.993,
+         "t1": 20.001,
+         "bar": 9,
+         "beat": 0,
+         "endBar": 10,
+         "endBeat": 0,
+         "c": "G7"
+        },
+        {
+         "t0": 20.001,
+         "t1": 21.998,
+         "bar": 10,
+         "beat": 0,
+         "endBar": 11,
+         "endBeat": 0,
+         "c": "Cmaj7"
+        },
+        {
+         "t0": 21.998,
+         "t1": 23.995,
+         "bar": 11,
+         "beat": 0,
+         "endBar": 12,
+         "endBeat": 0,
+         "c": "Am7"
+        },
+        {
+         "t0": 23.995,
+         "t1": 26.003,
+         "bar": 12,
+         "beat": 0,
+         "endBar": 13,
+         "endBeat": 0,
+         "c": "Dm7"
+        },
+        {
+         "t0": 26.003,
+         "t1": 28,
+         "bar": 13,
+         "beat": 0,
+         "endBar": 14,
+         "endBeat": 0,
+         "c": "G7"
+        },
+        {
+         "t0": 28,
+         "t1": 29.997,
+         "bar": 14,
+         "beat": 0,
+         "endBar": 15,
+         "endBeat": 0,
+         "c": "Cmaj7"
+        },
+        {
+         "t0": 29.997,
+         "t1": 31.994,
+         "bar": 15,
+         "beat": 0,
+         "endBar": 16,
+         "endBeat": 0,
+         "c": "Am7"
+        }
+       ]
+      },
+      "bp_base": {
+       "method": "chords-from-notes-v1",
+       "score": {
+        "frames": 3200,
+        "root": 0.9984375,
+        "majmin": 0.9984375,
+        "sevenths": 0,
+        "seventhFrames": 3200,
+        "seventhRecall": 0,
+        "triadFrames": 0,
+        "falseSeventh": null,
+        "triadOnTriads": null,
+        "counts": {
+         "root": 3195,
+         "majmin": 3195,
+         "sevenths": 0,
+         "rec7": 0,
+         "false7": 0,
+         "tri3": 0
+        },
+        "changes": {
+         "ref": 15,
+         "est": 15,
+         "hit": 15,
+         "P": 1,
+         "R": 1,
+         "F": 1,
+         "perBar": 0.9375
+        },
+        "confusion": {
+         "min7>min": 1596,
+         "min7>maj": 3,
+         "7>maj": 800,
+         "maj7>maj": 800,
+         "min7>N": 1
+        }
+       },
+       "regions": [
+        {
+         "t0": 0,
+         "t1": 1.994,
+         "bar": 0,
+         "beat": 0,
+         "endBar": 1,
+         "endBeat": 0,
+         "c": "Dm"
+        },
+        {
+         "t0": 1.994,
+         "t1": 4.003,
+         "bar": 1,
+         "beat": 0,
+         "endBar": 2,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 4.003,
+         "t1": 6,
+         "bar": 2,
+         "beat": 0,
+         "endBar": 3,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 6,
+         "t1": 7.996,
+         "bar": 3,
+         "beat": 0,
+         "endBar": 4,
+         "endBeat": 0,
+         "c": "Am"
+        },
+        {
+         "t0": 7.996,
+         "t1": 9.993,
+         "bar": 4,
+         "beat": 0,
+         "endBar": 5,
+         "endBeat": 0,
+         "c": "Dm"
+        },
+        {
+         "t0": 9.993,
+         "t1": 12.002,
+         "bar": 5,
+         "beat": 0,
+         "endBar": 6,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 12.002,
+         "t1": 13.999,
+         "bar": 6,
+         "beat": 0,
+         "endBar": 7,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 13.999,
+         "t1": 15.996,
+         "bar": 7,
+         "beat": 0,
+         "endBar": 8,
+         "endBeat": 0,
+         "c": "Am"
+        },
+        {
+         "t0": 15.996,
+         "t1": 17.993,
+         "bar": 8,
+         "beat": 0,
+         "endBar": 9,
+         "endBeat": 0,
+         "c": "Dm"
+        },
+        {
+         "t0": 17.993,
+         "t1": 20.001,
+         "bar": 9,
+         "beat": 0,
+         "endBar": 10,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 20.001,
+         "t1": 21.998,
+         "bar": 10,
+         "beat": 0,
+         "endBar": 11,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 21.998,
+         "t1": 23.995,
+         "bar": 11,
+         "beat": 0,
+         "endBar": 12,
+         "endBeat": 0,
+         "c": "Am"
+        },
+        {
+         "t0": 23.995,
+         "t1": 26.003,
+         "bar": 12,
+         "beat": 0,
+         "endBar": 13,
+         "endBeat": 0,
+         "c": "Dm"
+        },
+        {
+         "t0": 26.003,
+         "t1": 28,
+         "bar": 13,
+         "beat": 0,
+         "endBar": 14,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 28,
+         "t1": 29.997,
+         "bar": 14,
+         "beat": 0,
+         "endBar": 15,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 29.997,
+         "t1": 31.994,
+         "bar": 15,
+         "beat": 0,
+         "endBar": 16,
+         "endBeat": 0,
+         "c": "Am"
+        }
+       ]
+      },
+      "exact_base": {
+       "method": "chords-from-notes-v1",
+       "score": {
+        "frames": 3200,
+        "root": 0.9984375,
+        "majmin": 0.9984375,
+        "sevenths": 0,
+        "seventhFrames": 3200,
+        "seventhRecall": 0,
+        "triadFrames": 0,
+        "falseSeventh": null,
+        "triadOnTriads": null,
+        "counts": {
+         "root": 3195,
+         "majmin": 3195,
+         "sevenths": 0,
+         "rec7": 0,
+         "false7": 0,
+         "tri3": 0
+        },
+        "changes": {
+         "ref": 15,
+         "est": 15,
+         "hit": 15,
+         "P": 1,
+         "R": 1,
+         "F": 1,
+         "perBar": 0.9375
+        },
+        "confusion": {
+         "min7>min": 1596,
+         "min7>maj": 3,
+         "7>maj": 800,
+         "maj7>maj": 800,
+         "min7>N": 1
+        }
+       },
+       "regions": [
+        {
+         "t0": 0,
+         "t1": 1.994,
+         "bar": 0,
+         "beat": 0,
+         "endBar": 1,
+         "endBeat": 0,
+         "c": "Dm"
+        },
+        {
+         "t0": 1.994,
+         "t1": 4.003,
+         "bar": 1,
+         "beat": 0,
+         "endBar": 2,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 4.003,
+         "t1": 6,
+         "bar": 2,
+         "beat": 0,
+         "endBar": 3,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 6,
+         "t1": 7.996,
+         "bar": 3,
+         "beat": 0,
+         "endBar": 4,
+         "endBeat": 0,
+         "c": "Am"
+        },
+        {
+         "t0": 7.996,
+         "t1": 9.993,
+         "bar": 4,
+         "beat": 0,
+         "endBar": 5,
+         "endBeat": 0,
+         "c": "Dm"
+        },
+        {
+         "t0": 9.993,
+         "t1": 12.002,
+         "bar": 5,
+         "beat": 0,
+         "endBar": 6,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 12.002,
+         "t1": 13.999,
+         "bar": 6,
+         "beat": 0,
+         "endBar": 7,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 13.999,
+         "t1": 15.996,
+         "bar": 7,
+         "beat": 0,
+         "endBar": 8,
+         "endBeat": 0,
+         "c": "Am"
+        },
+        {
+         "t0": 15.996,
+         "t1": 17.993,
+         "bar": 8,
+         "beat": 0,
+         "endBar": 9,
+         "endBeat": 0,
+         "c": "Dm"
+        },
+        {
+         "t0": 17.993,
+         "t1": 20.001,
+         "bar": 9,
+         "beat": 0,
+         "endBar": 10,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 20.001,
+         "t1": 21.998,
+         "bar": 10,
+         "beat": 0,
+         "endBar": 11,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 21.998,
+         "t1": 23.995,
+         "bar": 11,
+         "beat": 0,
+         "endBar": 12,
+         "endBeat": 0,
+         "c": "Am"
+        },
+        {
+         "t0": 23.995,
+         "t1": 26.003,
+         "bar": 12,
+         "beat": 0,
+         "endBar": 13,
+         "endBeat": 0,
+         "c": "Dm"
+        },
+        {
+         "t0": 26.003,
+         "t1": 28,
+         "bar": 13,
+         "beat": 0,
+         "endBar": 14,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 28,
+         "t1": 29.997,
+         "bar": 14,
+         "beat": 0,
+         "endBar": 15,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 29.997,
+         "t1": 31.994,
+         "bar": 15,
+         "beat": 0,
+         "endBar": 16,
+         "endBeat": 0,
+         "c": "Am"
+        }
+       ]
+      }
+     },
+     "captureSha256": "fbbc7526a9bc9362160f6ad68bd8c22d770e0323e10e98cf3739ebc906a012cc",
+     "notes": 243,
+     "bpm": 120,
+     "barSec": 2
+    },
+    {
+     "id": "dev_minor_ii_V",
+     "split": "dev",
+     "tags": {
+      "style": "close",
+      "inversion": 0,
+      "bass": "held",
+      "drums": true,
+      "melody": "none",
+      "shape": "iiø7 V7 i (two bars), mixed with a triad"
+     },
+     "readings": {
+      "audio": {
+       "method": "chords-v2",
+       "score": {
+        "frames": 4000,
+        "root": 0.8975,
+        "majmin": 0.7495,
+        "sevenths": 0.49975,
+        "seventhFrames": 2000,
+        "seventhRecall": 0,
+        "triadFrames": 2000,
+        "falseSeventh": 0,
+        "triadOnTriads": 0.9995,
+        "counts": {
+         "root": 3590,
+         "majmin": 2998,
+         "sevenths": 1999,
+         "rec7": 0,
+         "false7": 0,
+         "tri3": 1999
+        },
+        "changes": {
+         "ref": 11,
+         "est": 15,
+         "hit": 11,
+         "P": 0.7333333333333333,
+         "R": 1,
+         "F": 0.846153846153846,
+         "perBar": 0.9375
+        },
+        "confusion": {
+         "hdim7>min": 998,
+         "hdim7>maj": 2,
+         "7>maj": 999,
+         "min>min": 2000,
+         "7>min": 1
+        }
+       },
+       "regions": [
+        {
+         "t0": 0,
+         "t1": 1.245,
+         "bar": 0,
+         "beat": 0,
+         "endBar": 0,
+         "endBeat": 2,
+         "c": "Bm"
+        },
+        {
+         "t0": 1.245,
+         "t1": 2.493,
+         "bar": 0,
+         "beat": 2,
+         "endBar": 1,
+         "endBeat": 0,
+         "c": "Dm"
+        },
+        {
+         "t0": 2.493,
+         "t1": 5.001,
+         "bar": 1,
+         "beat": 0,
+         "endBar": 2,
+         "endBeat": 0,
+         "c": "E"
+        },
+        {
+         "t0": 5.001,
+         "t1": 9.993,
+         "bar": 2,
+         "beat": 0,
+         "endBar": 4,
+         "endBeat": 0,
+         "c": "Am"
+        },
+        {
+         "t0": 9.993,
+         "t1": 12.188,
+         "bar": 4,
+         "beat": 0,
+         "endBar": 4,
+         "endBeat": 3.5,
+         "c": "Bm"
+        },
+        {
+         "t0": 12.188,
+         "t1": 12.501,
+         "bar": 4,
+         "beat": 3.5,
+         "endBar": 5,
+         "endBeat": 0,
+         "c": "Dm"
+        },
+        {
+         "t0": 12.501,
+         "t1": 14.997,
+         "bar": 5,
+         "beat": 0,
+         "endBar": 6,
+         "endBeat": 0,
+         "c": "E"
+        },
+        {
+         "t0": 14.997,
+         "t1": 20.001,
+         "bar": 6,
+         "beat": 0,
+         "endBar": 8,
+         "endBeat": 0,
+         "c": "Am"
+        },
+        {
+         "t0": 20.001,
+         "t1": 21.249,
+         "bar": 8,
+         "beat": 0,
+         "endBar": 8,
+         "endBeat": 2,
+         "c": "Bm"
+        },
+        {
+         "t0": 21.249,
+         "t1": 22.497,
+         "bar": 8,
+         "beat": 2,
+         "endBar": 9,
+         "endBeat": 0,
+         "c": "Dm"
+        },
+        {
+         "t0": 22.497,
+         "t1": 24.994,
+         "bar": 9,
+         "beat": 0,
+         "endBar": 10,
+         "endBeat": 0,
+         "c": "E"
+        },
+        {
+         "t0": 24.994,
+         "t1": 29.997,
+         "bar": 10,
+         "beat": 0,
+         "endBar": 12,
+         "endBeat": 0,
+         "c": "Am"
+        },
+        {
+         "t0": 29.997,
+         "t1": 31.245,
+         "bar": 12,
+         "beat": 0,
+         "endBar": 12,
+         "endBeat": 2,
+         "c": "Bm"
+        },
+        {
+         "t0": 31.245,
+         "t1": 32.493,
+         "bar": 12,
+         "beat": 2,
+         "endBar": 13,
+         "endBeat": 0,
+         "c": "Dm"
+        },
+        {
+         "t0": 32.493,
+         "t1": 35.001,
+         "bar": 13,
+         "beat": 0,
+         "endBar": 14,
+         "endBeat": 0,
+         "c": "E"
+        },
+        {
+         "t0": 35.001,
+         "t1": 40.005,
+         "bar": 14,
+         "beat": 0,
+         "endBar": 16,
+         "endBeat": 0,
+         "c": "Am"
+        }
+       ]
+      },
+      "bp": {
+       "method": "chords-from-notes-v2",
+       "score": {
+        "frames": 4000,
+        "root": 0.95225,
+        "majmin": 0.95225,
+        "sevenths": 0.95225,
+        "seventhFrames": 2000,
+        "seventhRecall": 0.905,
+        "triadFrames": 2000,
+        "falseSeventh": 0.0005,
+        "triadOnTriads": 0.9995,
+        "counts": {
+         "root": 3809,
+         "majmin": 3809,
+         "sevenths": 3809,
+         "rec7": 1810,
+         "false7": 1,
+         "tri3": 1999
+        },
+        "changes": {
+         "ref": 11,
+         "est": 14,
+         "hit": 11,
+         "P": 0.7857142857142857,
+         "R": 1,
+         "F": 0.88,
+         "perBar": 0.875
+        },
+        "confusion": {
+         "hdim7>hdim7": 811,
+         "hdim7>min": 187,
+         "hdim7>7": 2,
+         "7>7": 999,
+         "min>min": 1999,
+         "min>hdim7": 1,
+         "7>min": 1
+        }
+       },
+       "regions": [
+        {
+         "t0": 0,
+         "t1": 1.869,
+         "bar": 0,
+         "beat": 0,
+         "endBar": 0,
+         "endBeat": 3,
+         "c": "Bm7b5"
+        },
+        {
+         "t0": 1.869,
+         "t1": 2.493,
+         "bar": 0,
+         "beat": 3,
+         "endBar": 1,
+         "endBeat": 0,
+         "c": "Dm"
+        },
+        {
+         "t0": 2.493,
+         "t1": 5.001,
+         "bar": 1,
+         "beat": 0,
+         "endBar": 2,
+         "endBeat": 0,
+         "c": "E7"
+        },
+        {
+         "t0": 5.001,
+         "t1": 9.993,
+         "bar": 2,
+         "beat": 0,
+         "endBar": 4,
+         "endBeat": 0,
+         "c": "Am"
+        },
+        {
+         "t0": 9.993,
+         "t1": 11.874,
+         "bar": 4,
+         "beat": 0,
+         "endBar": 4,
+         "endBeat": 3,
+         "c": "Bm7b5"
+        },
+        {
+         "t0": 11.874,
+         "t1": 12.501,
+         "bar": 4,
+         "beat": 3,
+         "endBar": 5,
+         "endBeat": 0,
+         "c": "Dm"
+        },
+        {
+         "t0": 12.501,
+         "t1": 14.997,
+         "bar": 5,
+         "beat": 0,
+         "endBar": 6,
+         "endBeat": 0,
+         "c": "E7"
+        },
+        {
+         "t0": 14.997,
+         "t1": 20.001,
+         "bar": 6,
+         "beat": 0,
+         "endBar": 8,
+         "endBeat": 0,
+         "c": "Am"
+        },
+        {
+         "t0": 20.001,
+         "t1": 22.497,
+         "bar": 8,
+         "beat": 0,
+         "endBar": 9,
+         "endBeat": 0,
+         "c": "Bm7b5"
+        },
+        {
+         "t0": 22.497,
+         "t1": 24.994,
+         "bar": 9,
+         "beat": 0,
+         "endBar": 10,
+         "endBeat": 0,
+         "c": "E7"
+        },
+        {
+         "t0": 24.994,
+         "t1": 29.997,
+         "bar": 10,
+         "beat": 0,
+         "endBar": 12,
+         "endBeat": 0,
+         "c": "Am"
+        },
+        {
+         "t0": 29.997,
+         "t1": 31.869,
+         "bar": 12,
+         "beat": 0,
+         "endBar": 12,
+         "endBeat": 3,
+         "c": "Bm7b5"
+        },
+        {
+         "t0": 31.869,
+         "t1": 32.493,
+         "bar": 12,
+         "beat": 3,
+         "endBar": 13,
+         "endBeat": 0,
+         "c": "Dm"
+        },
+        {
+         "t0": 32.493,
+         "t1": 35.001,
+         "bar": 13,
+         "beat": 0,
+         "endBar": 14,
+         "endBeat": 0,
+         "c": "E7"
+        },
+        {
+         "t0": 35.001,
+         "t1": 40.005,
+         "bar": 14,
+         "beat": 0,
+         "endBar": 16,
+         "endBeat": 0,
+         "c": "Am"
+        }
+       ]
+      },
+      "exact": {
+       "method": "chords-from-notes-v2",
+       "score": {
+        "frames": 4000,
+        "root": 0.999,
+        "majmin": 0.999,
+        "sevenths": 0.999,
+        "seventhFrames": 2000,
+        "seventhRecall": 0.9985,
+        "triadFrames": 2000,
+        "falseSeventh": 0.0005,
+        "triadOnTriads": 0.9995,
+        "counts": {
+         "root": 3996,
+         "majmin": 3996,
+         "sevenths": 3996,
+         "rec7": 1997,
+         "false7": 1,
+         "tri3": 1999
+        },
+        "changes": {
+         "ref": 11,
+         "est": 11,
+         "hit": 11,
+         "P": 1,
+         "R": 1,
+         "F": 1,
+         "perBar": 0.6875
+        },
+        "confusion": {
+         "hdim7>hdim7": 998,
+         "hdim7>7": 2,
+         "7>7": 999,
+         "min>min": 1999,
+         "min>hdim7": 1,
+         "7>min": 1
+        }
+       },
+       "regions": [
+        {
+         "t0": 0,
+         "t1": 2.493,
+         "bar": 0,
+         "beat": 0,
+         "endBar": 1,
+         "endBeat": 0,
+         "c": "Bm7b5"
+        },
+        {
+         "t0": 2.493,
+         "t1": 5.001,
+         "bar": 1,
+         "beat": 0,
+         "endBar": 2,
+         "endBeat": 0,
+         "c": "E7"
+        },
+        {
+         "t0": 5.001,
+         "t1": 9.993,
+         "bar": 2,
+         "beat": 0,
+         "endBar": 4,
+         "endBeat": 0,
+         "c": "Am"
+        },
+        {
+         "t0": 9.993,
+         "t1": 12.501,
+         "bar": 4,
+         "beat": 0,
+         "endBar": 5,
+         "endBeat": 0,
+         "c": "Bm7b5"
+        },
+        {
+         "t0": 12.501,
+         "t1": 14.997,
+         "bar": 5,
+         "beat": 0,
+         "endBar": 6,
+         "endBeat": 0,
+         "c": "E7"
+        },
+        {
+         "t0": 14.997,
+         "t1": 20.001,
+         "bar": 6,
+         "beat": 0,
+         "endBar": 8,
+         "endBeat": 0,
+         "c": "Am"
+        },
+        {
+         "t0": 20.001,
+         "t1": 22.497,
+         "bar": 8,
+         "beat": 0,
+         "endBar": 9,
+         "endBeat": 0,
+         "c": "Bm7b5"
+        },
+        {
+         "t0": 22.497,
+         "t1": 24.994,
+         "bar": 9,
+         "beat": 0,
+         "endBar": 10,
+         "endBeat": 0,
+         "c": "E7"
+        },
+        {
+         "t0": 24.994,
+         "t1": 29.997,
+         "bar": 10,
+         "beat": 0,
+         "endBar": 12,
+         "endBeat": 0,
+         "c": "Am"
+        },
+        {
+         "t0": 29.997,
+         "t1": 32.493,
+         "bar": 12,
+         "beat": 0,
+         "endBar": 13,
+         "endBeat": 0,
+         "c": "Bm7b5"
+        },
+        {
+         "t0": 32.493,
+         "t1": 35.001,
+         "bar": 13,
+         "beat": 0,
+         "endBar": 14,
+         "endBeat": 0,
+         "c": "E7"
+        },
+        {
+         "t0": 35.001,
+         "t1": 40.005,
+         "bar": 14,
+         "beat": 0,
+         "endBar": 16,
+         "endBeat": 0,
+         "c": "Am"
+        }
+       ]
+      },
+      "bp_base": {
+       "method": "chords-from-notes-v1",
+       "score": {
+        "frames": 4000,
+        "root": 0.7495,
+        "majmin": 0.7495,
+        "sevenths": 0.49975,
+        "seventhFrames": 2000,
+        "seventhRecall": 0,
+        "triadFrames": 2000,
+        "falseSeventh": 0,
+        "triadOnTriads": 0.9995,
+        "counts": {
+         "root": 2998,
+         "majmin": 2998,
+         "sevenths": 1999,
+         "rec7": 0,
+         "false7": 0,
+         "tri3": 1999
+        },
+        "changes": {
+         "ref": 11,
+         "est": 11,
+         "hit": 11,
+         "P": 1,
+         "R": 1,
+         "F": 1,
+         "perBar": 0.6875
+        },
+        "confusion": {
+         "hdim7>maj": 1000,
+         "7>maj": 999,
+         "min>min": 1999,
+         "min>maj": 1,
+         "7>min": 1
+        }
+       },
+       "regions": [
+        {
+         "t0": 0,
+         "t1": 2.493,
+         "bar": 0,
+         "beat": 0,
+         "endBar": 1,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 2.493,
+         "t1": 5.001,
+         "bar": 1,
+         "beat": 0,
+         "endBar": 2,
+         "endBeat": 0,
+         "c": "E"
+        },
+        {
+         "t0": 5.001,
+         "t1": 9.993,
+         "bar": 2,
+         "beat": 0,
+         "endBar": 4,
+         "endBeat": 0,
+         "c": "Am"
+        },
+        {
+         "t0": 9.993,
+         "t1": 12.501,
+         "bar": 4,
+         "beat": 0,
+         "endBar": 5,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 12.501,
+         "t1": 14.997,
+         "bar": 5,
+         "beat": 0,
+         "endBar": 6,
+         "endBeat": 0,
+         "c": "E"
+        },
+        {
+         "t0": 14.997,
+         "t1": 20.001,
+         "bar": 6,
+         "beat": 0,
+         "endBar": 8,
+         "endBeat": 0,
+         "c": "Am"
+        },
+        {
+         "t0": 20.001,
+         "t1": 22.497,
+         "bar": 8,
+         "beat": 0,
+         "endBar": 9,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 22.497,
+         "t1": 24.994,
+         "bar": 9,
+         "beat": 0,
+         "endBar": 10,
+         "endBeat": 0,
+         "c": "E"
+        },
+        {
+         "t0": 24.994,
+         "t1": 29.997,
+         "bar": 10,
+         "beat": 0,
+         "endBar": 12,
+         "endBeat": 0,
+         "c": "Am"
+        },
+        {
+         "t0": 29.997,
+         "t1": 32.493,
+         "bar": 12,
+         "beat": 0,
+         "endBar": 13,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 32.493,
+         "t1": 35.001,
+         "bar": 13,
+         "beat": 0,
+         "endBar": 14,
+         "endBeat": 0,
+         "c": "E"
+        },
+        {
+         "t0": 35.001,
+         "t1": 40.005,
+         "bar": 14,
+         "beat": 0,
+         "endBar": 16,
+         "endBeat": 0,
+         "c": "Am"
+        }
+       ]
+      },
+      "exact_base": {
+       "method": "chords-from-notes-v1",
+       "score": {
+        "frames": 4000,
+        "root": 0.999,
+        "majmin": 0.81175,
+        "sevenths": 0.49975,
+        "seventhFrames": 2000,
+        "seventhRecall": 0,
+        "triadFrames": 2000,
+        "falseSeventh": 0,
+        "triadOnTriads": 0.9995,
+        "counts": {
+         "root": 3996,
+         "majmin": 3247,
+         "sevenths": 1999,
+         "rec7": 0,
+         "false7": 0,
+         "tri3": 1999
+        },
+        "changes": {
+         "ref": 11,
+         "est": 11,
+         "hit": 11,
+         "P": 1,
+         "R": 1,
+         "F": 1,
+         "perBar": 0.6875
+        },
+        "confusion": {
+         "hdim7>dim": 249,
+         "hdim7>maj": 2,
+         "7>maj": 999,
+         "min>min": 2000,
+         "hdim7>min": 749,
+         "7>min": 1
+        }
+       },
+       "regions": [
+        {
+         "t0": 0,
+         "t1": 2.493,
+         "bar": 0,
+         "beat": 0,
+         "endBar": 1,
+         "endBeat": 0,
+         "c": "Bdim"
+        },
+        {
+         "t0": 2.493,
+         "t1": 5.001,
+         "bar": 1,
+         "beat": 0,
+         "endBar": 2,
+         "endBeat": 0,
+         "c": "E"
+        },
+        {
+         "t0": 5.001,
+         "t1": 9.993,
+         "bar": 2,
+         "beat": 0,
+         "endBar": 4,
+         "endBeat": 0,
+         "c": "Am"
+        },
+        {
+         "t0": 9.993,
+         "t1": 12.501,
+         "bar": 4,
+         "beat": 0,
+         "endBar": 5,
+         "endBeat": 0,
+         "c": "Bm"
+        },
+        {
+         "t0": 12.501,
+         "t1": 14.997,
+         "bar": 5,
+         "beat": 0,
+         "endBar": 6,
+         "endBeat": 0,
+         "c": "E"
+        },
+        {
+         "t0": 14.997,
+         "t1": 20.001,
+         "bar": 6,
+         "beat": 0,
+         "endBar": 8,
+         "endBeat": 0,
+         "c": "Am"
+        },
+        {
+         "t0": 20.001,
+         "t1": 22.497,
+         "bar": 8,
+         "beat": 0,
+         "endBar": 9,
+         "endBeat": 0,
+         "c": "Bm"
+        },
+        {
+         "t0": 22.497,
+         "t1": 24.994,
+         "bar": 9,
+         "beat": 0,
+         "endBar": 10,
+         "endBeat": 0,
+         "c": "E"
+        },
+        {
+         "t0": 24.994,
+         "t1": 29.997,
+         "bar": 10,
+         "beat": 0,
+         "endBar": 12,
+         "endBeat": 0,
+         "c": "Am"
+        },
+        {
+         "t0": 29.997,
+         "t1": 32.493,
+         "bar": 12,
+         "beat": 0,
+         "endBar": 13,
+         "endBeat": 0,
+         "c": "Bm"
+        },
+        {
+         "t0": 32.493,
+         "t1": 35.001,
+         "bar": 13,
+         "beat": 0,
+         "endBar": 14,
+         "endBeat": 0,
+         "c": "E"
+        },
+        {
+         "t0": 35.001,
+         "t1": 40.005,
+         "bar": 14,
+         "beat": 0,
+         "endBar": 16,
+         "endBeat": 0,
+         "c": "Am"
+        }
+       ]
+      }
+     },
+     "captureSha256": "f6b15b0a413959883be13f02fc7975ac19009297a6917e6350c158b66a34f2c3",
+     "notes": 272,
+     "bpm": 96,
+     "barSec": 2.5
+    },
+    {
+     "id": "dev_half_bar",
+     "split": "dev",
+     "tags": {
+      "style": "close",
+      "inversion": 0,
+      "bass": "808",
+      "drums": true,
+      "melody": "none",
+      "shape": "two chords per bar, sevenths and triads"
+     },
+     "readings": {
+      "audio": {
+       "method": "chords-v2",
+       "score": {
+        "frames": 3491,
+        "root": 0.9974219421369235,
+        "majmin": 0.9974219421369235,
+        "sevenths": 0.49871097106846174,
+        "seventhFrames": 1746,
+        "seventhRecall": 0,
+        "triadFrames": 1745,
+        "falseSeventh": 0,
+        "triadOnTriads": 0.9977077363896848,
+        "counts": {
+         "root": 3482,
+         "majmin": 3482,
+         "sevenths": 1741,
+         "rec7": 0,
+         "false7": 0,
+         "tri3": 1741
+        },
+        "changes": {
+         "ref": 27,
+         "est": 27,
+         "hit": 27,
+         "P": 1,
+         "R": 1,
+         "F": 1,
+         "perBar": 1.6876416358270214
+        },
+        "confusion": {
+         "maj7>maj": 436,
+         "min7>min": 871,
+         "7>maj": 437,
+         "maj>maj": 1745,
+         "maj7>min": 1,
+         "min7>maj": 1
+        }
+       },
+       "regions": [
+        {
+         "t0": 0,
+         "t1": 1.088,
+         "bar": 0,
+         "beat": 0,
+         "endBar": 0,
+         "endBeat": 2,
+         "c": "C"
+        },
+        {
+         "t0": 1.088,
+         "t1": 2.18,
+         "bar": 0,
+         "beat": 2,
+         "endBar": 1,
+         "endBeat": 0,
+         "c": "Am"
+        },
+        {
+         "t0": 2.18,
+         "t1": 3.271,
+         "bar": 1,
+         "beat": 0,
+         "endBar": 1,
+         "endBeat": 2,
+         "c": "Dm"
+        },
+        {
+         "t0": 3.271,
+         "t1": 4.362,
+         "bar": 1,
+         "beat": 2,
+         "endBar": 2,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 4.362,
+         "t1": 5.454,
+         "bar": 2,
+         "beat": 0,
+         "endBar": 2,
+         "endBeat": 2,
+         "c": "C"
+        },
+        {
+         "t0": 5.454,
+         "t1": 6.545,
+         "bar": 2,
+         "beat": 2,
+         "endBar": 3,
+         "endBeat": 0,
+         "c": "F"
+        },
+        {
+         "t0": 6.545,
+         "t1": 8.728,
+         "bar": 3,
+         "beat": 0,
+         "endBar": 4,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 8.728,
+         "t1": 9.819,
+         "bar": 4,
+         "beat": 0,
+         "endBar": 4,
+         "endBeat": 2,
+         "c": "C"
+        },
+        {
+         "t0": 9.819,
+         "t1": 10.911,
+         "bar": 4,
+         "beat": 2,
+         "endBar": 5,
+         "endBeat": 0,
+         "c": "Am"
+        },
+        {
+         "t0": 10.911,
+         "t1": 12.002,
+         "bar": 5,
+         "beat": 0,
+         "endBar": 5,
+         "endBeat": 2,
+         "c": "Dm"
+        },
+        {
+         "t0": 12.002,
+         "t1": 13.093,
+         "bar": 5,
+         "beat": 2,
+         "endBar": 6,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 13.093,
+         "t1": 14.179,
+         "bar": 6,
+         "beat": 0,
+         "endBar": 6,
+         "endBeat": 2,
+         "c": "C"
+        },
+        {
+         "t0": 14.179,
+         "t1": 15.264,
+         "bar": 6,
+         "beat": 2,
+         "endBar": 7,
+         "endBeat": 0,
+         "c": "F"
+        },
+        {
+         "t0": 15.264,
+         "t1": 17.447,
+         "bar": 7,
+         "beat": 0,
+         "endBar": 8,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 17.447,
+         "t1": 18.538,
+         "bar": 8,
+         "beat": 0,
+         "endBar": 8,
+         "endBeat": 2,
+         "c": "C"
+        },
+        {
+         "t0": 18.538,
+         "t1": 19.63,
+         "bar": 8,
+         "beat": 2,
+         "endBar": 9,
+         "endBeat": 0,
+         "c": "Am"
+        },
+        {
+         "t0": 19.63,
+         "t1": 20.721,
+         "bar": 9,
+         "beat": 0,
+         "endBar": 9,
+         "endBeat": 2,
+         "c": "Dm"
+        },
+        {
+         "t0": 20.721,
+         "t1": 21.812,
+         "bar": 9,
+         "beat": 2,
+         "endBar": 10,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 21.812,
+         "t1": 22.904,
+         "bar": 10,
+         "beat": 0,
+         "endBar": 10,
+         "endBeat": 2,
+         "c": "C"
+        },
+        {
+         "t0": 22.904,
+         "t1": 23.995,
+         "bar": 10,
+         "beat": 2,
+         "endBar": 11,
+         "endBeat": 0,
+         "c": "F"
+        },
+        {
+         "t0": 23.995,
+         "t1": 26.178,
+         "bar": 11,
+         "beat": 0,
+         "endBar": 12,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 26.178,
+         "t1": 27.269,
+         "bar": 12,
+         "beat": 0,
+         "endBar": 12,
+         "endBeat": 2,
+         "c": "C"
+        },
+        {
+         "t0": 27.269,
+         "t1": 28.36,
+         "bar": 12,
+         "beat": 2,
+         "endBar": 13,
+         "endBeat": 0,
+         "c": "Am"
+        },
+        {
+         "t0": 28.36,
+         "t1": 29.452,
+         "bar": 13,
+         "beat": 0,
+         "endBar": 13,
+         "endBeat": 2,
+         "c": "Dm"
+        },
+        {
+         "t0": 29.452,
+         "t1": 30.543,
+         "bar": 13,
+         "beat": 2,
+         "endBar": 14,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 30.543,
+         "t1": 31.634,
+         "bar": 14,
+         "beat": 0,
+         "endBar": 14,
+         "endBeat": 2,
+         "c": "C"
+        },
+        {
+         "t0": 31.634,
+         "t1": 32.726,
+         "bar": 14,
+         "beat": 2,
+         "endBar": 15,
+         "endBeat": 0,
+         "c": "F"
+        },
+        {
+         "t0": 32.726,
+         "t1": 34.908,
+         "bar": 15,
+         "beat": 0,
+         "endBar": 16,
+         "endBeat": 0,
+         "c": "G"
+        }
+       ]
+      },
+      "bp": {
+       "method": "chords-from-notes-v2",
+       "score": {
+        "frames": 3491,
+        "root": 0.9974219421369235,
+        "majmin": 0.9974219421369235,
+        "sevenths": 0.9974219421369235,
+        "seventhFrames": 1746,
+        "seventhRecall": 0.9971363115693013,
+        "triadFrames": 1745,
+        "falseSeventh": 0,
+        "triadOnTriads": 0.9977077363896848,
+        "counts": {
+         "root": 3482,
+         "majmin": 3482,
+         "sevenths": 3482,
+         "rec7": 1741,
+         "false7": 0,
+         "tri3": 1741
+        },
+        "changes": {
+         "ref": 27,
+         "est": 27,
+         "hit": 27,
+         "P": 1,
+         "R": 1,
+         "F": 1,
+         "perBar": 1.6876416358270214
+        },
+        "confusion": {
+         "maj7>maj7": 436,
+         "min7>min7": 871,
+         "7>7": 435,
+         "maj>maj": 1745,
+         "maj7>min7": 1,
+         "min7>7": 1,
+         "7>maj": 2
+        }
+       },
+       "regions": [
+        {
+         "t0": 0,
+         "t1": 1.088,
+         "bar": 0,
+         "beat": 0,
+         "endBar": 0,
+         "endBeat": 2,
+         "c": "Cmaj7"
+        },
+        {
+         "t0": 1.088,
+         "t1": 2.18,
+         "bar": 0,
+         "beat": 2,
+         "endBar": 1,
+         "endBeat": 0,
+         "c": "Am7"
+        },
+        {
+         "t0": 2.18,
+         "t1": 3.271,
+         "bar": 1,
+         "beat": 0,
+         "endBar": 1,
+         "endBeat": 2,
+         "c": "Dm7"
+        },
+        {
+         "t0": 3.271,
+         "t1": 4.362,
+         "bar": 1,
+         "beat": 2,
+         "endBar": 2,
+         "endBeat": 0,
+         "c": "G7"
+        },
+        {
+         "t0": 4.362,
+         "t1": 5.454,
+         "bar": 2,
+         "beat": 0,
+         "endBar": 2,
+         "endBeat": 2,
+         "c": "C"
+        },
+        {
+         "t0": 5.454,
+         "t1": 6.545,
+         "bar": 2,
+         "beat": 2,
+         "endBar": 3,
+         "endBeat": 0,
+         "c": "F"
+        },
+        {
+         "t0": 6.545,
+         "t1": 8.728,
+         "bar": 3,
+         "beat": 0,
+         "endBar": 4,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 8.728,
+         "t1": 9.819,
+         "bar": 4,
+         "beat": 0,
+         "endBar": 4,
+         "endBeat": 2,
+         "c": "Cmaj7"
+        },
+        {
+         "t0": 9.819,
+         "t1": 10.911,
+         "bar": 4,
+         "beat": 2,
+         "endBar": 5,
+         "endBeat": 0,
+         "c": "Am7"
+        },
+        {
+         "t0": 10.911,
+         "t1": 12.002,
+         "bar": 5,
+         "beat": 0,
+         "endBar": 5,
+         "endBeat": 2,
+         "c": "Dm7"
+        },
+        {
+         "t0": 12.002,
+         "t1": 13.093,
+         "bar": 5,
+         "beat": 2,
+         "endBar": 6,
+         "endBeat": 0,
+         "c": "G7"
+        },
+        {
+         "t0": 13.093,
+         "t1": 14.179,
+         "bar": 6,
+         "beat": 0,
+         "endBar": 6,
+         "endBeat": 2,
+         "c": "C"
+        },
+        {
+         "t0": 14.179,
+         "t1": 15.264,
+         "bar": 6,
+         "beat": 2,
+         "endBar": 7,
+         "endBeat": 0,
+         "c": "F"
+        },
+        {
+         "t0": 15.264,
+         "t1": 17.447,
+         "bar": 7,
+         "beat": 0,
+         "endBar": 8,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 17.447,
+         "t1": 18.538,
+         "bar": 8,
+         "beat": 0,
+         "endBar": 8,
+         "endBeat": 2,
+         "c": "Cmaj7"
+        },
+        {
+         "t0": 18.538,
+         "t1": 19.63,
+         "bar": 8,
+         "beat": 2,
+         "endBar": 9,
+         "endBeat": 0,
+         "c": "Am7"
+        },
+        {
+         "t0": 19.63,
+         "t1": 20.721,
+         "bar": 9,
+         "beat": 0,
+         "endBar": 9,
+         "endBeat": 2,
+         "c": "Dm7"
+        },
+        {
+         "t0": 20.721,
+         "t1": 21.812,
+         "bar": 9,
+         "beat": 2,
+         "endBar": 10,
+         "endBeat": 0,
+         "c": "G7"
+        },
+        {
+         "t0": 21.812,
+         "t1": 22.904,
+         "bar": 10,
+         "beat": 0,
+         "endBar": 10,
+         "endBeat": 2,
+         "c": "C"
+        },
+        {
+         "t0": 22.904,
+         "t1": 23.995,
+         "bar": 10,
+         "beat": 2,
+         "endBar": 11,
+         "endBeat": 0,
+         "c": "F"
+        },
+        {
+         "t0": 23.995,
+         "t1": 26.178,
+         "bar": 11,
+         "beat": 0,
+         "endBar": 12,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 26.178,
+         "t1": 27.269,
+         "bar": 12,
+         "beat": 0,
+         "endBar": 12,
+         "endBeat": 2,
+         "c": "Cmaj7"
+        },
+        {
+         "t0": 27.269,
+         "t1": 28.36,
+         "bar": 12,
+         "beat": 2,
+         "endBar": 13,
+         "endBeat": 0,
+         "c": "Am7"
+        },
+        {
+         "t0": 28.36,
+         "t1": 29.452,
+         "bar": 13,
+         "beat": 0,
+         "endBar": 13,
+         "endBeat": 2,
+         "c": "Dm7"
+        },
+        {
+         "t0": 29.452,
+         "t1": 30.543,
+         "bar": 13,
+         "beat": 2,
+         "endBar": 14,
+         "endBeat": 0,
+         "c": "G7"
+        },
+        {
+         "t0": 30.543,
+         "t1": 31.634,
+         "bar": 14,
+         "beat": 0,
+         "endBar": 14,
+         "endBeat": 2,
+         "c": "C"
+        },
+        {
+         "t0": 31.634,
+         "t1": 32.726,
+         "bar": 14,
+         "beat": 2,
+         "endBar": 15,
+         "endBeat": 0,
+         "c": "F"
+        },
+        {
+         "t0": 32.726,
+         "t1": 34.908,
+         "bar": 15,
+         "beat": 0,
+         "endBar": 16,
+         "endBeat": 0,
+         "c": "G"
+        }
+       ]
+      },
+      "exact": {
+       "method": "chords-from-notes-v2",
+       "score": {
+        "frames": 3491,
+        "root": 0.9974219421369235,
+        "majmin": 0.9974219421369235,
+        "sevenths": 0.9974219421369235,
+        "seventhFrames": 1746,
+        "seventhRecall": 0.9971363115693013,
+        "triadFrames": 1745,
+        "falseSeventh": 0,
+        "triadOnTriads": 0.9977077363896848,
+        "counts": {
+         "root": 3482,
+         "majmin": 3482,
+         "sevenths": 3482,
+         "rec7": 1741,
+         "false7": 0,
+         "tri3": 1741
+        },
+        "changes": {
+         "ref": 27,
+         "est": 27,
+         "hit": 27,
+         "P": 1,
+         "R": 1,
+         "F": 1,
+         "perBar": 1.6876416358270214
+        },
+        "confusion": {
+         "maj7>maj7": 436,
+         "min7>min7": 871,
+         "7>7": 435,
+         "maj>maj": 1745,
+         "maj7>min7": 1,
+         "min7>7": 1,
+         "7>maj": 2
+        }
+       },
+       "regions": [
+        {
+         "t0": 0,
+         "t1": 1.088,
+         "bar": 0,
+         "beat": 0,
+         "endBar": 0,
+         "endBeat": 2,
+         "c": "Cmaj7"
+        },
+        {
+         "t0": 1.088,
+         "t1": 2.18,
+         "bar": 0,
+         "beat": 2,
+         "endBar": 1,
+         "endBeat": 0,
+         "c": "Am7"
+        },
+        {
+         "t0": 2.18,
+         "t1": 3.271,
+         "bar": 1,
+         "beat": 0,
+         "endBar": 1,
+         "endBeat": 2,
+         "c": "Dm7"
+        },
+        {
+         "t0": 3.271,
+         "t1": 4.362,
+         "bar": 1,
+         "beat": 2,
+         "endBar": 2,
+         "endBeat": 0,
+         "c": "G7"
+        },
+        {
+         "t0": 4.362,
+         "t1": 5.454,
+         "bar": 2,
+         "beat": 0,
+         "endBar": 2,
+         "endBeat": 2,
+         "c": "C"
+        },
+        {
+         "t0": 5.454,
+         "t1": 6.545,
+         "bar": 2,
+         "beat": 2,
+         "endBar": 3,
+         "endBeat": 0,
+         "c": "F"
+        },
+        {
+         "t0": 6.545,
+         "t1": 8.728,
+         "bar": 3,
+         "beat": 0,
+         "endBar": 4,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 8.728,
+         "t1": 9.819,
+         "bar": 4,
+         "beat": 0,
+         "endBar": 4,
+         "endBeat": 2,
+         "c": "Cmaj7"
+        },
+        {
+         "t0": 9.819,
+         "t1": 10.911,
+         "bar": 4,
+         "beat": 2,
+         "endBar": 5,
+         "endBeat": 0,
+         "c": "Am7"
+        },
+        {
+         "t0": 10.911,
+         "t1": 12.002,
+         "bar": 5,
+         "beat": 0,
+         "endBar": 5,
+         "endBeat": 2,
+         "c": "Dm7"
+        },
+        {
+         "t0": 12.002,
+         "t1": 13.093,
+         "bar": 5,
+         "beat": 2,
+         "endBar": 6,
+         "endBeat": 0,
+         "c": "G7"
+        },
+        {
+         "t0": 13.093,
+         "t1": 14.179,
+         "bar": 6,
+         "beat": 0,
+         "endBar": 6,
+         "endBeat": 2,
+         "c": "C"
+        },
+        {
+         "t0": 14.179,
+         "t1": 15.264,
+         "bar": 6,
+         "beat": 2,
+         "endBar": 7,
+         "endBeat": 0,
+         "c": "F"
+        },
+        {
+         "t0": 15.264,
+         "t1": 17.447,
+         "bar": 7,
+         "beat": 0,
+         "endBar": 8,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 17.447,
+         "t1": 18.538,
+         "bar": 8,
+         "beat": 0,
+         "endBar": 8,
+         "endBeat": 2,
+         "c": "Cmaj7"
+        },
+        {
+         "t0": 18.538,
+         "t1": 19.63,
+         "bar": 8,
+         "beat": 2,
+         "endBar": 9,
+         "endBeat": 0,
+         "c": "Am7"
+        },
+        {
+         "t0": 19.63,
+         "t1": 20.721,
+         "bar": 9,
+         "beat": 0,
+         "endBar": 9,
+         "endBeat": 2,
+         "c": "Dm7"
+        },
+        {
+         "t0": 20.721,
+         "t1": 21.812,
+         "bar": 9,
+         "beat": 2,
+         "endBar": 10,
+         "endBeat": 0,
+         "c": "G7"
+        },
+        {
+         "t0": 21.812,
+         "t1": 22.904,
+         "bar": 10,
+         "beat": 0,
+         "endBar": 10,
+         "endBeat": 2,
+         "c": "C"
+        },
+        {
+         "t0": 22.904,
+         "t1": 23.995,
+         "bar": 10,
+         "beat": 2,
+         "endBar": 11,
+         "endBeat": 0,
+         "c": "F"
+        },
+        {
+         "t0": 23.995,
+         "t1": 26.178,
+         "bar": 11,
+         "beat": 0,
+         "endBar": 12,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 26.178,
+         "t1": 27.269,
+         "bar": 12,
+         "beat": 0,
+         "endBar": 12,
+         "endBeat": 2,
+         "c": "Cmaj7"
+        },
+        {
+         "t0": 27.269,
+         "t1": 28.36,
+         "bar": 12,
+         "beat": 2,
+         "endBar": 13,
+         "endBeat": 0,
+         "c": "Am7"
+        },
+        {
+         "t0": 28.36,
+         "t1": 29.452,
+         "bar": 13,
+         "beat": 0,
+         "endBar": 13,
+         "endBeat": 2,
+         "c": "Dm7"
+        },
+        {
+         "t0": 29.452,
+         "t1": 30.543,
+         "bar": 13,
+         "beat": 2,
+         "endBar": 14,
+         "endBeat": 0,
+         "c": "G7"
+        },
+        {
+         "t0": 30.543,
+         "t1": 31.634,
+         "bar": 14,
+         "beat": 0,
+         "endBar": 14,
+         "endBeat": 2,
+         "c": "C"
+        },
+        {
+         "t0": 31.634,
+         "t1": 32.726,
+         "bar": 14,
+         "beat": 2,
+         "endBar": 15,
+         "endBeat": 0,
+         "c": "F"
+        },
+        {
+         "t0": 32.726,
+         "t1": 34.908,
+         "bar": 15,
+         "beat": 0,
+         "endBar": 16,
+         "endBeat": 0,
+         "c": "G"
+        }
+       ]
+      },
+      "bp_base": {
+       "method": "chords-from-notes-v1",
+       "score": {
+        "frames": 3491,
+        "root": 0.9974219421369235,
+        "majmin": 0.9974219421369235,
+        "sevenths": 0.49871097106846174,
+        "seventhFrames": 1746,
+        "seventhRecall": 0,
+        "triadFrames": 1745,
+        "falseSeventh": 0,
+        "triadOnTriads": 0.9977077363896848,
+        "counts": {
+         "root": 3482,
+         "majmin": 3482,
+         "sevenths": 1741,
+         "rec7": 0,
+         "false7": 0,
+         "tri3": 1741
+        },
+        "changes": {
+         "ref": 27,
+         "est": 27,
+         "hit": 27,
+         "P": 1,
+         "R": 1,
+         "F": 1,
+         "perBar": 1.6876416358270214
+        },
+        "confusion": {
+         "maj7>maj": 436,
+         "min7>min": 871,
+         "7>maj": 437,
+         "maj>maj": 1745,
+         "maj7>min": 1,
+         "min7>maj": 1
+        }
+       },
+       "regions": [
+        {
+         "t0": 0,
+         "t1": 1.088,
+         "bar": 0,
+         "beat": 0,
+         "endBar": 0,
+         "endBeat": 2,
+         "c": "C"
+        },
+        {
+         "t0": 1.088,
+         "t1": 2.18,
+         "bar": 0,
+         "beat": 2,
+         "endBar": 1,
+         "endBeat": 0,
+         "c": "Am"
+        },
+        {
+         "t0": 2.18,
+         "t1": 3.271,
+         "bar": 1,
+         "beat": 0,
+         "endBar": 1,
+         "endBeat": 2,
+         "c": "Dm"
+        },
+        {
+         "t0": 3.271,
+         "t1": 4.362,
+         "bar": 1,
+         "beat": 2,
+         "endBar": 2,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 4.362,
+         "t1": 5.454,
+         "bar": 2,
+         "beat": 0,
+         "endBar": 2,
+         "endBeat": 2,
+         "c": "C"
+        },
+        {
+         "t0": 5.454,
+         "t1": 6.545,
+         "bar": 2,
+         "beat": 2,
+         "endBar": 3,
+         "endBeat": 0,
+         "c": "F"
+        },
+        {
+         "t0": 6.545,
+         "t1": 8.728,
+         "bar": 3,
+         "beat": 0,
+         "endBar": 4,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 8.728,
+         "t1": 9.819,
+         "bar": 4,
+         "beat": 0,
+         "endBar": 4,
+         "endBeat": 2,
+         "c": "C"
+        },
+        {
+         "t0": 9.819,
+         "t1": 10.911,
+         "bar": 4,
+         "beat": 2,
+         "endBar": 5,
+         "endBeat": 0,
+         "c": "Am"
+        },
+        {
+         "t0": 10.911,
+         "t1": 12.002,
+         "bar": 5,
+         "beat": 0,
+         "endBar": 5,
+         "endBeat": 2,
+         "c": "Dm"
+        },
+        {
+         "t0": 12.002,
+         "t1": 13.093,
+         "bar": 5,
+         "beat": 2,
+         "endBar": 6,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 13.093,
+         "t1": 14.179,
+         "bar": 6,
+         "beat": 0,
+         "endBar": 6,
+         "endBeat": 2,
+         "c": "C"
+        },
+        {
+         "t0": 14.179,
+         "t1": 15.264,
+         "bar": 6,
+         "beat": 2,
+         "endBar": 7,
+         "endBeat": 0,
+         "c": "F"
+        },
+        {
+         "t0": 15.264,
+         "t1": 17.447,
+         "bar": 7,
+         "beat": 0,
+         "endBar": 8,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 17.447,
+         "t1": 18.538,
+         "bar": 8,
+         "beat": 0,
+         "endBar": 8,
+         "endBeat": 2,
+         "c": "C"
+        },
+        {
+         "t0": 18.538,
+         "t1": 19.63,
+         "bar": 8,
+         "beat": 2,
+         "endBar": 9,
+         "endBeat": 0,
+         "c": "Am"
+        },
+        {
+         "t0": 19.63,
+         "t1": 20.721,
+         "bar": 9,
+         "beat": 0,
+         "endBar": 9,
+         "endBeat": 2,
+         "c": "Dm"
+        },
+        {
+         "t0": 20.721,
+         "t1": 21.812,
+         "bar": 9,
+         "beat": 2,
+         "endBar": 10,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 21.812,
+         "t1": 22.904,
+         "bar": 10,
+         "beat": 0,
+         "endBar": 10,
+         "endBeat": 2,
+         "c": "C"
+        },
+        {
+         "t0": 22.904,
+         "t1": 23.995,
+         "bar": 10,
+         "beat": 2,
+         "endBar": 11,
+         "endBeat": 0,
+         "c": "F"
+        },
+        {
+         "t0": 23.995,
+         "t1": 26.178,
+         "bar": 11,
+         "beat": 0,
+         "endBar": 12,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 26.178,
+         "t1": 27.269,
+         "bar": 12,
+         "beat": 0,
+         "endBar": 12,
+         "endBeat": 2,
+         "c": "C"
+        },
+        {
+         "t0": 27.269,
+         "t1": 28.36,
+         "bar": 12,
+         "beat": 2,
+         "endBar": 13,
+         "endBeat": 0,
+         "c": "Am"
+        },
+        {
+         "t0": 28.36,
+         "t1": 29.452,
+         "bar": 13,
+         "beat": 0,
+         "endBar": 13,
+         "endBeat": 2,
+         "c": "Dm"
+        },
+        {
+         "t0": 29.452,
+         "t1": 30.543,
+         "bar": 13,
+         "beat": 2,
+         "endBar": 14,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 30.543,
+         "t1": 31.634,
+         "bar": 14,
+         "beat": 0,
+         "endBar": 14,
+         "endBeat": 2,
+         "c": "C"
+        },
+        {
+         "t0": 31.634,
+         "t1": 32.726,
+         "bar": 14,
+         "beat": 2,
+         "endBar": 15,
+         "endBeat": 0,
+         "c": "F"
+        },
+        {
+         "t0": 32.726,
+         "t1": 34.908,
+         "bar": 15,
+         "beat": 0,
+         "endBar": 16,
+         "endBeat": 0,
+         "c": "G"
+        }
+       ]
+      },
+      "exact_base": {
+       "method": "chords-from-notes-v1",
+       "score": {
+        "frames": 3491,
+        "root": 0.9974219421369235,
+        "majmin": 0.9974219421369235,
+        "sevenths": 0.49871097106846174,
+        "seventhFrames": 1746,
+        "seventhRecall": 0,
+        "triadFrames": 1745,
+        "falseSeventh": 0,
+        "triadOnTriads": 0.9977077363896848,
+        "counts": {
+         "root": 3482,
+         "majmin": 3482,
+         "sevenths": 1741,
+         "rec7": 0,
+         "false7": 0,
+         "tri3": 1741
+        },
+        "changes": {
+         "ref": 27,
+         "est": 27,
+         "hit": 27,
+         "P": 1,
+         "R": 1,
+         "F": 1,
+         "perBar": 1.6876416358270214
+        },
+        "confusion": {
+         "maj7>maj": 436,
+         "min7>min": 871,
+         "7>maj": 437,
+         "maj>maj": 1745,
+         "maj7>min": 1,
+         "min7>maj": 1
+        }
+       },
+       "regions": [
+        {
+         "t0": 0,
+         "t1": 1.088,
+         "bar": 0,
+         "beat": 0,
+         "endBar": 0,
+         "endBeat": 2,
+         "c": "C"
+        },
+        {
+         "t0": 1.088,
+         "t1": 2.18,
+         "bar": 0,
+         "beat": 2,
+         "endBar": 1,
+         "endBeat": 0,
+         "c": "Am"
+        },
+        {
+         "t0": 2.18,
+         "t1": 3.271,
+         "bar": 1,
+         "beat": 0,
+         "endBar": 1,
+         "endBeat": 2,
+         "c": "Dm"
+        },
+        {
+         "t0": 3.271,
+         "t1": 4.362,
+         "bar": 1,
+         "beat": 2,
+         "endBar": 2,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 4.362,
+         "t1": 5.454,
+         "bar": 2,
+         "beat": 0,
+         "endBar": 2,
+         "endBeat": 2,
+         "c": "C"
+        },
+        {
+         "t0": 5.454,
+         "t1": 6.545,
+         "bar": 2,
+         "beat": 2,
+         "endBar": 3,
+         "endBeat": 0,
+         "c": "F"
+        },
+        {
+         "t0": 6.545,
+         "t1": 8.728,
+         "bar": 3,
+         "beat": 0,
+         "endBar": 4,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 8.728,
+         "t1": 9.819,
+         "bar": 4,
+         "beat": 0,
+         "endBar": 4,
+         "endBeat": 2,
+         "c": "C"
+        },
+        {
+         "t0": 9.819,
+         "t1": 10.911,
+         "bar": 4,
+         "beat": 2,
+         "endBar": 5,
+         "endBeat": 0,
+         "c": "Am"
+        },
+        {
+         "t0": 10.911,
+         "t1": 12.002,
+         "bar": 5,
+         "beat": 0,
+         "endBar": 5,
+         "endBeat": 2,
+         "c": "Dm"
+        },
+        {
+         "t0": 12.002,
+         "t1": 13.093,
+         "bar": 5,
+         "beat": 2,
+         "endBar": 6,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 13.093,
+         "t1": 14.179,
+         "bar": 6,
+         "beat": 0,
+         "endBar": 6,
+         "endBeat": 2,
+         "c": "C"
+        },
+        {
+         "t0": 14.179,
+         "t1": 15.264,
+         "bar": 6,
+         "beat": 2,
+         "endBar": 7,
+         "endBeat": 0,
+         "c": "F"
+        },
+        {
+         "t0": 15.264,
+         "t1": 17.447,
+         "bar": 7,
+         "beat": 0,
+         "endBar": 8,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 17.447,
+         "t1": 18.538,
+         "bar": 8,
+         "beat": 0,
+         "endBar": 8,
+         "endBeat": 2,
+         "c": "C"
+        },
+        {
+         "t0": 18.538,
+         "t1": 19.63,
+         "bar": 8,
+         "beat": 2,
+         "endBar": 9,
+         "endBeat": 0,
+         "c": "Am"
+        },
+        {
+         "t0": 19.63,
+         "t1": 20.721,
+         "bar": 9,
+         "beat": 0,
+         "endBar": 9,
+         "endBeat": 2,
+         "c": "Dm"
+        },
+        {
+         "t0": 20.721,
+         "t1": 21.812,
+         "bar": 9,
+         "beat": 2,
+         "endBar": 10,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 21.812,
+         "t1": 22.904,
+         "bar": 10,
+         "beat": 0,
+         "endBar": 10,
+         "endBeat": 2,
+         "c": "C"
+        },
+        {
+         "t0": 22.904,
+         "t1": 23.995,
+         "bar": 10,
+         "beat": 2,
+         "endBar": 11,
+         "endBeat": 0,
+         "c": "F"
+        },
+        {
+         "t0": 23.995,
+         "t1": 26.178,
+         "bar": 11,
+         "beat": 0,
+         "endBar": 12,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 26.178,
+         "t1": 27.269,
+         "bar": 12,
+         "beat": 0,
+         "endBar": 12,
+         "endBeat": 2,
+         "c": "C"
+        },
+        {
+         "t0": 27.269,
+         "t1": 28.36,
+         "bar": 12,
+         "beat": 2,
+         "endBar": 13,
+         "endBeat": 0,
+         "c": "Am"
+        },
+        {
+         "t0": 28.36,
+         "t1": 29.452,
+         "bar": 13,
+         "beat": 0,
+         "endBar": 13,
+         "endBeat": 2,
+         "c": "Dm"
+        },
+        {
+         "t0": 29.452,
+         "t1": 30.543,
+         "bar": 13,
+         "beat": 2,
+         "endBar": 14,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 30.543,
+         "t1": 31.634,
+         "bar": 14,
+         "beat": 0,
+         "endBar": 14,
+         "endBeat": 2,
+         "c": "C"
+        },
+        {
+         "t0": 31.634,
+         "t1": 32.726,
+         "bar": 14,
+         "beat": 2,
+         "endBar": 15,
+         "endBeat": 0,
+         "c": "F"
+        },
+        {
+         "t0": 32.726,
+         "t1": 34.908,
+         "bar": 15,
+         "beat": 0,
+         "endBar": 16,
+         "endBeat": 0,
+         "c": "G"
+        }
+       ]
+      }
+     },
+     "captureSha256": "580b6f17d76be9d49da1bb0dbf84249119aeb02ba27bfc3f2bd3b08800ccabdd",
+     "notes": 295,
+     "bpm": 110,
+     "barSec": 2.182
+    },
+    {
+     "id": "dev_no_fifth",
+     "split": "dev",
+     "tags": {
+      "style": "no5",
+      "inversion": 0,
+      "bass": "held",
+      "drums": true,
+      "melody": "none",
+      "shape": "sevenths voiced root, third, seventh (no fifth)"
+     },
+     "readings": {
+      "audio": {
+       "method": "chords-v2",
+       "score": {
+        "frames": 3097,
+        "root": 0.9906360994510817,
+        "majmin": 0.9906360994510817,
+        "sevenths": 0,
+        "seventhFrames": 3097,
+        "seventhRecall": 0,
+        "triadFrames": 0,
+        "falseSeventh": null,
+        "triadOnTriads": null,
+        "counts": {
+         "root": 3068,
+         "majmin": 3068,
+         "sevenths": 0,
+         "rec7": 0,
+         "false7": 0,
+         "tri3": 0
+        },
+        "changes": {
+         "ref": 15,
+         "est": 16,
+         "hit": 15,
+         "P": 0.9375,
+         "R": 1,
+         "F": 0.967741935483871,
+         "perBar": 0.9997503207532278
+        },
+        "confusion": {
+         "maj7>maj": 750,
+         "min7>min": 1547,
+         "min7>maj": 1,
+         "7>maj": 774,
+         "maj7>min": 25
+        }
+       },
+       "regions": [
+        {
+         "t0": 0,
+         "t1": 1.936,
+         "bar": 0,
+         "beat": 0,
+         "endBar": 1,
+         "endBeat": 0,
+         "c": "F"
+        },
+        {
+         "t0": 1.936,
+         "t1": 3.863,
+         "bar": 1,
+         "beat": 0,
+         "endBar": 2,
+         "endBeat": 0,
+         "c": "Em"
+        },
+        {
+         "t0": 3.863,
+         "t1": 5.802,
+         "bar": 2,
+         "beat": 0,
+         "endBar": 3,
+         "endBeat": 0,
+         "c": "Dm"
+        },
+        {
+         "t0": 5.802,
+         "t1": 7.741,
+         "bar": 3,
+         "beat": 0,
+         "endBar": 4,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 7.741,
+         "t1": 9.438,
+         "bar": 4,
+         "beat": 0,
+         "endBar": 4,
+         "endBeat": 3.5,
+         "c": "F"
+        },
+        {
+         "t0": 9.438,
+         "t1": 9.68,
+         "bar": 4,
+         "beat": 3.5,
+         "endBar": 5,
+         "endBeat": 0,
+         "c": "Am"
+        },
+        {
+         "t0": 9.68,
+         "t1": 11.607,
+         "bar": 5,
+         "beat": 0,
+         "endBar": 6,
+         "endBeat": 0,
+         "c": "Em"
+        },
+        {
+         "t0": 11.607,
+         "t1": 13.546,
+         "bar": 6,
+         "beat": 0,
+         "endBar": 7,
+         "endBeat": 0,
+         "c": "Dm"
+        },
+        {
+         "t0": 13.546,
+         "t1": 15.485,
+         "bar": 7,
+         "beat": 0,
+         "endBar": 8,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 15.485,
+         "t1": 17.412,
+         "bar": 8,
+         "beat": 0,
+         "endBar": 9,
+         "endBeat": 0,
+         "c": "F"
+        },
+        {
+         "t0": 17.412,
+         "t1": 19.351,
+         "bar": 9,
+         "beat": 0,
+         "endBar": 10,
+         "endBeat": 0,
+         "c": "Em"
+        },
+        {
+         "t0": 19.351,
+         "t1": 21.29,
+         "bar": 10,
+         "beat": 0,
+         "endBar": 11,
+         "endBeat": 0,
+         "c": "Dm"
+        },
+        {
+         "t0": 21.29,
+         "t1": 23.229,
+         "bar": 11,
+         "beat": 0,
+         "endBar": 12,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 23.229,
+         "t1": 25.156,
+         "bar": 12,
+         "beat": 0,
+         "endBar": 13,
+         "endBeat": 0,
+         "c": "F"
+        },
+        {
+         "t0": 25.156,
+         "t1": 27.095,
+         "bar": 13,
+         "beat": 0,
+         "endBar": 14,
+         "endBeat": 0,
+         "c": "Em"
+        },
+        {
+         "t0": 27.095,
+         "t1": 29.034,
+         "bar": 14,
+         "beat": 0,
+         "endBar": 15,
+         "endBeat": 0,
+         "c": "Dm"
+        },
+        {
+         "t0": 29.034,
+         "t1": 30.973,
+         "bar": 15,
+         "beat": 0,
+         "endBar": 16,
+         "endBeat": 0,
+         "c": "G"
+        }
+       ]
+      },
+      "bp": {
+       "method": "chords-from-notes-v2",
+       "score": {
+        "frames": 3097,
+        "root": 0.9670649015175977,
+        "majmin": 0.9670649015175977,
+        "sevenths": 0.9670649015175977,
+        "seventhFrames": 3097,
+        "seventhRecall": 0.9670649015175977,
+        "triadFrames": 0,
+        "falseSeventh": null,
+        "triadOnTriads": null,
+        "counts": {
+         "root": 2995,
+         "majmin": 2995,
+         "sevenths": 2995,
+         "rec7": 2995,
+         "false7": 0,
+         "tri3": 0
+        },
+        "changes": {
+         "ref": 15,
+         "est": 15,
+         "hit": 11,
+         "P": 0.7333333333333333,
+         "R": 0.7333333333333333,
+         "F": 0.7333333333333333,
+         "perBar": 0.9372659257061511
+        },
+        "confusion": {
+         "maj7>maj7": 773,
+         "min7>min7": 1450,
+         "min7>7": 98,
+         "7>7": 774,
+         "maj7>7": 1,
+         "maj7>min7": 1
+        }
+       },
+       "regions": [
+        {
+         "t0": 0,
+         "t1": 1.936,
+         "bar": 0,
+         "beat": 0,
+         "endBar": 1,
+         "endBeat": 0,
+         "c": "Fmaj7"
+        },
+        {
+         "t0": 1.936,
+         "t1": 3.863,
+         "bar": 1,
+         "beat": 0,
+         "endBar": 2,
+         "endBeat": 0,
+         "c": "Em7"
+        },
+        {
+         "t0": 3.863,
+         "t1": 5.56,
+         "bar": 2,
+         "beat": 0,
+         "endBar": 2,
+         "endBeat": 3.5,
+         "c": "Dm7"
+        },
+        {
+         "t0": 5.56,
+         "t1": 7.741,
+         "bar": 2,
+         "beat": 3.5,
+         "endBar": 4,
+         "endBeat": 0,
+         "c": "G7"
+        },
+        {
+         "t0": 7.741,
+         "t1": 9.68,
+         "bar": 4,
+         "beat": 0,
+         "endBar": 5,
+         "endBeat": 0,
+         "c": "Fmaj7"
+        },
+        {
+         "t0": 9.68,
+         "t1": 11.607,
+         "bar": 5,
+         "beat": 0,
+         "endBar": 6,
+         "endBeat": 0,
+         "c": "Em7"
+        },
+        {
+         "t0": 11.607,
+         "t1": 13.304,
+         "bar": 6,
+         "beat": 0,
+         "endBar": 6,
+         "endBeat": 3.5,
+         "c": "Dm7"
+        },
+        {
+         "t0": 13.304,
+         "t1": 15.485,
+         "bar": 6,
+         "beat": 3.5,
+         "endBar": 8,
+         "endBeat": 0,
+         "c": "G7"
+        },
+        {
+         "t0": 15.485,
+         "t1": 17.412,
+         "bar": 8,
+         "beat": 0,
+         "endBar": 9,
+         "endBeat": 0,
+         "c": "Fmaj7"
+        },
+        {
+         "t0": 17.412,
+         "t1": 19.351,
+         "bar": 9,
+         "beat": 0,
+         "endBar": 10,
+         "endBeat": 0,
+         "c": "Em7"
+        },
+        {
+         "t0": 19.351,
+         "t1": 21.048,
+         "bar": 10,
+         "beat": 0,
+         "endBar": 10,
+         "endBeat": 3.5,
+         "c": "Dm7"
+        },
+        {
+         "t0": 21.048,
+         "t1": 23.229,
+         "bar": 10,
+         "beat": 3.5,
+         "endBar": 12,
+         "endBeat": 0,
+         "c": "G7"
+        },
+        {
+         "t0": 23.229,
+         "t1": 25.156,
+         "bar": 12,
+         "beat": 0,
+         "endBar": 13,
+         "endBeat": 0,
+         "c": "Fmaj7"
+        },
+        {
+         "t0": 25.156,
+         "t1": 27.095,
+         "bar": 13,
+         "beat": 0,
+         "endBar": 14,
+         "endBeat": 0,
+         "c": "Em7"
+        },
+        {
+         "t0": 27.095,
+         "t1": 28.791,
+         "bar": 14,
+         "beat": 0,
+         "endBar": 14,
+         "endBeat": 3.5,
+         "c": "Dm7"
+        },
+        {
+         "t0": 28.791,
+         "t1": 30.973,
+         "bar": 14,
+         "beat": 3.5,
+         "endBar": 16,
+         "endBeat": 0,
+         "c": "G7"
+        }
+       ]
+      },
+      "exact": {
+       "method": "chords-from-notes-v2",
+       "score": {
+        "frames": 3097,
+        "root": 0.9983855343881175,
+        "majmin": 0.9983855343881175,
+        "sevenths": 0.9983855343881175,
+        "seventhFrames": 3097,
+        "seventhRecall": 0.9983855343881175,
+        "triadFrames": 0,
+        "falseSeventh": null,
+        "triadOnTriads": null,
+        "counts": {
+         "root": 3092,
+         "majmin": 3092,
+         "sevenths": 3092,
+         "rec7": 3092,
+         "false7": 0,
+         "tri3": 0
+        },
+        "changes": {
+         "ref": 15,
+         "est": 15,
+         "hit": 15,
+         "P": 1,
+         "R": 1,
+         "F": 1,
+         "perBar": 0.9372659257061511
+        },
+        "confusion": {
+         "maj7>maj7": 773,
+         "min7>min7": 1547,
+         "min7>7": 1,
+         "7>7": 774,
+         "maj7>7": 1,
+         "maj7>min7": 1
+        }
+       },
+       "regions": [
+        {
+         "t0": 0,
+         "t1": 1.936,
+         "bar": 0,
+         "beat": 0,
+         "endBar": 1,
+         "endBeat": 0,
+         "c": "Fmaj7"
+        },
+        {
+         "t0": 1.936,
+         "t1": 3.863,
+         "bar": 1,
+         "beat": 0,
+         "endBar": 2,
+         "endBeat": 0,
+         "c": "Em7"
+        },
+        {
+         "t0": 3.863,
+         "t1": 5.802,
+         "bar": 2,
+         "beat": 0,
+         "endBar": 3,
+         "endBeat": 0,
+         "c": "Dm7"
+        },
+        {
+         "t0": 5.802,
+         "t1": 7.741,
+         "bar": 3,
+         "beat": 0,
+         "endBar": 4,
+         "endBeat": 0,
+         "c": "G7"
+        },
+        {
+         "t0": 7.741,
+         "t1": 9.68,
+         "bar": 4,
+         "beat": 0,
+         "endBar": 5,
+         "endBeat": 0,
+         "c": "Fmaj7"
+        },
+        {
+         "t0": 9.68,
+         "t1": 11.607,
+         "bar": 5,
+         "beat": 0,
+         "endBar": 6,
+         "endBeat": 0,
+         "c": "Em7"
+        },
+        {
+         "t0": 11.607,
+         "t1": 13.546,
+         "bar": 6,
+         "beat": 0,
+         "endBar": 7,
+         "endBeat": 0,
+         "c": "Dm7"
+        },
+        {
+         "t0": 13.546,
+         "t1": 15.485,
+         "bar": 7,
+         "beat": 0,
+         "endBar": 8,
+         "endBeat": 0,
+         "c": "G7"
+        },
+        {
+         "t0": 15.485,
+         "t1": 17.412,
+         "bar": 8,
+         "beat": 0,
+         "endBar": 9,
+         "endBeat": 0,
+         "c": "Fmaj7"
+        },
+        {
+         "t0": 17.412,
+         "t1": 19.351,
+         "bar": 9,
+         "beat": 0,
+         "endBar": 10,
+         "endBeat": 0,
+         "c": "Em7"
+        },
+        {
+         "t0": 19.351,
+         "t1": 21.29,
+         "bar": 10,
+         "beat": 0,
+         "endBar": 11,
+         "endBeat": 0,
+         "c": "Dm7"
+        },
+        {
+         "t0": 21.29,
+         "t1": 23.229,
+         "bar": 11,
+         "beat": 0,
+         "endBar": 12,
+         "endBeat": 0,
+         "c": "G7"
+        },
+        {
+         "t0": 23.229,
+         "t1": 25.156,
+         "bar": 12,
+         "beat": 0,
+         "endBar": 13,
+         "endBeat": 0,
+         "c": "Fmaj7"
+        },
+        {
+         "t0": 25.156,
+         "t1": 27.095,
+         "bar": 13,
+         "beat": 0,
+         "endBar": 14,
+         "endBeat": 0,
+         "c": "Em7"
+        },
+        {
+         "t0": 27.095,
+         "t1": 29.034,
+         "bar": 14,
+         "beat": 0,
+         "endBar": 15,
+         "endBeat": 0,
+         "c": "Dm7"
+        },
+        {
+         "t0": 29.034,
+         "t1": 30.973,
+         "bar": 15,
+         "beat": 0,
+         "endBar": 16,
+         "endBeat": 0,
+         "c": "G7"
+        }
+       ]
+      },
+      "bp_base": {
+       "method": "chords-from-notes-v1",
+       "score": {
+        "frames": 3097,
+        "root": 0.9983855343881175,
+        "majmin": 0.9983855343881175,
+        "sevenths": 0,
+        "seventhFrames": 3097,
+        "seventhRecall": 0,
+        "triadFrames": 0,
+        "falseSeventh": null,
+        "triadOnTriads": null,
+        "counts": {
+         "root": 3092,
+         "majmin": 3092,
+         "sevenths": 0,
+         "rec7": 0,
+         "false7": 0,
+         "tri3": 0
+        },
+        "changes": {
+         "ref": 15,
+         "est": 15,
+         "hit": 15,
+         "P": 1,
+         "R": 1,
+         "F": 1,
+         "perBar": 0.9372659257061511
+        },
+        "confusion": {
+         "maj7>maj": 774,
+         "min7>min": 1547,
+         "min7>maj": 1,
+         "7>maj": 774,
+         "maj7>min": 1
+        }
+       },
+       "regions": [
+        {
+         "t0": 0,
+         "t1": 1.936,
+         "bar": 0,
+         "beat": 0,
+         "endBar": 1,
+         "endBeat": 0,
+         "c": "F"
+        },
+        {
+         "t0": 1.936,
+         "t1": 3.863,
+         "bar": 1,
+         "beat": 0,
+         "endBar": 2,
+         "endBeat": 0,
+         "c": "Em"
+        },
+        {
+         "t0": 3.863,
+         "t1": 5.802,
+         "bar": 2,
+         "beat": 0,
+         "endBar": 3,
+         "endBeat": 0,
+         "c": "Dm"
+        },
+        {
+         "t0": 5.802,
+         "t1": 7.741,
+         "bar": 3,
+         "beat": 0,
+         "endBar": 4,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 7.741,
+         "t1": 9.68,
+         "bar": 4,
+         "beat": 0,
+         "endBar": 5,
+         "endBeat": 0,
+         "c": "F"
+        },
+        {
+         "t0": 9.68,
+         "t1": 11.607,
+         "bar": 5,
+         "beat": 0,
+         "endBar": 6,
+         "endBeat": 0,
+         "c": "Em"
+        },
+        {
+         "t0": 11.607,
+         "t1": 13.546,
+         "bar": 6,
+         "beat": 0,
+         "endBar": 7,
+         "endBeat": 0,
+         "c": "Dm"
+        },
+        {
+         "t0": 13.546,
+         "t1": 15.485,
+         "bar": 7,
+         "beat": 0,
+         "endBar": 8,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 15.485,
+         "t1": 17.412,
+         "bar": 8,
+         "beat": 0,
+         "endBar": 9,
+         "endBeat": 0,
+         "c": "F"
+        },
+        {
+         "t0": 17.412,
+         "t1": 19.351,
+         "bar": 9,
+         "beat": 0,
+         "endBar": 10,
+         "endBeat": 0,
+         "c": "Em"
+        },
+        {
+         "t0": 19.351,
+         "t1": 21.29,
+         "bar": 10,
+         "beat": 0,
+         "endBar": 11,
+         "endBeat": 0,
+         "c": "Dm"
+        },
+        {
+         "t0": 21.29,
+         "t1": 23.229,
+         "bar": 11,
+         "beat": 0,
+         "endBar": 12,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 23.229,
+         "t1": 25.156,
+         "bar": 12,
+         "beat": 0,
+         "endBar": 13,
+         "endBeat": 0,
+         "c": "F"
+        },
+        {
+         "t0": 25.156,
+         "t1": 27.095,
+         "bar": 13,
+         "beat": 0,
+         "endBar": 14,
+         "endBeat": 0,
+         "c": "Em"
+        },
+        {
+         "t0": 27.095,
+         "t1": 29.034,
+         "bar": 14,
+         "beat": 0,
+         "endBar": 15,
+         "endBeat": 0,
+         "c": "Dm"
+        },
+        {
+         "t0": 29.034,
+         "t1": 30.973,
+         "bar": 15,
+         "beat": 0,
+         "endBar": 16,
+         "endBeat": 0,
+         "c": "G"
+        }
+       ]
+      },
+      "exact_base": {
+       "method": "chords-from-notes-v1",
+       "score": {
+        "frames": 3097,
+        "root": 0.9983855343881175,
+        "majmin": 0.9983855343881175,
+        "sevenths": 0,
+        "seventhFrames": 3097,
+        "seventhRecall": 0,
+        "triadFrames": 0,
+        "falseSeventh": null,
+        "triadOnTriads": null,
+        "counts": {
+         "root": 3092,
+         "majmin": 3092,
+         "sevenths": 0,
+         "rec7": 0,
+         "false7": 0,
+         "tri3": 0
+        },
+        "changes": {
+         "ref": 15,
+         "est": 15,
+         "hit": 15,
+         "P": 1,
+         "R": 1,
+         "F": 1,
+         "perBar": 0.9372659257061511
+        },
+        "confusion": {
+         "maj7>maj": 774,
+         "min7>min": 1547,
+         "min7>maj": 1,
+         "7>maj": 774,
+         "maj7>min": 1
+        }
+       },
+       "regions": [
+        {
+         "t0": 0,
+         "t1": 1.936,
+         "bar": 0,
+         "beat": 0,
+         "endBar": 1,
+         "endBeat": 0,
+         "c": "F"
+        },
+        {
+         "t0": 1.936,
+         "t1": 3.863,
+         "bar": 1,
+         "beat": 0,
+         "endBar": 2,
+         "endBeat": 0,
+         "c": "Em"
+        },
+        {
+         "t0": 3.863,
+         "t1": 5.802,
+         "bar": 2,
+         "beat": 0,
+         "endBar": 3,
+         "endBeat": 0,
+         "c": "Dm"
+        },
+        {
+         "t0": 5.802,
+         "t1": 7.741,
+         "bar": 3,
+         "beat": 0,
+         "endBar": 4,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 7.741,
+         "t1": 9.68,
+         "bar": 4,
+         "beat": 0,
+         "endBar": 5,
+         "endBeat": 0,
+         "c": "F"
+        },
+        {
+         "t0": 9.68,
+         "t1": 11.607,
+         "bar": 5,
+         "beat": 0,
+         "endBar": 6,
+         "endBeat": 0,
+         "c": "Em"
+        },
+        {
+         "t0": 11.607,
+         "t1": 13.546,
+         "bar": 6,
+         "beat": 0,
+         "endBar": 7,
+         "endBeat": 0,
+         "c": "Dm"
+        },
+        {
+         "t0": 13.546,
+         "t1": 15.485,
+         "bar": 7,
+         "beat": 0,
+         "endBar": 8,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 15.485,
+         "t1": 17.412,
+         "bar": 8,
+         "beat": 0,
+         "endBar": 9,
+         "endBeat": 0,
+         "c": "F"
+        },
+        {
+         "t0": 17.412,
+         "t1": 19.351,
+         "bar": 9,
+         "beat": 0,
+         "endBar": 10,
+         "endBeat": 0,
+         "c": "Em"
+        },
+        {
+         "t0": 19.351,
+         "t1": 21.29,
+         "bar": 10,
+         "beat": 0,
+         "endBar": 11,
+         "endBeat": 0,
+         "c": "Dm"
+        },
+        {
+         "t0": 21.29,
+         "t1": 23.229,
+         "bar": 11,
+         "beat": 0,
+         "endBar": 12,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 23.229,
+         "t1": 25.156,
+         "bar": 12,
+         "beat": 0,
+         "endBar": 13,
+         "endBeat": 0,
+         "c": "F"
+        },
+        {
+         "t0": 25.156,
+         "t1": 27.095,
+         "bar": 13,
+         "beat": 0,
+         "endBar": 14,
+         "endBeat": 0,
+         "c": "Em"
+        },
+        {
+         "t0": 27.095,
+         "t1": 29.034,
+         "bar": 14,
+         "beat": 0,
+         "endBar": 15,
+         "endBeat": 0,
+         "c": "Dm"
+        },
+        {
+         "t0": 29.034,
+         "t1": 30.973,
+         "bar": 15,
+         "beat": 0,
+         "endBar": 16,
+         "endBeat": 0,
+         "c": "G"
+        }
+       ]
+      }
+     },
+     "captureSha256": "156726ff51ce76981de34bbf58e0c37613575769c601e921e1ba20ec195e7ea7",
+     "notes": 255,
+     "bpm": 124,
+     "barSec": 1.935
+    },
+    {
+     "id": "dev_open_dom",
+     "split": "dev",
+     "tags": {
+      "style": "open",
+      "inversion": 0,
+      "bass": "808",
+      "drums": true,
+      "melody": "scale",
+      "shape": "dominant sevenths, open voicing, filler melody"
+     },
+     "readings": {
+      "audio": {
+       "method": "chords-v2",
+       "score": {
+        "frames": 3840,
+        "root": 0.9989583333333333,
+        "majmin": 0.9989583333333333,
+        "sevenths": 0,
+        "seventhFrames": 3840,
+        "seventhRecall": 0,
+        "triadFrames": 0,
+        "falseSeventh": null,
+        "triadOnTriads": null,
+        "counts": {
+         "root": 3836,
+         "majmin": 3836,
+         "sevenths": 0,
+         "rec7": 0,
+         "false7": 0,
+         "tri3": 0
+        },
+        "changes": {
+         "ref": 15,
+         "est": 15,
+         "hit": 15,
+         "P": 1,
+         "R": 1,
+         "F": 1,
+         "perBar": 0.9375
+        },
+        "confusion": {
+         "7>maj": 3840
+        }
+       },
+       "regions": [
+        {
+         "t0": 0,
+         "t1": 2.4,
+         "bar": 0,
+         "beat": 0,
+         "endBar": 1,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 2.4,
+         "t1": 4.804,
+         "bar": 1,
+         "beat": 0,
+         "endBar": 2,
+         "endBeat": 0,
+         "c": "F"
+        },
+        {
+         "t0": 4.804,
+         "t1": 7.195,
+         "bar": 2,
+         "beat": 0,
+         "endBar": 3,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 7.195,
+         "t1": 9.599,
+         "bar": 3,
+         "beat": 0,
+         "endBar": 4,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 9.599,
+         "t1": 12.002,
+         "bar": 4,
+         "beat": 0,
+         "endBar": 5,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 12.002,
+         "t1": 14.393,
+         "bar": 5,
+         "beat": 0,
+         "endBar": 6,
+         "endBeat": 0,
+         "c": "F"
+        },
+        {
+         "t0": 14.393,
+         "t1": 16.797,
+         "bar": 6,
+         "beat": 0,
+         "endBar": 7,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 16.797,
+         "t1": 19.2,
+         "bar": 7,
+         "beat": 0,
+         "endBar": 8,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 19.2,
+         "t1": 21.592,
+         "bar": 8,
+         "beat": 0,
+         "endBar": 9,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 21.592,
+         "t1": 23.995,
+         "bar": 9,
+         "beat": 0,
+         "endBar": 10,
+         "endBeat": 0,
+         "c": "F"
+        },
+        {
+         "t0": 23.995,
+         "t1": 26.398,
+         "bar": 10,
+         "beat": 0,
+         "endBar": 11,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 26.398,
+         "t1": 28.802,
+         "bar": 11,
+         "beat": 0,
+         "endBar": 12,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 28.802,
+         "t1": 31.193,
+         "bar": 12,
+         "beat": 0,
+         "endBar": 13,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 31.193,
+         "t1": 33.596,
+         "bar": 13,
+         "beat": 0,
+         "endBar": 14,
+         "endBeat": 0,
+         "c": "F"
+        },
+        {
+         "t0": 33.596,
+         "t1": 36,
+         "bar": 14,
+         "beat": 0,
+         "endBar": 15,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 36,
+         "t1": 38.403,
+         "bar": 15,
+         "beat": 0,
+         "endBar": 16,
+         "endBeat": 0,
+         "c": "G"
+        }
+       ]
+      },
+      "bp": {
+       "method": "chords-from-notes-v2",
+       "score": {
+        "frames": 3840,
+        "root": 0.9989583333333333,
+        "majmin": 0.9989583333333333,
+        "sevenths": 0.93671875,
+        "seventhFrames": 3840,
+        "seventhRecall": 0.93671875,
+        "triadFrames": 0,
+        "falseSeventh": null,
+        "triadOnTriads": null,
+        "counts": {
+         "root": 3836,
+         "majmin": 3836,
+         "sevenths": 3597,
+         "rec7": 3597,
+         "false7": 0,
+         "tri3": 0
+        },
+        "changes": {
+         "ref": 15,
+         "est": 15,
+         "hit": 15,
+         "P": 1,
+         "R": 1,
+         "F": 1,
+         "perBar": 0.9375
+        },
+        "confusion": {
+         "7>7": 3601,
+         "7>maj": 239
+        }
+       },
+       "regions": [
+        {
+         "t0": 0,
+         "t1": 2.4,
+         "bar": 0,
+         "beat": 0,
+         "endBar": 1,
+         "endBeat": 0,
+         "c": "C7"
+        },
+        {
+         "t0": 2.4,
+         "t1": 4.804,
+         "bar": 1,
+         "beat": 0,
+         "endBar": 2,
+         "endBeat": 0,
+         "c": "F7"
+        },
+        {
+         "t0": 4.804,
+         "t1": 7.195,
+         "bar": 2,
+         "beat": 0,
+         "endBar": 3,
+         "endBeat": 0,
+         "c": "C7"
+        },
+        {
+         "t0": 7.195,
+         "t1": 9.599,
+         "bar": 3,
+         "beat": 0,
+         "endBar": 4,
+         "endBeat": 0,
+         "c": "G7"
+        },
+        {
+         "t0": 9.599,
+         "t1": 12.002,
+         "bar": 4,
+         "beat": 0,
+         "endBar": 5,
+         "endBeat": 0,
+         "c": "C7"
+        },
+        {
+         "t0": 12.002,
+         "t1": 14.393,
+         "bar": 5,
+         "beat": 0,
+         "endBar": 6,
+         "endBeat": 0,
+         "c": "F7"
+        },
+        {
+         "t0": 14.393,
+         "t1": 16.797,
+         "bar": 6,
+         "beat": 0,
+         "endBar": 7,
+         "endBeat": 0,
+         "c": "C7"
+        },
+        {
+         "t0": 16.797,
+         "t1": 19.2,
+         "bar": 7,
+         "beat": 0,
+         "endBar": 8,
+         "endBeat": 0,
+         "c": "G7"
+        },
+        {
+         "t0": 19.2,
+         "t1": 21.592,
+         "bar": 8,
+         "beat": 0,
+         "endBar": 9,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 21.592,
+         "t1": 23.995,
+         "bar": 9,
+         "beat": 0,
+         "endBar": 10,
+         "endBeat": 0,
+         "c": "F7"
+        },
+        {
+         "t0": 23.995,
+         "t1": 26.398,
+         "bar": 10,
+         "beat": 0,
+         "endBar": 11,
+         "endBeat": 0,
+         "c": "C7"
+        },
+        {
+         "t0": 26.398,
+         "t1": 28.802,
+         "bar": 11,
+         "beat": 0,
+         "endBar": 12,
+         "endBeat": 0,
+         "c": "G7"
+        },
+        {
+         "t0": 28.802,
+         "t1": 31.193,
+         "bar": 12,
+         "beat": 0,
+         "endBar": 13,
+         "endBeat": 0,
+         "c": "C7"
+        },
+        {
+         "t0": 31.193,
+         "t1": 33.596,
+         "bar": 13,
+         "beat": 0,
+         "endBar": 14,
+         "endBeat": 0,
+         "c": "F7"
+        },
+        {
+         "t0": 33.596,
+         "t1": 36,
+         "bar": 14,
+         "beat": 0,
+         "endBar": 15,
+         "endBeat": 0,
+         "c": "C7"
+        },
+        {
+         "t0": 36,
+         "t1": 38.403,
+         "bar": 15,
+         "beat": 0,
+         "endBar": 16,
+         "endBeat": 0,
+         "c": "G7"
+        }
+       ]
+      },
+      "exact": {
+       "method": "chords-from-notes-v2",
+       "score": {
+        "frames": 3840,
+        "root": 0.9989583333333333,
+        "majmin": 0.9989583333333333,
+        "sevenths": 0.9989583333333333,
+        "seventhFrames": 3840,
+        "seventhRecall": 0.9989583333333333,
+        "triadFrames": 0,
+        "falseSeventh": null,
+        "triadOnTriads": null,
+        "counts": {
+         "root": 3836,
+         "majmin": 3836,
+         "sevenths": 3836,
+         "rec7": 3836,
+         "false7": 0,
+         "tri3": 0
+        },
+        "changes": {
+         "ref": 15,
+         "est": 15,
+         "hit": 15,
+         "P": 1,
+         "R": 1,
+         "F": 1,
+         "perBar": 0.9375
+        },
+        "confusion": {
+         "7>7": 3840
+        }
+       },
+       "regions": [
+        {
+         "t0": 0,
+         "t1": 2.4,
+         "bar": 0,
+         "beat": 0,
+         "endBar": 1,
+         "endBeat": 0,
+         "c": "C7"
+        },
+        {
+         "t0": 2.4,
+         "t1": 4.804,
+         "bar": 1,
+         "beat": 0,
+         "endBar": 2,
+         "endBeat": 0,
+         "c": "F7"
+        },
+        {
+         "t0": 4.804,
+         "t1": 7.195,
+         "bar": 2,
+         "beat": 0,
+         "endBar": 3,
+         "endBeat": 0,
+         "c": "C7"
+        },
+        {
+         "t0": 7.195,
+         "t1": 9.599,
+         "bar": 3,
+         "beat": 0,
+         "endBar": 4,
+         "endBeat": 0,
+         "c": "G7"
+        },
+        {
+         "t0": 9.599,
+         "t1": 12.002,
+         "bar": 4,
+         "beat": 0,
+         "endBar": 5,
+         "endBeat": 0,
+         "c": "C7"
+        },
+        {
+         "t0": 12.002,
+         "t1": 14.393,
+         "bar": 5,
+         "beat": 0,
+         "endBar": 6,
+         "endBeat": 0,
+         "c": "F7"
+        },
+        {
+         "t0": 14.393,
+         "t1": 16.797,
+         "bar": 6,
+         "beat": 0,
+         "endBar": 7,
+         "endBeat": 0,
+         "c": "C7"
+        },
+        {
+         "t0": 16.797,
+         "t1": 19.2,
+         "bar": 7,
+         "beat": 0,
+         "endBar": 8,
+         "endBeat": 0,
+         "c": "G7"
+        },
+        {
+         "t0": 19.2,
+         "t1": 21.592,
+         "bar": 8,
+         "beat": 0,
+         "endBar": 9,
+         "endBeat": 0,
+         "c": "C7"
+        },
+        {
+         "t0": 21.592,
+         "t1": 23.995,
+         "bar": 9,
+         "beat": 0,
+         "endBar": 10,
+         "endBeat": 0,
+         "c": "F7"
+        },
+        {
+         "t0": 23.995,
+         "t1": 26.398,
+         "bar": 10,
+         "beat": 0,
+         "endBar": 11,
+         "endBeat": 0,
+         "c": "C7"
+        },
+        {
+         "t0": 26.398,
+         "t1": 28.802,
+         "bar": 11,
+         "beat": 0,
+         "endBar": 12,
+         "endBeat": 0,
+         "c": "G7"
+        },
+        {
+         "t0": 28.802,
+         "t1": 31.193,
+         "bar": 12,
+         "beat": 0,
+         "endBar": 13,
+         "endBeat": 0,
+         "c": "C7"
+        },
+        {
+         "t0": 31.193,
+         "t1": 33.596,
+         "bar": 13,
+         "beat": 0,
+         "endBar": 14,
+         "endBeat": 0,
+         "c": "F7"
+        },
+        {
+         "t0": 33.596,
+         "t1": 36,
+         "bar": 14,
+         "beat": 0,
+         "endBar": 15,
+         "endBeat": 0,
+         "c": "C7"
+        },
+        {
+         "t0": 36,
+         "t1": 38.403,
+         "bar": 15,
+         "beat": 0,
+         "endBar": 16,
+         "endBeat": 0,
+         "c": "G7"
+        }
+       ]
+      },
+      "bp_base": {
+       "method": "chords-from-notes-v1",
+       "score": {
+        "frames": 3840,
+        "root": 0.9989583333333333,
+        "majmin": 0.9989583333333333,
+        "sevenths": 0,
+        "seventhFrames": 3840,
+        "seventhRecall": 0,
+        "triadFrames": 0,
+        "falseSeventh": null,
+        "triadOnTriads": null,
+        "counts": {
+         "root": 3836,
+         "majmin": 3836,
+         "sevenths": 0,
+         "rec7": 0,
+         "false7": 0,
+         "tri3": 0
+        },
+        "changes": {
+         "ref": 15,
+         "est": 15,
+         "hit": 15,
+         "P": 1,
+         "R": 1,
+         "F": 1,
+         "perBar": 0.9375
+        },
+        "confusion": {
+         "7>maj": 3840
+        }
+       },
+       "regions": [
+        {
+         "t0": 0,
+         "t1": 2.4,
+         "bar": 0,
+         "beat": 0,
+         "endBar": 1,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 2.4,
+         "t1": 4.804,
+         "bar": 1,
+         "beat": 0,
+         "endBar": 2,
+         "endBeat": 0,
+         "c": "F"
+        },
+        {
+         "t0": 4.804,
+         "t1": 7.195,
+         "bar": 2,
+         "beat": 0,
+         "endBar": 3,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 7.195,
+         "t1": 9.599,
+         "bar": 3,
+         "beat": 0,
+         "endBar": 4,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 9.599,
+         "t1": 12.002,
+         "bar": 4,
+         "beat": 0,
+         "endBar": 5,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 12.002,
+         "t1": 14.393,
+         "bar": 5,
+         "beat": 0,
+         "endBar": 6,
+         "endBeat": 0,
+         "c": "F"
+        },
+        {
+         "t0": 14.393,
+         "t1": 16.797,
+         "bar": 6,
+         "beat": 0,
+         "endBar": 7,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 16.797,
+         "t1": 19.2,
+         "bar": 7,
+         "beat": 0,
+         "endBar": 8,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 19.2,
+         "t1": 21.592,
+         "bar": 8,
+         "beat": 0,
+         "endBar": 9,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 21.592,
+         "t1": 23.995,
+         "bar": 9,
+         "beat": 0,
+         "endBar": 10,
+         "endBeat": 0,
+         "c": "F"
+        },
+        {
+         "t0": 23.995,
+         "t1": 26.398,
+         "bar": 10,
+         "beat": 0,
+         "endBar": 11,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 26.398,
+         "t1": 28.802,
+         "bar": 11,
+         "beat": 0,
+         "endBar": 12,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 28.802,
+         "t1": 31.193,
+         "bar": 12,
+         "beat": 0,
+         "endBar": 13,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 31.193,
+         "t1": 33.596,
+         "bar": 13,
+         "beat": 0,
+         "endBar": 14,
+         "endBeat": 0,
+         "c": "F"
+        },
+        {
+         "t0": 33.596,
+         "t1": 36,
+         "bar": 14,
+         "beat": 0,
+         "endBar": 15,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 36,
+         "t1": 38.403,
+         "bar": 15,
+         "beat": 0,
+         "endBar": 16,
+         "endBeat": 0,
+         "c": "G"
+        }
+       ]
+      },
+      "exact_base": {
+       "method": "chords-from-notes-v1",
+       "score": {
+        "frames": 3840,
+        "root": 0.9989583333333333,
+        "majmin": 0.9989583333333333,
+        "sevenths": 0,
+        "seventhFrames": 3840,
+        "seventhRecall": 0,
+        "triadFrames": 0,
+        "falseSeventh": null,
+        "triadOnTriads": null,
+        "counts": {
+         "root": 3836,
+         "majmin": 3836,
+         "sevenths": 0,
+         "rec7": 0,
+         "false7": 0,
+         "tri3": 0
+        },
+        "changes": {
+         "ref": 15,
+         "est": 15,
+         "hit": 15,
+         "P": 1,
+         "R": 1,
+         "F": 1,
+         "perBar": 0.9375
+        },
+        "confusion": {
+         "7>maj": 3840
+        }
+       },
+       "regions": [
+        {
+         "t0": 0,
+         "t1": 2.4,
+         "bar": 0,
+         "beat": 0,
+         "endBar": 1,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 2.4,
+         "t1": 4.804,
+         "bar": 1,
+         "beat": 0,
+         "endBar": 2,
+         "endBeat": 0,
+         "c": "F"
+        },
+        {
+         "t0": 4.804,
+         "t1": 7.195,
+         "bar": 2,
+         "beat": 0,
+         "endBar": 3,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 7.195,
+         "t1": 9.599,
+         "bar": 3,
+         "beat": 0,
+         "endBar": 4,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 9.599,
+         "t1": 12.002,
+         "bar": 4,
+         "beat": 0,
+         "endBar": 5,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 12.002,
+         "t1": 14.393,
+         "bar": 5,
+         "beat": 0,
+         "endBar": 6,
+         "endBeat": 0,
+         "c": "F"
+        },
+        {
+         "t0": 14.393,
+         "t1": 16.797,
+         "bar": 6,
+         "beat": 0,
+         "endBar": 7,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 16.797,
+         "t1": 19.2,
+         "bar": 7,
+         "beat": 0,
+         "endBar": 8,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 19.2,
+         "t1": 21.592,
+         "bar": 8,
+         "beat": 0,
+         "endBar": 9,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 21.592,
+         "t1": 23.995,
+         "bar": 9,
+         "beat": 0,
+         "endBar": 10,
+         "endBeat": 0,
+         "c": "F"
+        },
+        {
+         "t0": 23.995,
+         "t1": 26.398,
+         "bar": 10,
+         "beat": 0,
+         "endBar": 11,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 26.398,
+         "t1": 28.802,
+         "bar": 11,
+         "beat": 0,
+         "endBar": 12,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 28.802,
+         "t1": 31.193,
+         "bar": 12,
+         "beat": 0,
+         "endBar": 13,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 31.193,
+         "t1": 33.596,
+         "bar": 13,
+         "beat": 0,
+         "endBar": 14,
+         "endBeat": 0,
+         "c": "F"
+        },
+        {
+         "t0": 33.596,
+         "t1": 36,
+         "bar": 14,
+         "beat": 0,
+         "endBar": 15,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 36,
+         "t1": 38.403,
+         "bar": 15,
+         "beat": 0,
+         "endBar": 16,
+         "endBeat": 0,
+         "c": "G"
+        }
+       ]
+      }
+     },
+     "captureSha256": "24ee33f13a4bbb6f6364dd1068517641f41354d72eea240358ff0080e470c24f",
+     "notes": 326,
+     "bpm": 100,
+     "barSec": 2.4
+    },
+    {
+     "id": "dev_passing7",
+     "split": "dev",
+     "tags": {
+      "style": "close",
+      "inversion": 0,
+      "bass": "held",
+      "drums": true,
+      "melody": "passing7",
+      "shape": "TRAP: triads, the melody passes through each one's seventh",
+      "trap": "triad"
+     },
+     "readings": {
+      "audio": {
+       "method": "chords-v2",
+       "score": {
+        "frames": 3254,
+        "root": 0.9984634296250768,
+        "majmin": 0.9984634296250768,
+        "sevenths": 0.9984634296250768,
+        "seventhFrames": 0,
+        "seventhRecall": null,
+        "triadFrames": 3254,
+        "falseSeventh": 0,
+        "triadOnTriads": 0.9984634296250768,
+        "counts": {
+         "root": 3249,
+         "majmin": 3249,
+         "sevenths": 3249,
+         "rec7": 0,
+         "false7": 0,
+         "tri3": 3249
+        },
+        "changes": {
+         "ref": 15,
+         "est": 15,
+         "hit": 15,
+         "P": 1,
+         "R": 1,
+         "F": 1,
+         "perBar": 0.9375473037325691
+        },
+        "confusion": {
+         "maj>maj": 2439,
+         "maj>min": 1,
+         "min>min": 812,
+         "min>maj": 2
+        }
+       },
+       "regions": [
+        {
+         "t0": 0,
+         "t1": 2.029,
+         "bar": 0,
+         "beat": 0,
+         "endBar": 1,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 2.029,
+         "t1": 4.061,
+         "bar": 1,
+         "beat": 0,
+         "endBar": 2,
+         "endBeat": 0,
+         "c": "F"
+        },
+        {
+         "t0": 4.061,
+         "t1": 6.104,
+         "bar": 2,
+         "beat": 0,
+         "endBar": 3,
+         "endBeat": 0,
+         "c": "Am"
+        },
+        {
+         "t0": 6.104,
+         "t1": 8.136,
+         "bar": 3,
+         "beat": 0,
+         "endBar": 4,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 8.136,
+         "t1": 10.168,
+         "bar": 4,
+         "beat": 0,
+         "endBar": 5,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 10.168,
+         "t1": 12.199,
+         "bar": 5,
+         "beat": 0,
+         "endBar": 6,
+         "endBeat": 0,
+         "c": "F"
+        },
+        {
+         "t0": 12.199,
+         "t1": 14.231,
+         "bar": 6,
+         "beat": 0,
+         "endBar": 7,
+         "endBeat": 0,
+         "c": "Am"
+        },
+        {
+         "t0": 14.231,
+         "t1": 16.274,
+         "bar": 7,
+         "beat": 0,
+         "endBar": 8,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 16.274,
+         "t1": 18.306,
+         "bar": 8,
+         "beat": 0,
+         "endBar": 9,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 18.306,
+         "t1": 20.338,
+         "bar": 9,
+         "beat": 0,
+         "endBar": 10,
+         "endBeat": 0,
+         "c": "F"
+        },
+        {
+         "t0": 20.338,
+         "t1": 22.37,
+         "bar": 10,
+         "beat": 0,
+         "endBar": 11,
+         "endBeat": 0,
+         "c": "Am"
+        },
+        {
+         "t0": 22.37,
+         "t1": 24.401,
+         "bar": 11,
+         "beat": 0,
+         "endBar": 12,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 24.401,
+         "t1": 26.433,
+         "bar": 12,
+         "beat": 0,
+         "endBar": 13,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 26.433,
+         "t1": 28.476,
+         "bar": 13,
+         "beat": 0,
+         "endBar": 14,
+         "endBeat": 0,
+         "c": "F"
+        },
+        {
+         "t0": 28.476,
+         "t1": 30.508,
+         "bar": 14,
+         "beat": 0,
+         "endBar": 15,
+         "endBeat": 0,
+         "c": "Am"
+        },
+        {
+         "t0": 30.508,
+         "t1": 32.54,
+         "bar": 15,
+         "beat": 0,
+         "endBar": 16,
+         "endBeat": 0,
+         "c": "G"
+        }
+       ]
+      },
+      "bp": {
+       "method": "chords-from-notes-v2",
+       "score": {
+        "frames": 3254,
+        "root": 0.9984634296250768,
+        "majmin": 0.9984634296250768,
+        "sevenths": 0.9984634296250768,
+        "seventhFrames": 0,
+        "seventhRecall": null,
+        "triadFrames": 3254,
+        "falseSeventh": 0,
+        "triadOnTriads": 0.9984634296250768,
+        "counts": {
+         "root": 3249,
+         "majmin": 3249,
+         "sevenths": 3249,
+         "rec7": 0,
+         "false7": 0,
+         "tri3": 3249
+        },
+        "changes": {
+         "ref": 15,
+         "est": 15,
+         "hit": 15,
+         "P": 1,
+         "R": 1,
+         "F": 1,
+         "perBar": 0.9375473037325691
+        },
+        "confusion": {
+         "maj>maj": 2439,
+         "maj>min": 1,
+         "min>min": 812,
+         "min>maj": 2
+        }
+       },
+       "regions": [
+        {
+         "t0": 0,
+         "t1": 2.029,
+         "bar": 0,
+         "beat": 0,
+         "endBar": 1,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 2.029,
+         "t1": 4.061,
+         "bar": 1,
+         "beat": 0,
+         "endBar": 2,
+         "endBeat": 0,
+         "c": "F"
+        },
+        {
+         "t0": 4.061,
+         "t1": 6.104,
+         "bar": 2,
+         "beat": 0,
+         "endBar": 3,
+         "endBeat": 0,
+         "c": "Am"
+        },
+        {
+         "t0": 6.104,
+         "t1": 8.136,
+         "bar": 3,
+         "beat": 0,
+         "endBar": 4,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 8.136,
+         "t1": 10.168,
+         "bar": 4,
+         "beat": 0,
+         "endBar": 5,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 10.168,
+         "t1": 12.199,
+         "bar": 5,
+         "beat": 0,
+         "endBar": 6,
+         "endBeat": 0,
+         "c": "F"
+        },
+        {
+         "t0": 12.199,
+         "t1": 14.231,
+         "bar": 6,
+         "beat": 0,
+         "endBar": 7,
+         "endBeat": 0,
+         "c": "Am"
+        },
+        {
+         "t0": 14.231,
+         "t1": 16.274,
+         "bar": 7,
+         "beat": 0,
+         "endBar": 8,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 16.274,
+         "t1": 18.306,
+         "bar": 8,
+         "beat": 0,
+         "endBar": 9,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 18.306,
+         "t1": 20.338,
+         "bar": 9,
+         "beat": 0,
+         "endBar": 10,
+         "endBeat": 0,
+         "c": "F"
+        },
+        {
+         "t0": 20.338,
+         "t1": 22.37,
+         "bar": 10,
+         "beat": 0,
+         "endBar": 11,
+         "endBeat": 0,
+         "c": "Am"
+        },
+        {
+         "t0": 22.37,
+         "t1": 24.401,
+         "bar": 11,
+         "beat": 0,
+         "endBar": 12,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 24.401,
+         "t1": 26.433,
+         "bar": 12,
+         "beat": 0,
+         "endBar": 13,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 26.433,
+         "t1": 28.476,
+         "bar": 13,
+         "beat": 0,
+         "endBar": 14,
+         "endBeat": 0,
+         "c": "F"
+        },
+        {
+         "t0": 28.476,
+         "t1": 30.508,
+         "bar": 14,
+         "beat": 0,
+         "endBar": 15,
+         "endBeat": 0,
+         "c": "Am"
+        },
+        {
+         "t0": 30.508,
+         "t1": 32.54,
+         "bar": 15,
+         "beat": 0,
+         "endBar": 16,
+         "endBeat": 0,
+         "c": "G"
+        }
+       ]
+      },
+      "exact": {
+       "method": "chords-from-notes-v2",
+       "score": {
+        "frames": 3254,
+        "root": 0.9757221880762139,
+        "majmin": 0.9757221880762139,
+        "sevenths": 0.9757221880762139,
+        "seventhFrames": 0,
+        "seventhRecall": null,
+        "triadFrames": 3254,
+        "falseSeventh": 0,
+        "triadOnTriads": 0.9757221880762139,
+        "counts": {
+         "root": 3175,
+         "majmin": 3175,
+         "sevenths": 3175,
+         "rec7": 0,
+         "false7": 0,
+         "tri3": 3175
+        },
+        "changes": {
+         "ref": 15,
+         "est": 15,
+         "hit": 12,
+         "P": 0.8,
+         "R": 0.8,
+         "F": 0.8000000000000002,
+         "perBar": 0.9375473037325691
+        },
+        "confusion": {
+         "maj>maj": 2440,
+         "min>maj": 77,
+         "min>min": 737
+        }
+       },
+       "regions": [
+        {
+         "t0": 0,
+         "t1": 2.029,
+         "bar": 0,
+         "beat": 0,
+         "endBar": 1,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 2.029,
+         "t1": 4.316,
+         "bar": 1,
+         "beat": 0,
+         "endBar": 2,
+         "endBeat": 0.5,
+         "c": "F"
+        },
+        {
+         "t0": 4.316,
+         "t1": 6.104,
+         "bar": 2,
+         "beat": 0.5,
+         "endBar": 3,
+         "endBeat": 0,
+         "c": "Am"
+        },
+        {
+         "t0": 6.104,
+         "t1": 8.136,
+         "bar": 3,
+         "beat": 0,
+         "endBar": 4,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 8.136,
+         "t1": 10.168,
+         "bar": 4,
+         "beat": 0,
+         "endBar": 5,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 10.168,
+         "t1": 12.453,
+         "bar": 5,
+         "beat": 0,
+         "endBar": 6,
+         "endBeat": 0.5,
+         "c": "F"
+        },
+        {
+         "t0": 12.453,
+         "t1": 14.231,
+         "bar": 6,
+         "beat": 0.5,
+         "endBar": 7,
+         "endBeat": 0,
+         "c": "Am"
+        },
+        {
+         "t0": 14.231,
+         "t1": 16.274,
+         "bar": 7,
+         "beat": 0,
+         "endBar": 8,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 16.274,
+         "t1": 18.306,
+         "bar": 8,
+         "beat": 0,
+         "endBar": 9,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 18.306,
+         "t1": 20.592,
+         "bar": 9,
+         "beat": 0,
+         "endBar": 10,
+         "endBeat": 0.5,
+         "c": "F"
+        },
+        {
+         "t0": 20.592,
+         "t1": 22.37,
+         "bar": 10,
+         "beat": 0.5,
+         "endBar": 11,
+         "endBeat": 0,
+         "c": "Am"
+        },
+        {
+         "t0": 22.37,
+         "t1": 24.401,
+         "bar": 11,
+         "beat": 0,
+         "endBar": 12,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 24.401,
+         "t1": 26.433,
+         "bar": 12,
+         "beat": 0,
+         "endBar": 13,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 26.433,
+         "t1": 28.476,
+         "bar": 13,
+         "beat": 0,
+         "endBar": 14,
+         "endBeat": 0,
+         "c": "F"
+        },
+        {
+         "t0": 28.476,
+         "t1": 30.508,
+         "bar": 14,
+         "beat": 0,
+         "endBar": 15,
+         "endBeat": 0,
+         "c": "Am"
+        },
+        {
+         "t0": 30.508,
+         "t1": 32.54,
+         "bar": 15,
+         "beat": 0,
+         "endBar": 16,
+         "endBeat": 0,
+         "c": "G"
+        }
+       ]
+      },
+      "bp_base": {
+       "method": "chords-from-notes-v1",
+       "score": {
+        "frames": 3254,
+        "root": 0.9984634296250768,
+        "majmin": 0.9984634296250768,
+        "sevenths": 0.9984634296250768,
+        "seventhFrames": 0,
+        "seventhRecall": null,
+        "triadFrames": 3254,
+        "falseSeventh": 0,
+        "triadOnTriads": 0.9984634296250768,
+        "counts": {
+         "root": 3249,
+         "majmin": 3249,
+         "sevenths": 3249,
+         "rec7": 0,
+         "false7": 0,
+         "tri3": 3249
+        },
+        "changes": {
+         "ref": 15,
+         "est": 15,
+         "hit": 15,
+         "P": 1,
+         "R": 1,
+         "F": 1,
+         "perBar": 0.9375473037325691
+        },
+        "confusion": {
+         "maj>maj": 2439,
+         "maj>min": 1,
+         "min>min": 812,
+         "min>maj": 2
+        }
+       },
+       "regions": [
+        {
+         "t0": 0,
+         "t1": 2.029,
+         "bar": 0,
+         "beat": 0,
+         "endBar": 1,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 2.029,
+         "t1": 4.061,
+         "bar": 1,
+         "beat": 0,
+         "endBar": 2,
+         "endBeat": 0,
+         "c": "F"
+        },
+        {
+         "t0": 4.061,
+         "t1": 6.104,
+         "bar": 2,
+         "beat": 0,
+         "endBar": 3,
+         "endBeat": 0,
+         "c": "Am"
+        },
+        {
+         "t0": 6.104,
+         "t1": 8.136,
+         "bar": 3,
+         "beat": 0,
+         "endBar": 4,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 8.136,
+         "t1": 10.168,
+         "bar": 4,
+         "beat": 0,
+         "endBar": 5,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 10.168,
+         "t1": 12.199,
+         "bar": 5,
+         "beat": 0,
+         "endBar": 6,
+         "endBeat": 0,
+         "c": "F"
+        },
+        {
+         "t0": 12.199,
+         "t1": 14.231,
+         "bar": 6,
+         "beat": 0,
+         "endBar": 7,
+         "endBeat": 0,
+         "c": "Am"
+        },
+        {
+         "t0": 14.231,
+         "t1": 16.274,
+         "bar": 7,
+         "beat": 0,
+         "endBar": 8,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 16.274,
+         "t1": 18.306,
+         "bar": 8,
+         "beat": 0,
+         "endBar": 9,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 18.306,
+         "t1": 20.338,
+         "bar": 9,
+         "beat": 0,
+         "endBar": 10,
+         "endBeat": 0,
+         "c": "F"
+        },
+        {
+         "t0": 20.338,
+         "t1": 22.37,
+         "bar": 10,
+         "beat": 0,
+         "endBar": 11,
+         "endBeat": 0,
+         "c": "Am"
+        },
+        {
+         "t0": 22.37,
+         "t1": 24.401,
+         "bar": 11,
+         "beat": 0,
+         "endBar": 12,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 24.401,
+         "t1": 26.433,
+         "bar": 12,
+         "beat": 0,
+         "endBar": 13,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 26.433,
+         "t1": 28.476,
+         "bar": 13,
+         "beat": 0,
+         "endBar": 14,
+         "endBeat": 0,
+         "c": "F"
+        },
+        {
+         "t0": 28.476,
+         "t1": 30.508,
+         "bar": 14,
+         "beat": 0,
+         "endBar": 15,
+         "endBeat": 0,
+         "c": "Am"
+        },
+        {
+         "t0": 30.508,
+         "t1": 32.54,
+         "bar": 15,
+         "beat": 0,
+         "endBar": 16,
+         "endBeat": 0,
+         "c": "G"
+        }
+       ]
+      },
+      "exact_base": {
+       "method": "chords-from-notes-v1",
+       "score": {
+        "frames": 3254,
+        "root": 0.9757221880762139,
+        "majmin": 0.9757221880762139,
+        "sevenths": 0.9757221880762139,
+        "seventhFrames": 0,
+        "seventhRecall": null,
+        "triadFrames": 3254,
+        "falseSeventh": 0,
+        "triadOnTriads": 0.9757221880762139,
+        "counts": {
+         "root": 3175,
+         "majmin": 3175,
+         "sevenths": 3175,
+         "rec7": 0,
+         "false7": 0,
+         "tri3": 3175
+        },
+        "changes": {
+         "ref": 15,
+         "est": 15,
+         "hit": 12,
+         "P": 0.8,
+         "R": 0.8,
+         "F": 0.8000000000000002,
+         "perBar": 0.9375473037325691
+        },
+        "confusion": {
+         "maj>maj": 2440,
+         "min>maj": 77,
+         "min>min": 737
+        }
+       },
+       "regions": [
+        {
+         "t0": 0,
+         "t1": 2.029,
+         "bar": 0,
+         "beat": 0,
+         "endBar": 1,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 2.029,
+         "t1": 4.316,
+         "bar": 1,
+         "beat": 0,
+         "endBar": 2,
+         "endBeat": 0.5,
+         "c": "F"
+        },
+        {
+         "t0": 4.316,
+         "t1": 6.104,
+         "bar": 2,
+         "beat": 0.5,
+         "endBar": 3,
+         "endBeat": 0,
+         "c": "Am"
+        },
+        {
+         "t0": 6.104,
+         "t1": 8.136,
+         "bar": 3,
+         "beat": 0,
+         "endBar": 4,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 8.136,
+         "t1": 10.168,
+         "bar": 4,
+         "beat": 0,
+         "endBar": 5,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 10.168,
+         "t1": 12.453,
+         "bar": 5,
+         "beat": 0,
+         "endBar": 6,
+         "endBeat": 0.5,
+         "c": "F"
+        },
+        {
+         "t0": 12.453,
+         "t1": 14.231,
+         "bar": 6,
+         "beat": 0.5,
+         "endBar": 7,
+         "endBeat": 0,
+         "c": "Am"
+        },
+        {
+         "t0": 14.231,
+         "t1": 16.274,
+         "bar": 7,
+         "beat": 0,
+         "endBar": 8,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 16.274,
+         "t1": 18.306,
+         "bar": 8,
+         "beat": 0,
+         "endBar": 9,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 18.306,
+         "t1": 20.592,
+         "bar": 9,
+         "beat": 0,
+         "endBar": 10,
+         "endBeat": 0.5,
+         "c": "F"
+        },
+        {
+         "t0": 20.592,
+         "t1": 22.37,
+         "bar": 10,
+         "beat": 0.5,
+         "endBar": 11,
+         "endBeat": 0,
+         "c": "Am"
+        },
+        {
+         "t0": 22.37,
+         "t1": 24.401,
+         "bar": 11,
+         "beat": 0,
+         "endBar": 12,
+         "endBeat": 0,
+         "c": "G"
+        },
+        {
+         "t0": 24.401,
+         "t1": 26.433,
+         "bar": 12,
+         "beat": 0,
+         "endBar": 13,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 26.433,
+         "t1": 28.476,
+         "bar": 13,
+         "beat": 0,
+         "endBar": 14,
+         "endBeat": 0,
+         "c": "F"
+        },
+        {
+         "t0": 28.476,
+         "t1": 30.508,
+         "bar": 14,
+         "beat": 0,
+         "endBar": 15,
+         "endBeat": 0,
+         "c": "Am"
+        },
+        {
+         "t0": 30.508,
+         "t1": 32.54,
+         "bar": 15,
+         "beat": 0,
+         "endBar": 16,
+         "endBeat": 0,
+         "c": "G"
+        }
+       ]
+      }
+     },
+     "captureSha256": "b81ac3dc002bdb7346ea461246200d1189e4dee92a2180cc94a5e9380b438f34",
+     "notes": 372,
+     "bpm": 118,
+     "barSec": 2.034
+    },
+    {
+     "id": "dev_subset_root",
+     "split": "dev",
+     "tags": {
+      "style": "close",
+      "inversion": 0,
+      "bass": "808",
+      "drums": true,
+      "melody": "none",
+      "shape": "TRAP for the root: C vs Am7 (same upper notes but A), Cmaj7 vs Em; only the bass decides"
+     },
+     "readings": {
+      "audio": {
+       "method": "chords-v2",
+       "score": {
+        "frames": 3657,
+        "root": 0.9983593109105825,
+        "majmin": 0.9983593109105825,
+        "sevenths": 0.49876948318293685,
+        "seventhFrames": 1829,
+        "seventhRecall": 0,
+        "triadFrames": 1828,
+        "falseSeventh": 0,
+        "triadOnTriads": 0.9978118161925602,
+        "counts": {
+         "root": 3651,
+         "majmin": 3651,
+         "sevenths": 1824,
+         "rec7": 0,
+         "false7": 0,
+         "tri3": 1824
+        },
+        "changes": {
+         "ref": 15,
+         "est": 15,
+         "hit": 15,
+         "P": 1,
+         "R": 1,
+         "F": 1,
+         "perBar": 0.9376171765122987
+        },
+        "confusion": {
+         "maj>maj": 911,
+         "maj>min": 3,
+         "min7>min": 913,
+         "maj7>maj": 914,
+         "min>min": 913,
+         "min>maj": 1,
+         "min7>maj": 1,
+         "maj7>min": 1
+        }
+       },
+       "regions": [
+        {
+         "t0": 0,
+         "t1": 2.284,
+         "bar": 0,
+         "beat": 0,
+         "endBar": 1,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 2.284,
+         "t1": 4.572,
+         "bar": 1,
+         "beat": 0,
+         "endBar": 2,
+         "endBeat": 0,
+         "c": "Am"
+        },
+        {
+         "t0": 4.572,
+         "t1": 6.859,
+         "bar": 2,
+         "beat": 0,
+         "endBar": 3,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 6.859,
+         "t1": 9.146,
+         "bar": 3,
+         "beat": 0,
+         "endBar": 4,
+         "endBeat": 0,
+         "c": "Em"
+        },
+        {
+         "t0": 9.146,
+         "t1": 11.421,
+         "bar": 4,
+         "beat": 0,
+         "endBar": 5,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 11.421,
+         "t1": 13.709,
+         "bar": 5,
+         "beat": 0,
+         "endBar": 6,
+         "endBeat": 0,
+         "c": "Am"
+        },
+        {
+         "t0": 13.709,
+         "t1": 15.996,
+         "bar": 6,
+         "beat": 0,
+         "endBar": 7,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 15.996,
+         "t1": 18.283,
+         "bar": 7,
+         "beat": 0,
+         "endBar": 8,
+         "endBeat": 0,
+         "c": "Em"
+        },
+        {
+         "t0": 18.283,
+         "t1": 20.57,
+         "bar": 8,
+         "beat": 0,
+         "endBar": 9,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 20.57,
+         "t1": 22.857,
+         "bar": 9,
+         "beat": 0,
+         "endBar": 10,
+         "endBeat": 0,
+         "c": "Am"
+        },
+        {
+         "t0": 22.857,
+         "t1": 25.144,
+         "bar": 10,
+         "beat": 0,
+         "endBar": 11,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 25.144,
+         "t1": 27.431,
+         "bar": 11,
+         "beat": 0,
+         "endBar": 12,
+         "endBeat": 0,
+         "c": "Em"
+        },
+        {
+         "t0": 27.431,
+         "t1": 29.707,
+         "bar": 12,
+         "beat": 0,
+         "endBar": 13,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 29.707,
+         "t1": 31.994,
+         "bar": 13,
+         "beat": 0,
+         "endBar": 14,
+         "endBeat": 0,
+         "c": "Am"
+        },
+        {
+         "t0": 31.994,
+         "t1": 34.281,
+         "bar": 14,
+         "beat": 0,
+         "endBar": 15,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 34.281,
+         "t1": 36.569,
+         "bar": 15,
+         "beat": 0,
+         "endBar": 16,
+         "endBeat": 0,
+         "c": "Em"
+        }
+       ]
+      },
+      "bp": {
+       "method": "chords-from-notes-v2",
+       "score": {
+        "frames": 3657,
+        "root": 0.9983593109105825,
+        "majmin": 0.9983593109105825,
+        "sevenths": 0.9983593109105825,
+        "seventhFrames": 1829,
+        "seventhRecall": 0.9989065062875888,
+        "triadFrames": 1828,
+        "falseSeventh": 0.0010940919037199124,
+        "triadOnTriads": 0.9978118161925602,
+        "counts": {
+         "root": 3651,
+         "majmin": 3651,
+         "sevenths": 3651,
+         "rec7": 1827,
+         "false7": 2,
+         "tri3": 1824
+        },
+        "changes": {
+         "ref": 15,
+         "est": 15,
+         "hit": 15,
+         "P": 1,
+         "R": 1,
+         "F": 1,
+         "perBar": 0.9376171765122987
+        },
+        "confusion": {
+         "maj>maj": 911,
+         "maj>min7": 2,
+         "min7>min7": 913,
+         "maj7>maj7": 914,
+         "min>min": 913,
+         "maj>min": 1,
+         "min>maj": 1,
+         "min7>maj7": 1,
+         "maj7>min": 1
+        }
+       },
+       "regions": [
+        {
+         "t0": 0,
+         "t1": 2.284,
+         "bar": 0,
+         "beat": 0,
+         "endBar": 1,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 2.284,
+         "t1": 4.572,
+         "bar": 1,
+         "beat": 0,
+         "endBar": 2,
+         "endBeat": 0,
+         "c": "Am7"
+        },
+        {
+         "t0": 4.572,
+         "t1": 6.859,
+         "bar": 2,
+         "beat": 0,
+         "endBar": 3,
+         "endBeat": 0,
+         "c": "Cmaj7"
+        },
+        {
+         "t0": 6.859,
+         "t1": 9.146,
+         "bar": 3,
+         "beat": 0,
+         "endBar": 4,
+         "endBeat": 0,
+         "c": "Em"
+        },
+        {
+         "t0": 9.146,
+         "t1": 11.421,
+         "bar": 4,
+         "beat": 0,
+         "endBar": 5,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 11.421,
+         "t1": 13.709,
+         "bar": 5,
+         "beat": 0,
+         "endBar": 6,
+         "endBeat": 0,
+         "c": "Am7"
+        },
+        {
+         "t0": 13.709,
+         "t1": 15.996,
+         "bar": 6,
+         "beat": 0,
+         "endBar": 7,
+         "endBeat": 0,
+         "c": "Cmaj7"
+        },
+        {
+         "t0": 15.996,
+         "t1": 18.283,
+         "bar": 7,
+         "beat": 0,
+         "endBar": 8,
+         "endBeat": 0,
+         "c": "Em"
+        },
+        {
+         "t0": 18.283,
+         "t1": 20.57,
+         "bar": 8,
+         "beat": 0,
+         "endBar": 9,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 20.57,
+         "t1": 22.857,
+         "bar": 9,
+         "beat": 0,
+         "endBar": 10,
+         "endBeat": 0,
+         "c": "Am7"
+        },
+        {
+         "t0": 22.857,
+         "t1": 25.144,
+         "bar": 10,
+         "beat": 0,
+         "endBar": 11,
+         "endBeat": 0,
+         "c": "Cmaj7"
+        },
+        {
+         "t0": 25.144,
+         "t1": 27.431,
+         "bar": 11,
+         "beat": 0,
+         "endBar": 12,
+         "endBeat": 0,
+         "c": "Em"
+        },
+        {
+         "t0": 27.431,
+         "t1": 29.707,
+         "bar": 12,
+         "beat": 0,
+         "endBar": 13,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 29.707,
+         "t1": 31.994,
+         "bar": 13,
+         "beat": 0,
+         "endBar": 14,
+         "endBeat": 0,
+         "c": "Am7"
+        },
+        {
+         "t0": 31.994,
+         "t1": 34.281,
+         "bar": 14,
+         "beat": 0,
+         "endBar": 15,
+         "endBeat": 0,
+         "c": "Cmaj7"
+        },
+        {
+         "t0": 34.281,
+         "t1": 36.569,
+         "bar": 15,
+         "beat": 0,
+         "endBar": 16,
+         "endBeat": 0,
+         "c": "Em"
+        }
+       ]
+      },
+      "exact": {
+       "method": "chords-from-notes-v2",
+       "score": {
+        "frames": 3657,
+        "root": 0.9833196609242548,
+        "majmin": 0.9833196609242548,
+        "sevenths": 0.9833196609242548,
+        "seventhFrames": 1829,
+        "seventhRecall": 0.9994532531437944,
+        "triadFrames": 1828,
+        "falseSeventh": 0.03172866520787746,
+        "triadOnTriads": 0.9671772428884027,
+        "counts": {
+         "root": 3596,
+         "majmin": 3596,
+         "sevenths": 3596,
+         "rec7": 1828,
+         "false7": 58,
+         "tri3": 1768
+        },
+        "changes": {
+         "ref": 15,
+         "est": 15,
+         "hit": 13,
+         "P": 0.8666666666666667,
+         "R": 0.8666666666666667,
+         "F": 0.8666666666666667,
+         "perBar": 0.9376171765122987
+        },
+        "confusion": {
+         "maj>maj": 911,
+         "maj>min7": 2,
+         "min7>min7": 913,
+         "maj7>maj7": 915,
+         "min>min": 857,
+         "maj>min": 1,
+         "min>maj7": 56,
+         "min>maj": 1,
+         "min7>maj7": 1
+        }
+       },
+       "regions": [
+        {
+         "t0": 0,
+         "t1": 2.284,
+         "bar": 0,
+         "beat": 0,
+         "endBar": 1,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 2.284,
+         "t1": 4.572,
+         "bar": 1,
+         "beat": 0,
+         "endBar": 2,
+         "endBeat": 0,
+         "c": "Am7"
+        },
+        {
+         "t0": 4.572,
+         "t1": 6.859,
+         "bar": 2,
+         "beat": 0,
+         "endBar": 3,
+         "endBeat": 0,
+         "c": "Cmaj7"
+        },
+        {
+         "t0": 6.859,
+         "t1": 9.146,
+         "bar": 3,
+         "beat": 0,
+         "endBar": 4,
+         "endBeat": 0,
+         "c": "Em"
+        },
+        {
+         "t0": 9.146,
+         "t1": 11.421,
+         "bar": 4,
+         "beat": 0,
+         "endBar": 5,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 11.421,
+         "t1": 13.709,
+         "bar": 5,
+         "beat": 0,
+         "endBar": 6,
+         "endBeat": 0,
+         "c": "Am7"
+        },
+        {
+         "t0": 13.709,
+         "t1": 16.282,
+         "bar": 6,
+         "beat": 0,
+         "endBar": 7,
+         "endBeat": 0.5,
+         "c": "Cmaj7"
+        },
+        {
+         "t0": 16.282,
+         "t1": 18.283,
+         "bar": 7,
+         "beat": 0.5,
+         "endBar": 8,
+         "endBeat": 0,
+         "c": "Em"
+        },
+        {
+         "t0": 18.283,
+         "t1": 20.57,
+         "bar": 8,
+         "beat": 0,
+         "endBar": 9,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 20.57,
+         "t1": 22.857,
+         "bar": 9,
+         "beat": 0,
+         "endBar": 10,
+         "endBeat": 0,
+         "c": "Am7"
+        },
+        {
+         "t0": 22.857,
+         "t1": 25.144,
+         "bar": 10,
+         "beat": 0,
+         "endBar": 11,
+         "endBeat": 0,
+         "c": "Cmaj7"
+        },
+        {
+         "t0": 25.144,
+         "t1": 27.431,
+         "bar": 11,
+         "beat": 0,
+         "endBar": 12,
+         "endBeat": 0,
+         "c": "Em"
+        },
+        {
+         "t0": 27.431,
+         "t1": 29.707,
+         "bar": 12,
+         "beat": 0,
+         "endBar": 13,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 29.707,
+         "t1": 31.994,
+         "bar": 13,
+         "beat": 0,
+         "endBar": 14,
+         "endBeat": 0,
+         "c": "Am7"
+        },
+        {
+         "t0": 31.994,
+         "t1": 34.567,
+         "bar": 14,
+         "beat": 0,
+         "endBar": 15,
+         "endBeat": 0.5,
+         "c": "Cmaj7"
+        },
+        {
+         "t0": 34.567,
+         "t1": 36.569,
+         "bar": 15,
+         "beat": 0.5,
+         "endBar": 16,
+         "endBeat": 0,
+         "c": "Em"
+        }
+       ]
+      },
+      "bp_base": {
+       "method": "chords-from-notes-v1",
+       "score": {
+        "frames": 3657,
+        "root": 0.9983593109105825,
+        "majmin": 0.9983593109105825,
+        "sevenths": 0.49876948318293685,
+        "seventhFrames": 1829,
+        "seventhRecall": 0,
+        "triadFrames": 1828,
+        "falseSeventh": 0,
+        "triadOnTriads": 0.9978118161925602,
+        "counts": {
+         "root": 3651,
+         "majmin": 3651,
+         "sevenths": 1824,
+         "rec7": 0,
+         "false7": 0,
+         "tri3": 1824
+        },
+        "changes": {
+         "ref": 15,
+         "est": 15,
+         "hit": 15,
+         "P": 1,
+         "R": 1,
+         "F": 1,
+         "perBar": 0.9376171765122987
+        },
+        "confusion": {
+         "maj>maj": 911,
+         "maj>min": 3,
+         "min7>min": 913,
+         "maj7>maj": 914,
+         "min>min": 913,
+         "min>maj": 1,
+         "min7>maj": 1,
+         "maj7>min": 1
+        }
+       },
+       "regions": [
+        {
+         "t0": 0,
+         "t1": 2.284,
+         "bar": 0,
+         "beat": 0,
+         "endBar": 1,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 2.284,
+         "t1": 4.572,
+         "bar": 1,
+         "beat": 0,
+         "endBar": 2,
+         "endBeat": 0,
+         "c": "Am"
+        },
+        {
+         "t0": 4.572,
+         "t1": 6.859,
+         "bar": 2,
+         "beat": 0,
+         "endBar": 3,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 6.859,
+         "t1": 9.146,
+         "bar": 3,
+         "beat": 0,
+         "endBar": 4,
+         "endBeat": 0,
+         "c": "Em"
+        },
+        {
+         "t0": 9.146,
+         "t1": 11.421,
+         "bar": 4,
+         "beat": 0,
+         "endBar": 5,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 11.421,
+         "t1": 13.709,
+         "bar": 5,
+         "beat": 0,
+         "endBar": 6,
+         "endBeat": 0,
+         "c": "Am"
+        },
+        {
+         "t0": 13.709,
+         "t1": 15.996,
+         "bar": 6,
+         "beat": 0,
+         "endBar": 7,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 15.996,
+         "t1": 18.283,
+         "bar": 7,
+         "beat": 0,
+         "endBar": 8,
+         "endBeat": 0,
+         "c": "Em"
+        },
+        {
+         "t0": 18.283,
+         "t1": 20.57,
+         "bar": 8,
+         "beat": 0,
+         "endBar": 9,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 20.57,
+         "t1": 22.857,
+         "bar": 9,
+         "beat": 0,
+         "endBar": 10,
+         "endBeat": 0,
+         "c": "Am"
+        },
+        {
+         "t0": 22.857,
+         "t1": 25.144,
+         "bar": 10,
+         "beat": 0,
+         "endBar": 11,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 25.144,
+         "t1": 27.431,
+         "bar": 11,
+         "beat": 0,
+         "endBar": 12,
+         "endBeat": 0,
+         "c": "Em"
+        },
+        {
+         "t0": 27.431,
+         "t1": 29.707,
+         "bar": 12,
+         "beat": 0,
+         "endBar": 13,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 29.707,
+         "t1": 31.994,
+         "bar": 13,
+         "beat": 0,
+         "endBar": 14,
+         "endBeat": 0,
+         "c": "Am"
+        },
+        {
+         "t0": 31.994,
+         "t1": 34.281,
+         "bar": 14,
+         "beat": 0,
+         "endBar": 15,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 34.281,
+         "t1": 36.569,
+         "bar": 15,
+         "beat": 0,
+         "endBar": 16,
+         "endBeat": 0,
+         "c": "Em"
+        }
+       ]
+      },
+      "exact_base": {
+       "method": "chords-from-notes-v1",
+       "score": {
+        "frames": 3657,
+        "root": 0.9833196609242548,
+        "majmin": 0.9833196609242548,
+        "sevenths": 0.4834563850150396,
+        "seventhFrames": 1829,
+        "seventhRecall": 0,
+        "triadFrames": 1828,
+        "falseSeventh": 0,
+        "triadOnTriads": 0.9671772428884027,
+        "counts": {
+         "root": 3596,
+         "majmin": 3596,
+         "sevenths": 1768,
+         "rec7": 0,
+         "false7": 0,
+         "tri3": 1768
+        },
+        "changes": {
+         "ref": 15,
+         "est": 15,
+         "hit": 13,
+         "P": 0.8666666666666667,
+         "R": 0.8666666666666667,
+         "F": 0.8666666666666667,
+         "perBar": 0.9376171765122987
+        },
+        "confusion": {
+         "maj>maj": 911,
+         "maj>min": 3,
+         "min7>min": 913,
+         "maj7>maj": 915,
+         "min>min": 857,
+         "min>maj": 57,
+         "min7>maj": 1
+        }
+       },
+       "regions": [
+        {
+         "t0": 0,
+         "t1": 2.284,
+         "bar": 0,
+         "beat": 0,
+         "endBar": 1,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 2.284,
+         "t1": 4.572,
+         "bar": 1,
+         "beat": 0,
+         "endBar": 2,
+         "endBeat": 0,
+         "c": "Am"
+        },
+        {
+         "t0": 4.572,
+         "t1": 6.859,
+         "bar": 2,
+         "beat": 0,
+         "endBar": 3,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 6.859,
+         "t1": 9.146,
+         "bar": 3,
+         "beat": 0,
+         "endBar": 4,
+         "endBeat": 0,
+         "c": "Em"
+        },
+        {
+         "t0": 9.146,
+         "t1": 11.421,
+         "bar": 4,
+         "beat": 0,
+         "endBar": 5,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 11.421,
+         "t1": 13.709,
+         "bar": 5,
+         "beat": 0,
+         "endBar": 6,
+         "endBeat": 0,
+         "c": "Am"
+        },
+        {
+         "t0": 13.709,
+         "t1": 16.282,
+         "bar": 6,
+         "beat": 0,
+         "endBar": 7,
+         "endBeat": 0.5,
+         "c": "C"
+        },
+        {
+         "t0": 16.282,
+         "t1": 18.283,
+         "bar": 7,
+         "beat": 0.5,
+         "endBar": 8,
+         "endBeat": 0,
+         "c": "Em"
+        },
+        {
+         "t0": 18.283,
+         "t1": 20.57,
+         "bar": 8,
+         "beat": 0,
+         "endBar": 9,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 20.57,
+         "t1": 22.857,
+         "bar": 9,
+         "beat": 0,
+         "endBar": 10,
+         "endBeat": 0,
+         "c": "Am"
+        },
+        {
+         "t0": 22.857,
+         "t1": 25.144,
+         "bar": 10,
+         "beat": 0,
+         "endBar": 11,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 25.144,
+         "t1": 27.431,
+         "bar": 11,
+         "beat": 0,
+         "endBar": 12,
+         "endBeat": 0,
+         "c": "Em"
+        },
+        {
+         "t0": 27.431,
+         "t1": 29.707,
+         "bar": 12,
+         "beat": 0,
+         "endBar": 13,
+         "endBeat": 0,
+         "c": "C"
+        },
+        {
+         "t0": 29.707,
+         "t1": 31.994,
+         "bar": 13,
+         "beat": 0,
+         "endBar": 14,
+         "endBeat": 0,
+         "c": "Am"
+        },
+        {
+         "t0": 31.994,
+         "t1": 34.567,
+         "bar": 14,
+         "beat": 0,
+         "endBar": 15,
+         "endBeat": 0.5,
+         "c": "C"
+        },
+        {
+         "t0": 34.567,
+         "t1": 36.569,
+         "bar": 15,
+         "beat": 0.5,
+         "endBar": 16,
+         "endBeat": 0,
+         "c": "Em"
+        }
+       ]
+      }
+     },
+     "captureSha256": "0da81b7e26e0220f267434f178319f2a0f8e067fcb71ae74bde5d8431c42bc46",
+     "notes": 243,
+     "bpm": 105,
+     "barSec": 2.286
+    },
+    {
+     "id": "dev_triad_scale",
+     "split": "dev",
+     "tags": {
+      "style": "close",
+      "inversion": 0,
+      "bass": "held",
+      "drums": true,
+      "melody": "scale",
+      "shape": "TRAP: triads under a random scale melody (the regression songs' filler)",
+      "trap": "triad"
+     },
+     "readings": {
+      "audio": {
+       "method": "chords-v2",
+       "score": {
+        "frames": 3000,
+        "root": 0.9923333333333333,
+        "majmin": 0.9923333333333333,
+        "sevenths": 0.9923333333333333,
+        "seventhFrames": 0,
+        "seventhRecall": null,
+        "triadFrames": 3000,
+        "falseSeventh": 0,
+        "triadOnTriads": 0.9923333333333333,
+        "counts": {
+         "root": 2977,
+         "majmin": 2977,
+         "sevenths": 2977,
+         "rec7": 0,
+         "false7": 0,
+         "tri3": 2977
+        },
+        "changes": {
+         "ref": 15,
+         "est": 15,
+         "hit": 14,
+         "P": 0.9333333333333333,
+         "R": 0.9333333333333333,
+         "F": 0.9333333333333333,
+         "perBar": 0.9375
+        },
+        "confusion": {
+         "min>min": 725,
+         "maj>maj": 2252,
+         "min>maj": 23
+        }
+       },
+       "regions": [
+        {
+         "t0": 0.003,
+         "t1": 1.872,
+         "bar": -1,
+         "beat": 2,
+         "endBar": 0,
+         "endBeat": 2,
+         "c": "Am"
+        },
+        {
+         "t0": 1.872,
+         "t1": 3.747,
+         "bar": 0,
+         "beat": 2,
+         "endBar": 1,
+         "endBeat": 2,
+         "c": "F"
+        },
+        {
+         "t0": 3.747,
+         "t1": 5.622,
+         "bar": 1,
+         "beat": 2,
+         "endBar": 2,
+         "endBeat": 2,
+         "c": "C"
+        },
+        {
+         "t0": 5.622,
+         "t1": 7.497,
+         "bar": 2,
+         "beat": 2,
+         "endBar": 3,
+         "endBeat": 2,
+         "c": "G"
+        },
+        {
+         "t0": 7.497,
+         "t1": 9.372,
+         "bar": 3,
+         "beat": 2,
+         "endBar": 4,
+         "endBeat": 2,
+         "c": "Am"
+        },
+        {
+         "t0": 9.372,
+         "t1": 11.247,
+         "bar": 4,
+         "beat": 2,
+         "endBar": 5,
+         "endBeat": 2,
+         "c": "F"
+        },
+        {
+         "t0": 11.247,
+         "t1": 13.122,
+         "bar": 5,
+         "beat": 2,
+         "endBar": 6,
+         "endBeat": 2,
+         "c": "C"
+        },
+        {
+         "t0": 13.122,
+         "t1": 14.997,
+         "bar": 6,
+         "beat": 2,
+         "endBar": 7,
+         "endBeat": 2,
+         "c": "G"
+        },
+        {
+         "t0": 14.997,
+         "t1": 16.872,
+         "bar": 7,
+         "beat": 2,
+         "endBar": 8,
+         "endBeat": 2,
+         "c": "Am"
+        },
+        {
+         "t0": 16.872,
+         "t1": 18.747,
+         "bar": 8,
+         "beat": 2,
+         "endBar": 9,
+         "endBeat": 2,
+         "c": "F"
+        },
+        {
+         "t0": 18.747,
+         "t1": 20.622,
+         "bar": 9,
+         "beat": 2,
+         "endBar": 10,
+         "endBeat": 2,
+         "c": "C"
+        },
+        {
+         "t0": 20.622,
+         "t1": 22.497,
+         "bar": 10,
+         "beat": 2,
+         "endBar": 11,
+         "endBeat": 2,
+         "c": "G"
+        },
+        {
+         "t0": 22.497,
+         "t1": 24.139,
+         "bar": 11,
+         "beat": 2,
+         "endBar": 12,
+         "endBeat": 1.5,
+         "c": "Am"
+        },
+        {
+         "t0": 24.139,
+         "t1": 26.247,
+         "bar": 12,
+         "beat": 1.5,
+         "endBar": 13,
+         "endBeat": 2,
+         "c": "F"
+        },
+        {
+         "t0": 26.247,
+         "t1": 28.122,
+         "bar": 13,
+         "beat": 2,
+         "endBar": 14,
+         "endBeat": 2,
+         "c": "C"
+        },
+        {
+         "t0": 28.122,
+         "t1": 30.225,
+         "bar": 14,
+         "beat": 2,
+         "endBar": 15,
+         "endBeat": 2.5,
+         "c": "G"
+        },
+        {
+         "t0": 30.225,
+         "t1": 30.926,
+         "bar": 15,
+         "beat": 2.5,
+         "endBar": 16,
+         "endBeat": 0,
+         "c": "–"
+        }
+       ]
+      },
+      "bp": {
+       "method": "chords-from-notes-v2",
+       "score": {
+        "frames": 3000,
+        "root": 0.9843333333333333,
+        "majmin": 0.9843333333333333,
+        "sevenths": 0.9843333333333333,
+        "seventhFrames": 0,
+        "seventhRecall": null,
+        "triadFrames": 3000,
+        "falseSeventh": 0,
+        "triadOnTriads": 0.9843333333333333,
+        "counts": {
+         "root": 2953,
+         "majmin": 2953,
+         "sevenths": 2953,
+         "rec7": 0,
+         "false7": 0,
+         "tri3": 2953
+        },
+        "changes": {
+         "ref": 15,
+         "est": 15,
+         "hit": 13,
+         "P": 0.8666666666666667,
+         "R": 0.8666666666666667,
+         "F": 0.8666666666666667,
+         "perBar": 0.9375
+        },
+        "confusion": {
+         "min>min": 725,
+         "maj>maj": 2252,
+         "min>maj": 23
+        }
+       },
+       "regions": [
+        {
+         "t0": 0.003,
+         "t1": 1.872,
+         "bar": -1,
+         "beat": 2,
+         "endBar": 0,
+         "endBeat": 2,
+         "c": "Am"
+        },
+        {
+         "t0": 1.872,
+         "t1": 3.747,
+         "bar": 0,
+         "beat": 2,
+         "endBar": 1,
+         "endBeat": 2,
+         "c": "F"
+        },
+        {
+         "t0": 3.747,
+         "t1": 5.622,
+         "bar": 1,
+         "beat": 2,
+         "endBar": 2,
+         "endBeat": 2,
+         "c": "C"
+        },
+        {
+         "t0": 5.622,
+         "t1": 7.497,
+         "bar": 2,
+         "beat": 2,
+         "endBar": 3,
+         "endBeat": 2,
+         "c": "G"
+        },
+        {
+         "t0": 7.497,
+         "t1": 9.139,
+         "bar": 3,
+         "beat": 2,
+         "endBar": 4,
+         "endBeat": 1.5,
+         "c": "Am"
+        },
+        {
+         "t0": 9.139,
+         "t1": 11.247,
+         "bar": 4,
+         "beat": 1.5,
+         "endBar": 5,
+         "endBeat": 2,
+         "c": "F"
+        },
+        {
+         "t0": 11.247,
+         "t1": 13.122,
+         "bar": 5,
+         "beat": 2,
+         "endBar": 6,
+         "endBeat": 2,
+         "c": "C"
+        },
+        {
+         "t0": 13.122,
+         "t1": 14.997,
+         "bar": 6,
+         "beat": 2,
+         "endBar": 7,
+         "endBeat": 2,
+         "c": "G"
+        },
+        {
+         "t0": 14.997,
+         "t1": 16.872,
+         "bar": 7,
+         "beat": 2,
+         "endBar": 8,
+         "endBeat": 2,
+         "c": "Am"
+        },
+        {
+         "t0": 16.872,
+         "t1": 18.747,
+         "bar": 8,
+         "beat": 2,
+         "endBar": 9,
+         "endBeat": 2,
+         "c": "F"
+        },
+        {
+         "t0": 18.747,
+         "t1": 20.856,
+         "bar": 9,
+         "beat": 2,
+         "endBar": 10,
+         "endBeat": 2.5,
+         "c": "C"
+        },
+        {
+         "t0": 20.856,
+         "t1": 22.497,
+         "bar": 10,
+         "beat": 2.5,
+         "endBar": 11,
+         "endBeat": 2,
+         "c": "G"
+        },
+        {
+         "t0": 22.497,
+         "t1": 24.372,
+         "bar": 11,
+         "beat": 2,
+         "endBar": 12,
+         "endBeat": 2,
+         "c": "Am"
+        },
+        {
+         "t0": 24.372,
+         "t1": 26.247,
+         "bar": 12,
+         "beat": 2,
+         "endBar": 13,
+         "endBeat": 2,
+         "c": "F"
+        },
+        {
+         "t0": 26.247,
+         "t1": 28.122,
+         "bar": 13,
+         "beat": 2,
+         "endBar": 14,
+         "endBeat": 2,
+         "c": "C"
+        },
+        {
+         "t0": 28.122,
+         "t1": 30.459,
+         "bar": 14,
+         "beat": 2,
+         "endBar": 15,
+         "endBeat": 3,
+         "c": "G"
+        },
+        {
+         "t0": 30.459,
+         "t1": 30.926,
+         "bar": 15,
+         "beat": 3,
+         "endBar": 16,
+         "endBeat": 0,
+         "c": "–"
+        }
+       ]
+      },
+      "exact": {
+       "method": "chords-from-notes-v2",
+       "score": {
+        "frames": 3000,
+        "root": 1,
+        "majmin": 1,
+        "sevenths": 1,
+        "seventhFrames": 0,
+        "seventhRecall": null,
+        "triadFrames": 3000,
+        "falseSeventh": 0,
+        "triadOnTriads": 1,
+        "counts": {
+         "root": 3000,
+         "majmin": 3000,
+         "sevenths": 3000,
+         "rec7": 0,
+         "false7": 0,
+         "tri3": 3000
+        },
+        "changes": {
+         "ref": 15,
+         "est": 15,
+         "hit": 15,
+         "P": 1,
+         "R": 1,
+         "F": 1,
+         "perBar": 0.9375
+        },
+        "confusion": {
+         "min>min": 748,
+         "maj>maj": 2252
+        }
+       },
+       "regions": [
+        {
+         "t0": 0.003,
+         "t1": 1.872,
+         "bar": -1,
+         "beat": 2,
+         "endBar": 0,
+         "endBeat": 2,
+         "c": "Am"
+        },
+        {
+         "t0": 1.872,
+         "t1": 3.747,
+         "bar": 0,
+         "beat": 2,
+         "endBar": 1,
+         "endBeat": 2,
+         "c": "F"
+        },
+        {
+         "t0": 3.747,
+         "t1": 5.622,
+         "bar": 1,
+         "beat": 2,
+         "endBar": 2,
+         "endBeat": 2,
+         "c": "C"
+        },
+        {
+         "t0": 5.622,
+         "t1": 7.497,
+         "bar": 2,
+         "beat": 2,
+         "endBar": 3,
+         "endBeat": 2,
+         "c": "G"
+        },
+        {
+         "t0": 7.497,
+         "t1": 9.372,
+         "bar": 3,
+         "beat": 2,
+         "endBar": 4,
+         "endBeat": 2,
+         "c": "Am"
+        },
+        {
+         "t0": 9.372,
+         "t1": 11.247,
+         "bar": 4,
+         "beat": 2,
+         "endBar": 5,
+         "endBeat": 2,
+         "c": "F"
+        },
+        {
+         "t0": 11.247,
+         "t1": 13.122,
+         "bar": 5,
+         "beat": 2,
+         "endBar": 6,
+         "endBeat": 2,
+         "c": "C"
+        },
+        {
+         "t0": 13.122,
+         "t1": 14.997,
+         "bar": 6,
+         "beat": 2,
+         "endBar": 7,
+         "endBeat": 2,
+         "c": "G"
+        },
+        {
+         "t0": 14.997,
+         "t1": 16.872,
+         "bar": 7,
+         "beat": 2,
+         "endBar": 8,
+         "endBeat": 2,
+         "c": "Am"
+        },
+        {
+         "t0": 16.872,
+         "t1": 18.747,
+         "bar": 8,
+         "beat": 2,
+         "endBar": 9,
+         "endBeat": 2,
+         "c": "F"
+        },
+        {
+         "t0": 18.747,
+         "t1": 20.622,
+         "bar": 9,
+         "beat": 2,
+         "endBar": 10,
+         "endBeat": 2,
+         "c": "C"
+        },
+        {
+         "t0": 20.622,
+         "t1": 22.497,
+         "bar": 10,
+         "beat": 2,
+         "endBar": 11,
+         "endBeat": 2,
+         "c": "G"
+        },
+        {
+         "t0": 22.497,
+         "t1": 24.372,
+         "bar": 11,
+         "beat": 2,
+         "endBar": 12,
+         "endBeat": 2,
+         "c": "Am"
+        },
+        {
+         "t0": 24.372,
+         "t1": 26.247,
+         "bar": 12,
+         "beat": 2,
+         "endBar": 13,
+         "endBeat": 2,
+         "c": "F"
+        },
+        {
+         "t0": 26.247,
+         "t1": 28.122,
+         "bar": 13,
+         "beat": 2,
+         "endBar": 14,
+         "endBeat": 2,
+         "c": "C"
+        },
+        {
+         "t0": 28.122,
+         "t1": 30.225,
+         "bar": 14,
+         "beat": 2,
+         "endBar": 15,
+         "endBeat": 2.5,
+         "c": "G"
+        },
+        {
+         "t0": 30.225,
+         "t1": 30.926,
+         "bar": 15,
+         "beat": 2.5,
+         "endBar": 16,
+         "endBeat": 0,
+         "c": "–"
+        }
+       ]
+      },
+      "bp_base": {
+       "method": "chords-from-notes-v1",
+       "score": {
+        "frames": 3000,
+        "root": 0.9843333333333333,
+        "majmin": 0.9843333333333333,
+        "sevenths": 0.9843333333333333,
+        "seventhFrames": 0,
+        "seventhRecall": null,
+        "triadFrames": 3000,
+        "falseSeventh": 0,
+        "triadOnTriads": 0.9843333333333333,
+        "counts": {
+         "root": 2953,
+         "majmin": 2953,
+         "sevenths": 2953,
+         "rec7": 0,
+         "false7": 0,
+         "tri3": 2953
+        },
+        "changes": {
+         "ref": 15,
+         "est": 15,
+         "hit": 13,
+         "P": 0.8666666666666667,
+         "R": 0.8666666666666667,
+         "F": 0.8666666666666667,
+         "perBar": 0.9375
+        },
+        "confusion": {
+         "min>min": 725,
+         "maj>maj": 2252,
+         "min>maj": 23
+        }
+       },
+       "regions": [
+        {
+         "t0": 0.003,
+         "t1": 1.872,
+         "bar": -1,
+         "beat": 2,
+         "endBar": 0,
+         "endBeat": 2,
+         "c": "Am"
+        },
+        {
+         "t0": 1.872,
+         "t1": 3.747,
+         "bar": 0,
+         "beat": 2,
+         "endBar": 1,
+         "endBeat": 2,
+         "c": "F"
+        },
+        {
+         "t0": 3.747,
+         "t1": 5.622,
+         "bar": 1,
+         "beat": 2,
+         "endBar": 2,
+         "endBeat": 2,
+         "c": "C"
+        },
+        {
+         "t0": 5.622,
+         "t1": 7.497,
+         "bar": 2,
+         "beat": 2,
+         "endBar": 3,
+         "endBeat": 2,
+         "c": "G"
+        },
+        {
+         "t0": 7.497,
+         "t1": 9.139,
+         "bar": 3,
+         "beat": 2,
+         "endBar": 4,
+         "endBeat": 1.5,
+         "c": "Am"
+        },
+        {
+         "t0": 9.139,
+         "t1": 11.247,
+         "bar": 4,
+         "beat": 1.5,
+         "endBar": 5,
+         "endBeat": 2,
+         "c": "F"
+        },
+        {
+         "t0": 11.247,
+         "t1": 13.122,
+         "bar": 5,
+         "beat": 2,
+         "endBar": 6,
+         "endBeat": 2,
+         "c": "C"
+        },
+        {
+         "t0": 13.122,
+         "t1": 14.997,
+         "bar": 6,
+         "beat": 2,
+         "endBar": 7,
+         "endBeat": 2,
+         "c": "G"
+        },
+        {
+         "t0": 14.997,
+         "t1": 16.872,
+         "bar": 7,
+         "beat": 2,
+         "endBar": 8,
+         "endBeat": 2,
+         "c": "Am"
+        },
+        {
+         "t0": 16.872,
+         "t1": 18.747,
+         "bar": 8,
+         "beat": 2,
+         "endBar": 9,
+         "endBeat": 2,
+         "c": "F"
+        },
+        {
+         "t0": 18.747,
+         "t1": 20.856,
+         "bar": 9,
+         "beat": 2,
+         "endBar": 10,
+         "endBeat": 2.5,
+         "c": "C"
+        },
+        {
+         "t0": 20.856,
+         "t1": 22.497,
+         "bar": 10,
+         "beat": 2.5,
+         "endBar": 11,
+         "endBeat": 2,
+         "c": "G"
+        },
+        {
+         "t0": 22.497,
+         "t1": 24.372,
+         "bar": 11,
+         "beat": 2,
+         "endBar": 12,
+         "endBeat": 2,
+         "c": "Am"
+        },
+        {
+         "t0": 24.372,
+         "t1": 26.247,
+         "bar": 12,
+         "beat": 2,
+         "endBar": 13,
+         "endBeat": 2,
+         "c": "F"
+        },
+        {
+         "t0": 26.247,
+         "t1": 28.122,
+         "bar": 13,
+         "beat": 2,
+         "endBar": 14,
+         "endBeat": 2,
+         "c": "C"
+        },
+        {
+         "t0": 28.122,
+         "t1": 30.459,
+         "bar": 14,
+         "beat": 2,
+         "endBar": 15,
+         "endBeat": 3,
+         "c": "G"
+        },
+        {
+         "t0": 30.459,
+         "t1": 30.926,
+         "bar": 15,
+         "beat": 3,
+         "endBar": 16,
+         "endBeat": 0,
+         "c": "–"
+        }
+       ]
+      },
+      "exact_base": {
+       "method": "chords-from-notes-v1",
+       "score": {
+        "frames": 3000,
+        "root": 1,
+        "majmin": 1,
+        "sevenths": 1,
+        "seventhFrames": 0,
+        "seventhRecall": null,
+        "triadFrames": 3000,
+        "falseSeventh": 0,
+        "triadOnTriads": 1,
+        "counts": {
+         "root": 3000,
+         "majmin": 3000,
+         "sevenths": 3000,
+         "rec7": 0,
+         "false7": 0,
+         "tri3": 3000
+        },
+        "changes": {
+         "ref": 15,
+         "est": 15,
+         "hit": 15,
+         "P": 1,
+         "R": 1,
+         "F": 1,
+         "perBar": 0.9375
+        },
+        "confusion": {
+         "min>min": 748,
+         "maj>maj": 2252
+        }
+       },
+       "regions": [
+        {
+         "t0": 0.003,
+         "t1": 1.872,
+         "bar": -1,
+         "beat": 2,
+         "endBar": 0,
+         "endBeat": 2,
+         "c": "Am"
+        },
+        {
+         "t0": 1.872,
+         "t1": 3.747,
+         "bar": 0,
+         "beat": 2,
+         "endBar": 1,
+         "endBeat": 2,
+         "c": "F"
+        },
+        {
+         "t0": 3.747,
+         "t1": 5.622,
+         "bar": 1,
+         "beat": 2,
+         "endBar": 2,
+         "endBeat": 2,
+         "c": "C"
+        },
+        {
+         "t0": 5.622,
+         "t1": 7.497,
+         "bar": 2,
+         "beat": 2,
+         "endBar": 3,
+         "endBeat": 2,
+         "c": "G"
+        },
+        {
+         "t0": 7.497,
+         "t1": 9.372,
+         "bar": 3,
+         "beat": 2,
+         "endBar": 4,
+         "endBeat": 2,
+         "c": "Am"
+        },
+        {
+         "t0": 9.372,
+         "t1": 11.247,
+         "bar": 4,
+         "beat": 2,
+         "endBar": 5,
+         "endBeat": 2,
+         "c": "F"
+        },
+        {
+         "t0": 11.247,
+         "t1": 13.122,
+         "bar": 5,
+         "beat": 2,
+         "endBar": 6,
+         "endBeat": 2,
+         "c": "C"
+        },
+        {
+         "t0": 13.122,
+         "t1": 14.997,
+         "bar": 6,
+         "beat": 2,
+         "endBar": 7,
+         "endBeat": 2,
+         "c": "G"
+        },
+        {
+         "t0": 14.997,
+         "t1": 16.872,
+         "bar": 7,
+         "beat": 2,
+         "endBar": 8,
+         "endBeat": 2,
+         "c": "Am"
+        },
+        {
+         "t0": 16.872,
+         "t1": 18.747,
+         "bar": 8,
+         "beat": 2,
+         "endBar": 9,
+         "endBeat": 2,
+         "c": "F"
+        },
+        {
+         "t0": 18.747,
+         "t1": 20.622,
+         "bar": 9,
+         "beat": 2,
+         "endBar": 10,
+         "endBeat": 2,
+         "c": "C"
+        },
+        {
+         "t0": 20.622,
+         "t1": 22.497,
+         "bar": 10,
+         "beat": 2,
+         "endBar": 11,
+         "endBeat": 2,
+         "c": "G"
+        },
+        {
+         "t0": 22.497,
+         "t1": 24.372,
+         "bar": 11,
+         "beat": 2,
+         "endBar": 12,
+         "endBeat": 2,
+         "c": "Am"
+        },
+        {
+         "t0": 24.372,
+         "t1": 26.247,
+         "bar": 12,
+         "beat": 2,
+         "endBar": 13,
+         "endBeat": 2,
+         "c": "F"
+        },
+        {
+         "t0": 26.247,
+         "t1": 28.122,
+         "bar": 13,
+         "beat": 2,
+         "endBar": 14,
+         "endBeat": 2,
+         "c": "C"
+        },
+        {
+         "t0": 28.122,
+         "t1": 30.225,
+         "bar": 14,
+         "beat": 2,
+         "endBar": 15,
+         "endBeat": 2.5,
+         "c": "G"
+        },
+        {
+         "t0": 30.225,
+         "t1": 30.926,
+         "bar": 15,
+         "beat": 2.5,
+         "endBar": 16,
+         "endBeat": 0,
+         "c": "–"
+        }
+       ]
+      }
+     },
+     "captureSha256": "26b621c0700dab93a9e7f2d7bb8026f9225065f118526e1f7d828f6041c14ff5",
+     "notes": 243,
+     "bpm": 128,
+     "barSec": 1.875
+    }
+   ],
+   "pooled": {
+    "audio": {
+     "tracks": 8,
+     "frames": 27539,
+     "root": 0.9821707396782744,
+     "majmin": 0.9606739533025891,
+     "sevenths": 0.428120120556302,
+     "seventhFrames": 15712,
+     "seventhRecall": 0,
+     "triadFrames": 11827,
+     "falseSeventh": 0,
+     "triadOnTriads": 0.9968715650629915,
+     "changes": {
+      "ref": 128,
+      "est": 133,
+      "hit": 127,
+      "P": 0.9548872180451128,
+      "R": 0.9921875,
+      "F": 0.9731800766283524
+     }
+    },
+    "bp": {
+     "tracks": 8,
+     "frames": 27539,
+     "root": 0.9866008206543447,
+     "majmin": 0.9866008206543447,
+     "sevenths": 0.9779222193979448,
+     "seventhFrames": 15712,
+     "seventhRecall": 0.9651858452138493,
+     "triadFrames": 11827,
+     "falseSeventh": 0.0002536568867844762,
+     "triadOnTriads": 0.9948423099687157,
+     "changes": {
+      "ref": 128,
+      "est": 131,
+      "hit": 122,
+      "P": 0.9312977099236641,
+      "R": 0.953125,
+      "F": 0.9420849420849421
+     }
+    },
+    "exact": {
+     "tracks": 8,
+     "frames": 27539,
+     "root": 0.9939358727622645,
+     "majmin": 0.9939358727622645,
+     "sevenths": 0.9939358727622645,
+     "seventhFrames": 15712,
+     "seventhRecall": 0.998536150712831,
+     "triadFrames": 11827,
+     "falseSeventh": 0.004988585440094699,
+     "triadOnTriads": 0.9878244694343451,
+     "changes": {
+      "ref": 128,
+      "est": 128,
+      "hit": 123,
+      "P": 0.9609375,
+      "R": 0.9609375,
+      "F": 0.9609375
+     }
+    },
+    "bp_base": {
+     "tracks": 8,
+     "frames": 27539,
+     "root": 0.9606739533025891,
+     "majmin": 0.9606739533025891,
+     "sevenths": 0.42724862921674717,
+     "seventhFrames": 15712,
+     "seventhRecall": 0,
+     "triadFrames": 11827,
+     "falseSeventh": 0,
+     "triadOnTriads": 0.9948423099687157,
+     "changes": {
+      "ref": 128,
+      "est": 128,
+      "hit": 126,
+      "P": 0.984375,
+      "R": 0.984375,
+      "F": 0.984375
+     }
+    },
+    "exact_base": {
+     "tracks": 8,
+     "frames": 27539,
+     "root": 0.9939358727622645,
+     "majmin": 0.9667380805403246,
+     "sevenths": 0.4242347216674534,
+     "seventhFrames": 15712,
+     "seventhRecall": 0,
+     "triadFrames": 11827,
+     "falseSeventh": 0,
+     "triadOnTriads": 0.9878244694343451,
+     "changes": {
+      "ref": 128,
+      "est": 128,
+      "hit": 123,
+      "P": 0.9609375,
+      "R": 0.9609375,
+      "F": 0.9609375
+     }
+    }
+   }
+  }
+ ]
+}

@@ -17,13 +17,17 @@ check(nt("F#m", "A major") === "F# · A · C#" && nt("D#m", "F# major") === "D# 
 
 // 3. no double accidentals: a chord whose key spelling would need them is respelled from its enharmonic root
 check(sp("A#", "A minor") === "B♭" && nt("A#", "A minor") === "B♭ · D · F" && sp("D#aug", "C major") === "E♭aug" && nt("D#aug", "C major") === "E♭ · G · B", `3: A# in A minor is B♭ (not A# C## E#), D#aug in C major is E♭aug (${nt("A#", "A minor")}; ${nt("D#aug", "C major")})`);
-const all = []; for (const k of ["C", "C#", "D", "D#", "E", "F", "F#", "G", "G#", "A", "A#", "B"]) for (const m of ["major", "minor"]) for (let r = 0; r < 12; r++) for (const q of ["", "m", "dim", "dim7", "aug"]) all.push([D.NAMES ? D.NAMES[r] : ["C", "C#", "D", "D#", "E", "F", "F#", "G", "G#", "A", "A#", "B"][r] + q, k + " " + m]);
+const all = []; for (const k of ["C", "C#", "D", "D#", "E", "F", "F#", "G", "G#", "A", "A#", "B"]) for (const m of ["major", "minor"]) for (let r = 0; r < 12; r++) for (const q of ["", "m", "dim", "dim7", "aug", "7", "maj7", "m7", "m7b5"]) all.push([D.NAMES ? D.NAMES[r] : ["C", "C#", "D", "D#", "E", "F", "F#", "G", "G#", "A", "A#", "B"][r] + q, k + " " + m]);
 check(nt("Cdim7", "C major") === "C · E♭ · G♭ · A" && nt("Baug", "C major") === "B · D# · G", "3: a double accidental no root avoids is written as its plain neighbour (Cdim7 is C E♭ G♭ A, Baug is B D# G)");
 check(all.every(([c, k]) => !/##|♭♭/.test(nt(c, k) + sp(c, k))), `3: no chord in any of the 24 keys is written with a double sharp or flat (${all.length} chord/key pairs)`);
 check(all.every(([c, k]) => { const n = nt(c, k).split(" · "), p = D.chordParse(c); const L = x => "CDEFGAB".indexOf(x[0]); return new Set(n.map(L)).size === n.length && L(sp(c, k)) === L(n[0]); }), "3: and every chord's notes use a different letter each, starting with the root's letter");
 
+// 3b. sevenths are spelled one letter per third too, the seventh a letter below the octave (docs/CHORDS.md, "Sevenths")
+check(nt("F7", "A# major") === "F · A · C · E♭" && nt("Gm7", "G minor") === "G · B♭ · D · F" && nt("A#maj7", "F major") === "B♭ · D · F · A" && sp("Am7b5", "G minor") === "Am7♭5" && nt("Am7b5", "G minor") === "A · C · E♭ · G" && nt("D7", "G minor") === "D · F# · A · C",
+  `3b: F7 in B♭ is F A C E♭, Gm7 in G minor G B♭ D F, B♭maj7, Am7♭5 A C E♭ G, D7 keeps its F# (${nt("F7", "A# major")}; ${nt("Gm7", "G minor")}; ${sp("Am7b5", "G minor")} ${nt("Am7b5", "G minor")}; ${nt("D7", "G minor")})`);
+
 // 4. stored data is untouched; no key or an unknown name falls back to the stored spelling
-check(nt("F#dim7") === "F# · A · C · D#" && nt("A#") === "A# · D · F" && sp("A#", undefined) === "A#" && sp("A#", "nonsense") === "A#" && sp("–", "G minor") === "–" && sp("Gm7", "G minor") === "Gm7" && nt("Gm7", "G minor") === "", "4: without a key the notes keep the stored sharps; an unknown key or name comes back unchanged");
+check(nt("F#dim7") === "F# · A · C · D#" && nt("A#") === "A# · D · F" && sp("A#", undefined) === "A#" && sp("A#", "nonsense") === "A#" && sp("–", "G minor") === "–" && sp("Gm9", "G minor") === "Gm9" && nt("Gsus4", "G minor") === "", "4: without a key the notes keep the stored sharps; an unknown key or name comes back unchanged");
 check(D.chordParse("A#").root === 10 && D.chordParse("A#m").intervals.join() === "0,3,7" && D.chordFromName("D#").notes.join() === "51,55,58", "4: chordParse and chordFromName still read the stored sharp names");
 
 // 5. what is copied and saved follows it
