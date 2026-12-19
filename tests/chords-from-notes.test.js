@@ -24,7 +24,7 @@ const names = r => r.regions.map(x => `${x.bar}.${x.beat} ${x.c}`).join(" | ");
 const P = { C: [48, 60, 64, 67], G: [43, 59, 62, 67], Am: [45, 60, 64, 69], F: [41, 60, 65, 69] };
 { const { a, G } = mk(), notes = []; ["C", "G", "Am", "F", "C", "G", "Am", "F"].forEach((c, b) => P[c].forEach(m => notes.push({ on: b * BAR, off: b * BAR + BAR - 0.05, midi: m })));
   const r = D.chordRegionsFromNotes(a, G, notes), reg = r.regions.filter(x => x.c !== "–");
-  check(r.method === "chords-from-notes-v1" && reg.map(x => x.c).join(" ") === "C G Am F C G Am F" && reg.every((x, i) => x.bar === i && x.beat === 0), `1: C G Am F twice, on the bar lines (${names(r)})`); }
+  check(r.method === "chords-from-notes-v2" && reg.map(x => x.c).join(" ") === "C G Am F C G Am F" && reg.every((x, i) => x.bar === i && x.beat === 0), `1: C G Am F twice, on the bar lines (${names(r)})`); }
 { const { a, G } = mk(), notes = []; for (let b = 0; b < 4; b++) [48, 55, 60, 64, 60, 55, 60, 64].forEach((m, i) => notes.push({ on: b * BAR + i * BAR / 8, off: b * BAR + i * BAR / 8 + BAR / 8 * 1.6, midi: m }));
   const r = D.chordRegionsFromNotes(a, G, notes), reg = r.regions.filter(x => x.c !== "–"); check(reg.length === 1 && reg[0].c === "C" && reg[0].bar === 0, `2: an arpeggio is one chord (${names(r)})`); }
 { const { a, G } = mk(), notes = []; for (let b = 0; b < 4; b++) { const first = b % 2 ? "G" : "C", second = b % 2 ? "C" : "G"; P[first].forEach(m => notes.push({ on: b * BAR, off: b * BAR + BAR / 2 - 0.03, midi: m })); P[second].forEach(m => notes.push({ on: b * BAR + BAR / 2, off: b * BAR + BAR - 0.03, midi: m })); }
@@ -62,7 +62,7 @@ for (const [bpm, fd] of VARIANTS) {
   const { a, G, bar } = song(bpm, fd), notes = [];
   for (let b = 0; b < 8; b++) { const t0 = fd + b * bar; AFDE[b % 4].forEach(m => notes.push({ on: t0, off: t0 + bar, midi: m }));
     notes.push({ on: t0, off: t0 + bar * 0.75, midi: AFDE[b % 4][0] - 24 }, { on: t0 + bar * 0.75, off: t0 + bar, midi: AFDE[b % 4][2] - 24 }); }
-  const r = D.chordRegionsFromNotes(a, G, notes), h = crypto.createHash("sha256").update(JSON.stringify(r)).digest("hex").slice(0, 16);
+  const r = D.chordRegionsFromNotes(a, G, notes), h = crypto.createHash("sha256").update(JSON.stringify({ method: "chords-from-notes-v1", regions: r.regions })).digest("hex").slice(0, 16);   // the hashes were taken when the method was v1; the REGIONS must be those, byte for byte
   const chords = r.regions.filter(x => x.c !== "–").map(x => x.c).join(" ");
   check(h === BEFORE[`${bpm}/${fd}`] && chords === "A F#m D E A F#m D E", `8: a moving bass reads exactly as before the pedal guard (${bpm} BPM, bar 1 at ${fd} s; ${h}): ${chords}`);
 }
@@ -116,7 +116,7 @@ for (const [bpm, off] of [[120, 0], [105, 0.571]]) {
 // 13: diminished, diminished seventh and augmented chords can be read and named (docs/SYMBOLIC_CHORDS.md, "Chord vocabulary"). The regression is
 // the more please bar 2: F#dim7 resolving into Gm, which a major/minor-only reader had to call F#m or Gm.
 { const parse = D.chordParse; check(parse("F#dim7").root === 6 && parse("F#dim7").intervals.join() === "0,3,6,9" && parse("Bdim").intervals.join() === "0,3,6" && parse("Caug").intervals.join() === "0,4,8" && parse("Dm").intervals.join() === "0,3,7" && parse("A#").intervals.join() === "0,4,7", "13: chordParse reads \"\", m, dim, dim7 and aug names");
-  check(parse("H").root === -1 && parse("Gm7").root === -1 && parse("Dmaj").root === -1 && parse("").root === -1 && parse(null).root === -1, "13: a name that is none of those gives root -1 (and no notes), not a guess");
+  check(parse("H").root === -1 && parse("Gm9").root === -1 && parse("Gsus4").root === -1 && parse("Gmaj").root === -1 && parse("Dmaj").root === -1 && parse("").root === -1 && parse(null).root === -1, "13: a name that is none of those gives root -1 (and no notes), not a guess");
   check(D.chordFromName("F#dim7").notes.join() === "54,57,60,63" && D.chordFromName("Dm").notes.join() === "50,53,57" && D.chordFromName("Caug").notes.join() === "48,52,56", "13: chordFromName writes four notes for a dim7 and three otherwise");
   check(D.chordNotes("F#dim7") === "F# · A · C · D#" && D.chordNotes("Bdim") === "B · D · F" && D.chordNotes("Dm") === "D · F · A", "13: chordNotes spells them");
   const hold = (notes, on, off, ms) => ms.forEach(m => notes.push({ on, off, midi: m })), at = (r, n) => r.regions.filter(x => x.c !== "–").map(x => `${x.bar}.${x.beat} ${x.c}`).join(" | ");
@@ -146,4 +146,26 @@ for (const [bpm, off] of [[120, 0], [105, 0.571]]) {
   a.chordRegions = D.chordRegionsFromNotes(a, TMg, notes); a.chords = { bars: ["Gm", "Gm"] };
   const m = D.partMidi(a, "chords", { timing: "original", grid: TMg }), d = m && decodeMidi(m.data), at = t => (d ? d.notes.filter(n => Math.abs(n.onTick / 480 * (60 / (d.tempos[0] ? d.tempos[0].bpm : 120)) - t) < 0.05).map(n => n.pitch).sort((x, y) => x - y).join() : "");
   check(!!d && at(1) === "54,57,60,63" && at(0) === "55,58,62", `14: the roll's chord MIDI writes the four notes of the F#dim7 (${d ? at(1) : "no file"}) and three for the Gm (${d ? at(0) : ""})`); }
+// 15: sevenths (docs/CHORDS.md, "Sevenths"): G7, Cmaj7, Dm7 and Bm7b5 are read when their seventh is held, also without the fifth; a passing
+// seventh in the melody, and the same upper notes over another bass, are not; the names give four notes.
+{ const { a, G } = mk(), run = (chords, extra = []) => { const notes = []; chords.forEach((ms, b) => ms.forEach(m => notes.push({ on: b * BAR, off: b * BAR + BAR - 0.05, midi: m }))); extra.forEach(x => notes.push(x));
+    return D.chordRegionsFromNotes(a, G, notes).regions.filter(x => x.c !== "–").map(x => x.c).join(" "); };
+  check(run([[43, 55, 59, 62, 65], [48, 60, 64, 67, 71], [38, 62, 65, 69, 72], [35, 59, 62, 65, 69]]) === "G7 Cmaj7 Dm7 Bm7b5", `15: G7 Cmaj7 Dm7 Bm7b5 held over their roots (${run([[43, 55, 59, 62, 65], [48, 60, 64, 67, 71], [38, 62, 65, 69, 72], [35, 59, 62, 65, 69]])})`);
+  check(run([[38, 62, 65, 72], [43, 59, 65, 67]]) === "Dm7 G7", `15: without the fifth: D F C is Dm7, G B F is G7 (${run([[38, 62, 65, 72], [43, 59, 65, 67]])})`);
+  const pass7 = []; for (let b = 0; b < 2; b++) for (const s of [1, 3, 5, 7]) pass7.push({ on: b * BAR + s * BAR / 8, off: b * BAR + (s + 1) * BAR / 8, midi: 83 });   // B5 on every off-beat 8th
+  check(run([[48, 60, 64, 67], [48, 60, 64, 67]], pass7.filter((x, i) => i % 2 === 0)) === "C", `15: C with a passing B (one 8th every other beat) stays C (${run([[48, 60, 64, 67], [48, 60, 64, 67]], pass7.filter((x, i) => i % 2 === 0))})`);
+  check(run([[48, 60, 64, 67, 69]]) === "C" && run([[45, 60, 64, 67, 69]]) === "Am7", `15: C E G A over C is C, over A it is Am7 (${run([[48, 60, 64, 67, 69]])}, ${run([[45, 60, 64, 67, 69]])})`);
+  check(run([[48, 64, 67, 71]]) === "Cmaj7" && run([[40, 64, 67, 71]]) === "Em", `15: E G B over C is Cmaj7, over E it is Em (${run([[48, 64, 67, 71]])}, ${run([[40, 64, 67, 71]])})`);
+  check(run([[43, 55, 59, 62], [48, 60, 64, 67], [45, 57, 60, 64], [41, 57, 60, 65]]) === "G C Am F", "15: plain triads stay triads");
+  check(D.chordFromName("G7").notes.join() === "55,59,62,65" && D.chordFromName("Cmaj7").notes.join() === "48,52,55,59" && D.chordFromName("Dm7").notes.join() === "50,53,57,60" && D.chordFromName("Bm7b5").notes.join() === "59,62,65,69", "15: chordFromName writes the four notes of each seventh");
+  // the root and seventh must be heard at or above C3: A C# E over an F#2 bass (a pedal, or a stray bass note) is not F#m7 (trap142_Fsmin); it is
+  // the triad reading main's reader gives (F#m: the bass's root bonus), and with an F#3 above the bass it is F#m7
+  check(run([[42, 57, 61, 64]]) === "F#m" && run([[42, 54, 57, 61, 64]]) === "F#m7", `15: A C# E over F#2 is the triad reading (F#m), not F#m7; with F#3 above it too it is F#m7 (${run([[42, 57, 61, 64]])}, ${run([[42, 54, 57, 61, 64]])})`);
+  // a held seventh split into back-to-back pieces (as Basic Pitch splits a long note) still counts as held
+  const split = []; for (let i = 0; i < 4; i++) split.push({ on: i * BAR / 4, off: (i + 1) * BAR / 4, midi: 72 });
+  check(run([[38, 62, 65, 69]], split) === "Dm7", `15: D F A with a C5 held in four back-to-back pieces is Dm7 (${run([[38, 62, 65, 69]], split)})`);
+  // a passing seventh doubled an octave up (Basic Pitch's G5 + G6 on the "and" of beats 2 and 4 of passing7) is still a passing note
+  const dbl = []; for (let b = 0; b < 2; b++) for (const s of [3, 7]) for (const m of [79, 91]) dbl.push({ on: b * BAR + s * BAR / 8, off: b * BAR + (s + 1) * BAR / 8, midi: m });
+  check(run([[45, 57, 60, 64], [45, 57, 60, 64]], dbl) === "Am", `15: Am with a passing G doubled an octave up stays Am (${run([[45, 57, 60, 64], [45, 57, 60, 64]], dbl)})`);
+  check(D.chordParse("Cm7").quality === "m7" && D.chordParse("Cm").quality === "m" && D.chordParse("C7").quality === "7" && D.chordParse("Cmaj7").quality === "maj7" && D.chordParse("Cm7b5").quality === "m7b5", "15: the suffixes are matched whole (Cm7 is not Cm with a 7 left over)"); }
 console.log(`chords-from-notes tests: ${pass} passed, ${fail} failed`); if (fail) process.exit(1);

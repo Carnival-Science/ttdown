@@ -231,10 +231,11 @@ const CH_RHY = [
   { label: "pulsing 8th notes", steps: EVENS, len: 2 }
 ];
 const PROGS = { major: [[0, 4, 5, 3], [5, 3, 0, 4], [0, 5, 3, 4], [3, 0, 4, 5], [0, 3, 5, 4], [1, 4, 0, 5], [0, 2, 3, 4], [3, 4, 5, 5]], minor: [[0, 5, 2, 6], [0, 6, 5, 6], [5, 6, 0, 0], [0, 2, 6, 5], [3, 5, 0, 6], [0, 3, 5, 4], [0, 0, 5, 6], [0, 4, 5, 6]] };
-/* A chord name as a root and its intervals above it. The names the app writes: "C" (major), "Cm", "Cdim", "Cdim7", "Caug". The suffixes are matched
+/* A chord name as a root and its intervals above it. The names the app writes: "C" (major), "Cm", "Cdim", "Cdim7", "Caug", and the sevenths "C7",
+   "Cmaj7", "Cm7" and "Cm7b5" (half-diminished; docs/CHORDS.md, "Sevenths"). The suffixes are matched
    whole, so "Cm" is never read as the C of "Cm" with a leftover, and a name that is none of these gives root -1 (callers draw nothing). */
-const CHORD_QUALITIES = { "": [0, 4, 7], m: [0, 3, 7], dim: [0, 3, 6], dim7: [0, 3, 6, 9], aug: [0, 4, 8] };
-function chordParse(c) { const m = /^([A-G]#?)(m|dim7|dim|aug)?$/.exec(c || ""); if (!m) return { root: -1, quality: "", intervals: [] }; return { root: NAMES.indexOf(m[1]), quality: m[2] || "", intervals: CHORD_QUALITIES[m[2] || ""] }; }
+const CHORD_QUALITIES = { "": [0, 4, 7], m: [0, 3, 7], dim: [0, 3, 6], dim7: [0, 3, 6, 9], aug: [0, 4, 8], "7": [0, 4, 7, 10], maj7: [0, 4, 7, 11], m7: [0, 3, 7, 10], m7b5: [0, 3, 6, 10] };
+function chordParse(c) { const m = /^([A-G]#?)(m7b5|maj7|m7|7|m|dim7|dim|aug)?$/.exec(c || ""); if (!m) return { root: -1, quality: "", intervals: [] }; return { root: NAMES.indexOf(m[1]), quality: m[2] || "", intervals: CHORD_QUALITIES[m[2] || ""] }; }
 function chordFromName(c) { const p = chordParse(c), base = 48 + p.root; return { name: c, root: p.root, notes: p.intervals.map(d => base + d) }; }
 function chordFromDegree(k, d, seventh) {
   const base = 48 + k.root, n = i => base + k.sc[i % 7] + (i >= 7 ? 12 : 0);
@@ -487,11 +488,30 @@ function songMidiFiles(a, opts) {
    outline; notes below C3 count more, and the lowest note is favoured as the root except over a pedal bass), one Viterbi pass with a
    cost per change (higher off the beat), equal neighbours merged. Same
    region format as the audio detector's chordRegions ({ t0, t1, bar, beat, endBar, endBeat, c }), so everything that shows or writes
-   chords follows. Major, minor, diminished, diminished seventh and augmented (chordParse gives every consumer the notes of a name; a diminished
-   seventh must beat the triads by more evidence, CFN.exotic7 / exotic3); the research reader (bench/amt/symbolic-chords.js) also knows other sevenths and sus chords. Constants are the research reader's, not tuned on anything
+   chords follows. Major, minor, diminished, diminished seventh, augmented, and the dominant, major, minor and half-diminished sevenths
+   (chordParse gives every consumer the notes of a name; the chords beyond major and minor must beat the triads by more evidence, CFN.exotic7 /
+   exotic3 / seventh); method "chords-from-notes-v2" (v1 had no dominant, major, minor or half-diminished sevenths); the research reader (bench/amt/symbolic-chords.js) also knows sus chords. Constants are the research reader's, not tuned on anything
    since. notes: [{ on, off, midi }] in audio seconds; G = TimeMap.forAnalysis(a). Returns null when there is nothing to read. */
-const CFN = { win: 0.5, other: 0.5, rootBass: 0.35, change: 0.9, offbeat: 0.5, nc: 0.25, minW: 0.05, bassW: 1.6, exotic7: 0.35, exotic3: 0.25, toneMin: 0.05, refine: true, attack: 2, jitter: 0.04, anchor: 0.3, refineMargin: 0.05 };
-const CFN_CH = []; for (let r = 0; r < 12; r++) for (const q of ["", "m", "dim", "dim7", "aug"]) CFN_CH.push({ name: NAMES[r] + q, root: r, exotic: q === "dim7" ? CFN.exotic7 : q === "dim" || q === "aug" ? CFN.exotic3 : 0, tones: CHORD_QUALITIES[q].map(d => (r + d) % 12) });
+const CFN = { win: 0.5, other: 0.5, rootBass: 0.35, change: 0.9, offbeat: 0.5, nc: 0.25, minW: 0.05, bassW: 1.6, exotic7: 0.35, exotic3: 0.25, toneMin: 0.05, seventh: 0.12, seventhMin: 0.08, seventhLen: 1, refine: true, attack: 2, jitter: 0.04, anchor: 0.3, refineMargin: 0.05 };
+/* The candidates. A diminished or augmented chord needs every tone heard (toneMin of the evidence). A seventh chord (docs/CHORDS.md, "Sevenths")
+   needs its root, third and seventh heard, and the half-diminished its flat fifth too (a seventh is often played without its fifth), and the
+   seventh itself needs seventhMin of the evidence, so a passing melody note does not make one; it also costs CFN.seventh, so it beats the
+   triad it contains only when its seventh holds about seventh / 1.5 of the evidence or more. An 8th in which a seventh chord's tones are NOT
+   all heard does not rule it out: it scores as its own triad (major, minor, diminished) less CFN.seventh, so the window's edge, where the next
+   chord's notes outweigh a held seventh, does not split a region, and the seventh must win over the region as a whole. Only a note that lasts
+   CFN.seventhLen beats or more counts as a chord's seventh; a shorter one on that pitch (a passing note in the melody, which a note model may
+   also double an octave up) counts against the seventh chord as it counts against the triad. A note's length is that of the run of notes of
+   the same pitch it belongs to, each starting within CFN.jitter of the previous one's end: a note model splits a held note into such pieces.
+   A seventh chord's root and seventh must also be heard at or above C3 (the bass split): A C# E over an F# bass has the notes of F#m7, but a
+   bass note under a triad (a pedal, or a note model's stray bass note) is not enough to make one (test-songs/trap142_Fsmin, whose 808 holds F#
+   under every chord, read its A bars as F#m7 without this; Basic Pitch's broken 808 notes keep the pedal guard from seeing that pedal). So a
+   "rootless" voicing, root in the bass only, is read as a triad. The sevenths come after the other 60 candidates,
+   so where no seventh qualifies the reading is the one without them (ties resolve to the lower index). */
+const CFN_CH = [], CFN_NEED = { "7": [0, 4, 10], maj7: [0, 4, 11], m7: [0, 3, 10], m7b5: [0, 3, 6, 10] };
+for (let r = 0; r < 12; r++) for (const q of ["", "m", "dim", "dim7", "aug"]) CFN_CH.push({ name: NAMES[r] + q, root: r, exotic: q === "dim7" ? CFN.exotic7 : q === "dim" || q === "aug" ? CFN.exotic3 : 0, tones: CHORD_QUALITIES[q].map(d => (r + d) % 12),
+  need: q === "dim7" || q === "dim" || q === "aug" ? CHORD_QUALITIES[q].map(d => [(r + d) % 12, CFN.toneMin]) : null });
+for (let r = 0; r < 12; r++) for (const q of ["7", "maj7", "m7", "m7b5"]) CFN_CH.push({ name: NAMES[r] + q, root: r, exotic: CFN.seventh, tones: CHORD_QUALITIES[q].map(d => (r + d) % 12),
+  need: CFN_NEED[q].map(d => [(r + d) % 12, d >= 10 ? CFN.seventhMin : CFN.toneMin]), triad: r * 5 + (q === "m7" ? 1 : q === "m7b5" ? 2 : 0) });   // the index of its triad above
 function chordRegionsFromNotes(a, G, notes, opts) {   // opts.refine === false: the names' own boundaries, without the re-placement (tests and benchmarks)
   try {
     const nBars = a.nBars || Math.floor(a.duration / a.barSec); if (!G || !G.tracked || !(nBars > 0) || !notes || !notes.length) return null;
@@ -500,6 +520,9 @@ function chordRegionsFromNotes(a, G, notes, opts) {   // opts.refine === false: 
       for (let i = 0; i < 8; i++) { const t0 = s0 + i * (s1 - s0) / 8, t1 = s0 + (i + 1) * (s1 - s0) / 8; if (t1 <= 0.02 || t0 >= dur - 0.02) continue; steps.push({ b, i, t0: Math.max(0, t0), t1: Math.min(dur, t1), beat: (s1 - s0) / 4 }); } }
     if (!steps.length) return null;
     const n = steps.length, K = CFN_CH.length + 1, NC = CFN_CH.length, srt = notes.filter(x => x.off > x.on).sort((p, q) => p.on - q.on);
+    const runLen = new Map(); { const byPitch = new Map(); for (const x of srt) { const L = byPitch.get(x.midi) || []; L.push(x); byPitch.set(x.midi, L); }   // the length of each note's run (see the seventhLen note above)
+      for (const L of byPitch.values()) for (let i = 0; i < L.length;) { let j = i, end = L[i].off; while (j + 1 < L.length && L[j + 1].on <= end + CFN.jitter) { j++; end = Math.max(end, L[j].off); }
+        for (let q = i; q <= j; q++) runLen.set(L[q], end - L[i].on); i = j + 1; } }
     // Pedal guard (#26): a bass note held while the harmony above it changes (a pedal, such as an 808 on the key's root) is not each chord's
     // root. A bar is a pedal bar when its lowest bass note (below C3, the bass split above) has ONE pitch class at every 8th that has a bass
     // note, and that pitch class is also the most frequent one in each neighbouring bar (a neighbour with no bass notes, or a tie, rules it
@@ -516,12 +539,14 @@ function chordRegionsFromNotes(a, G, notes, opts) {   // opts.refine === false: 
     const pedalBar = b => { const d = domLow(b), p = domLow(b - 1), q = domLow(b + 1); return d != null && barLow.get(b).filter(v => v > 0).length === 1 && heardEveryBeat(b, d) && (p !== undefined || q !== undefined) && (p === undefined || p === d) && (q === undefined || q === d); };
     for (const st of steps) st.pedal = pedalBar(st.b);
     const emit = steps.map(st => {
-      const lo = st.t0 - CFN.win * st.beat, hi = st.t1 + CFN.win * st.beat, w = new Array(12).fill(0); let low = null, tot = 0;
-      for (const x of srt) { if (x.on >= hi) break; const o = Math.min(x.off, hi) - Math.max(x.on, lo); if (o <= 0) continue; const wt = o * (x.midi < 48 ? CFN.bassW : 1); w[((x.midi % 12) + 12) % 12] += wt; tot += wt;
+      const lo = st.t0 - CFN.win * st.beat, hi = st.t1 + CFN.win * st.beat, w = new Array(12).fill(0), up = new Array(12).fill(0), held = new Array(12).fill(0); let low = null, tot = 0;
+      for (const x of srt) { if (x.on >= hi) break; const o = Math.min(x.off, hi) - Math.max(x.on, lo); if (o <= 0) continue; const wt = o * (x.midi < 48 ? CFN.bassW : 1), pc = ((x.midi % 12) + 12) % 12; w[pc] += wt; tot += wt;
+        if (x.midi >= 48) { up[pc] += wt; if (runLen.get(x) >= CFN.seventhLen * st.beat) held[pc] += wt; }   // for the sevenths: at or above C3, and held
         if (x.on < st.t1 && x.off > st.t0 && (low === null || x.midi < low)) low = x.midi; }
       const e = new Float64Array(K); if (tot < CFN.minW) { e.fill(-2); e[NC] = 0; return e; }
-      CFN_CH.forEach((c, k) => { if (c.exotic && c.tones.some(pc => w[pc] < CFN.toneMin * tot)) { e[k] = -2; return; }   // a diminished or augmented chord needs EVERY one of its tones heard: no tone is inferred (PR #70 review: C3 F#3 A3 was read as Cdim7)
-        let on = 0, off = 0; w.forEach((v, pc) => { if (c.tones.includes(pc)) on += v; else off += v; }); e[k] = (on - CFN.other * off) / tot - c.exotic + (!st.pedal && low != null && ((low % 12) + 12) % 12 === c.root ? CFN.rootBass : 0); });
+      CFN_CH.forEach((c, k) => { const s7 = c.triad != null ? c.tones[3] : -1, heard = pc => (pc === s7 ? held[pc] : w[pc]);   // a seventh chord's seventh: held notes at or above C3 only
+        if (c.need && (c.need.some(([pc, min]) => heard(pc) < min * tot) || (s7 >= 0 && up[c.root] < CFN.toneMin * tot))) { e[k] = c.triad != null ? e[c.triad] - CFN.seventh : -2; return; }   // a diminished or augmented chord needs EVERY one of its tones heard, a seventh its root, third and seventh: no tone is inferred (PR #70 review: C3 F#3 A3 was read as Cdim7)
+        let on = 0, off = 0; w.forEach((v, pc) => { if (c.tones.includes(pc)) { const h = heard(pc); on += h; off += v - h; } else off += v; }); e[k] = (on - CFN.other * off) / tot - c.exotic + (!st.pedal && low != null && ((low % 12) + 12) % 12 === c.root ? CFN.rootBass : 0); });
       e[NC] = CFN.nc; return e;
     });
     const back = Array.from({ length: n }, () => new Int16Array(K)); let prev = Float64Array.from(emit[0]);
@@ -546,7 +571,7 @@ function chordRegionsFromNotes(a, G, notes, opts) {   // opts.refine === false: 
       if (bestP < q) for (let j = bestP; j < q; j++) path[j] = B; else if (bestP > q) for (let j = q; j < bestP; j++) path[j] = A; }
     const out = []; path.forEach((k, q) => { const c = k === NC ? "–" : CFN_CH[k].name, st = steps[q], last = out[out.length - 1], endBar = st.i === 7 ? st.b + 1 : st.b, endBeat = st.i === 7 ? 0 : (st.i + 1) / 2;
       if (last && last.c === c && Math.abs(last.t1 - st.t0) < 1e-6) { last.t1 = st.t1; last.endBar = endBar; last.endBeat = endBeat; } else out.push({ t0: st.t0, t1: st.t1, bar: st.b, beat: st.i / 2, endBar, endBeat, c }); });
-    return { method: "chords-from-notes-v1", regions: out.map(r => ({ t0: +r.t0.toFixed(3), t1: +r.t1.toFixed(3), bar: r.bar, beat: r.beat, endBar: r.endBar, endBeat: r.endBeat, c: r.c })) };
+    return { method: "chords-from-notes-v2", regions: out.map(r => ({ t0: +r.t0.toFixed(3), t1: +r.t1.toFixed(3), bar: r.bar, beat: r.beat, endBar: r.endBar, endBeat: r.endBeat, c: r.c })) };
   } catch (e) { return null; }
 }
 /* The chords in time (docs/CHORDS.md): the analyzer's chord REGIONS (chordRegions, chords-v2: a chord where it changes, which need not be a
@@ -934,7 +959,7 @@ function keySpelling(key) {
 }
 /* The spelled root of a chord in a key (null without a usable key or name). When the key's own spelling would put a double sharp or flat in
    the chord's notes (A# in A minor: A# C## E#), the enharmonic root is used instead (B♭ D F); a double accidental that no root avoids (Cdim7's B♭♭) is written as its plain neighbour (A). */
-const THIRD_STEP = { 0: 0, 3: 2, 4: 2, 6: 4, 7: 4, 8: 4, 9: 6 };
+const THIRD_STEP = { 0: 0, 3: 2, 4: 2, 6: 4, 7: 4, 8: 4, 9: 6, 10: 6, 11: 6 };
 function chordRoot(p, key) {
   const t = p.root < 0 ? null : keySpelling(key); if (!t) return null;
   const clean = r => p.intervals.every(d => Math.abs(spelled((r.L + THIRD_STEP[d]) % 7, (p.root + d) % 12).acc) < 2), r = t[p.root];
@@ -942,7 +967,7 @@ function chordRoot(p, key) {
   const alt = spelled((r.L + (r.acc > 0 ? 1 : 6)) % 7, p.root); return clean(alt) ? alt : r;
 }
 /* The name to show for a stored chord name ("A#m" -> "B♭m" in G minor); anything else comes back as it was. */
-function spellChord(c, key) { const p = chordParse(c), r = chordRoot(p, key); return r ? spellText(r) + c.replace(/^[A-G]#?/, "") : c; }
+function spellChord(c, key) { const p = chordParse(c), r = chordRoot(p, key); return r ? spellText(r) + c.replace(/^[A-G]#?/, "").replace(/b5$/, "♭5") : c; }
 function chordNotes(c, key) { if (!c || c === "–") return ""; const p = chordParse(c); if (p.root < 0) return ""; const r = chordRoot(p, key);
   return p.intervals.map(d => r ? spellText(simple(spelled((r.L + THIRD_STEP[d]) % 7, (p.root + d) % 12))) : NAMES[(p.root + d) % 12]).join(" · "); }
 function keyChords(key) { const r = NAMES.indexOf(key.split(" ")[0]), mi = /minor/.test(key), n = (d, m) => NAMES[(r + d) % 12] + (m ? "m" : "");
