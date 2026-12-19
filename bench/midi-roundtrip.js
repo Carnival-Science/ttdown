@@ -13,7 +13,7 @@
  * Truth files come from `npm run songs` and `npm run songs:time` (generated, not committed). Each is checked against the SHA-256 the
  * manifest records and, where the Version A record has one, the hash it was scored on: a changed answer key is refused, not scored.
  *
- *   node bench/midi-roundtrip.js [--json out.json] [--summary out.md]        (npm run bench:midi)
+ *   node bench/midi-roundtrip.js [--root dir] [--json out.json] [--summary out.md]        (npm run bench:midi)
  */
 "use strict";
 const fs = require("node:fs"), path = require("node:path"), crypto = require("node:crypto");
@@ -59,6 +59,9 @@ function fidelity(internal, d, bpm) {
   const m = match(exp, got, { tol: 1e-3, pitch: true }), abs = m.errs.map(Math.abs);   // 1 ms: far below a tick (4.9 ms at 127 BPM)
   return { internal: exp.length, decoded: got.length, matched: m.tp, worstOnsetMs: abs.length ? +(Math.max(...abs) * 1000).toFixed(3) : null, unmatchedNoteOnOff: d.unmatched.length };
 }
+/* The package writes no file for a part with no notes. That is recorded, never skipped: with internal events it is a fidelity failure
+ * (the analysis said something the package does not carry), and against the answer key it is an empty prediction. */
+const fidelityOfMissing = n => ({ internal: n, decoded: 0, matched: 0, worstOnsetMs: null, unmatchedNoteOnOff: 0, missingFile: true });
 
 const readTruth = (file, kind) => fs.readFileSync(file, "utf8").split(/\r?\n/).filter(l => l.trim() && !l.startsWith("#")).map(l => l.split(/\s+/)).map(c =>
   kind === "drums" ? { t: +c[0], cls: c[1] } : { t: +c[0], off: +c[1], pitch: Math.round(+c[2]) });
@@ -92,15 +95,15 @@ function run({ root = path.resolve(__dirname, "..") } = {}) {
       row.status = "scored"; row.bpm = +bpm.toFixed(4); row.firstDown = fd; row.parts = {};
       for (const P of PARTS) {
         const f = files.find(x => x.name.startsWith(`${P.n} `)), out = row.parts[P.key] = {};
-        if (!f) { out.file = null; out.internal = internalOf[P.key].length; continue; }
-        const d = decodeMidi(f.data);
-        out.file = f.name; out.fidelity = fidelity(internalOf[P.key], d, d.tempos[0].bpm);
-        out.tempoMatchesGrid = d.tempos.length === 1 && Math.abs(d.tempos[0].bpm - bpm) < 1e-3;
+        const d = f ? decodeMidi(f.data) : null;
+        out.file = f ? f.name : null;
+        out.fidelity = d ? fidelity(internalOf[P.key], d, d.tempos[0].bpm) : fidelityOfMissing(internalOf[P.key].length);
+        out.tempoMatchesGrid = d ? d.tempos.length === 1 && Math.abs(d.tempos[0].bpm - bpm) < 1e-3 : null;
         if (!P.truth || !truthOf[P.truth]) { out.truth = null; continue; }
-        const end = a.duration, heard = d.notes.map(n => ({ t: fd + tickToSec(d, n.onTick), pitch: n.pitch })).filter(n => n.t <= end + TOL);
+        const end = a.duration, decoded = d ? d.notes : [], heard = decoded.map(n => ({ t: fd + tickToSec(d, n.onTick), pitch: n.pitch })).filter(n => n.t <= end + TOL);
         let T = truthOf[P.truth]; if (P.cls) T = T.filter(e => P.cls.includes(e.cls));
         const before = T.filter(e => e.t < fd - TOL).length; T = T.filter(e => e.t >= fd - TOL && e.t <= end);
-        out.truth = { events: T.length, beforeBar1: before, afterAudio: d.notes.length - heard.length, onset: stats(match(T, heard)) };
+        out.truth = { events: T.length, beforeBar1: before, afterAudio: decoded.length - heard.length, onset: stats(match(T, heard)) };
         if (P.pitched) out.truth.note = stats(match(T, heard, { pitch: true }));
       }
     }
@@ -116,10 +119,11 @@ function summary(res) {
   };
   L.push(`MIDI export round trip (issue #29). Full-song package (quantized), Version A predictions, onset tolerance ${res.tolMs} ms. Reported, not gated.`, "");
   L.push(`Fixtures: ${res.rows.length}; scored ${scored.length}; refused by the export gate ${res.rows.filter(r => r.status === "refused").length} (${res.rows.filter(r => r.status === "refused").map(r => r.id).join(", ") || "none"}); other ${res.rows.filter(r => !["scored", "refused"].includes(r.status)).length}.`, "");
-  L.push("**Fidelity** (decoded file against the internal events, within 1 ms, pitch equal)", "", "| Part | files | internal events | decoded | matched | worst onset ms | tempo = export grid |", "|---|---|---|---|---|---|---|");
+  L.push("**Fidelity** (decoded file against the internal events, within 1 ms, pitch equal; a part with no notes has no file)", "", "| Part | files | no file (internal events) | internal events | decoded | matched | worst onset ms | tempo = export grid |", "|---|---|---|---|---|---|---|---|");
   for (const P of PARTS) {
-    const x = scored.map(r => r.parts[P.key]).filter(p => p && p.fidelity);
-    L.push(`| ${P.key} | ${x.length} | ${x.reduce((s, p) => s + p.fidelity.internal, 0)} | ${x.reduce((s, p) => s + p.fidelity.decoded, 0)} | ${x.reduce((s, p) => s + p.fidelity.matched, 0)} | ${x.length ? Math.max(...x.map(p => p.fidelity.worstOnsetMs ?? 0)) : "-"} | ${x.every(p => p.tempoMatchesGrid) ? "all" : x.filter(p => p.tempoMatchesGrid).length + " of " + x.length} |`);
+    const all = scored.map(r => r.parts[P.key]).filter(p => p && p.fidelity), x = all.filter(p => p.file), miss = all.filter(p => !p.file);
+    const missNote = miss.length ? `${miss.length} (${miss.reduce((s, p) => s + p.fidelity.internal, 0)})` : "0";
+    L.push(`| ${P.key} | ${x.length} | ${missNote} | ${all.reduce((s, p) => s + p.fidelity.internal, 0)} | ${x.reduce((s, p) => s + p.fidelity.decoded, 0)} | ${all.reduce((s, p) => s + p.fidelity.matched, 0)} | ${x.length ? Math.max(...x.map(p => p.fidelity.worstOnsetMs ?? 0)) : "-"} | ${x.every(p => p.tempoMatchesGrid) ? "all" : x.filter(p => p.tempoMatchesGrid).length + " of " + x.length} |`);
   }
   L.push("", "**Against the answer key** (what a DAW plays next to the lined-up WAV; pooled over fixtures)", "", "| Part | match | fixtures | true events | P | R | F | mean F per fixture | lowest F | median signed ms | p95 abs ms | worst ms | true events before bar 1 |", "|---|---|---|---|---|---|---|---|---|---|---|---|---|");
   for (const P of PARTS.filter(p => p.truth)) for (const which of P.pitched ? ["onset", "note"] : ["onset"]) {
@@ -129,18 +133,19 @@ function summary(res) {
   }
   L.push("", "**Per fixture** (onset F; bass and hook also onset + pitch)", "", "| Fixture | export | kick | snare | hats | bass | bass note | hook | hook note |", "|---|---|---|---|---|---|---|---|---|");
   for (const r of res.rows) {
-    const c = (k, w = "onset") => { const t = r.parts && r.parts[k] && r.parts[k].truth; return t && t[w] ? `${t[w].F} (${t[w].medianSignedMs} ms)` : "-"; };
+    const c = (k, w = "onset") => { const t = r.parts && r.parts[k] && r.parts[k].truth; return t && t[w] ? (t[w].medianSignedMs == null ? `${t[w].F}` : `${t[w].F} (${t[w].medianSignedMs} ms)`) : "-"; };
     L.push(`| ${r.id} | ${r.status === "scored" ? r.exportState : r.status + (r.exportReasons && r.exportReasons.length ? ": " + r.exportReasons.join(", ") : "")} | ${c("kick")} | ${c("snare")} | ${c("hats")} | ${c("bass")} | ${c("bass", "note")} | ${c("hook")} | ${c("hook", "note")} |`);
   }
   L.push("", "Synthetic fixtures with exact answers: this measures the export path and the analysis together on generated audio, not accuracy on real music.");
   return L.join("\n");
 }
 
-module.exports = { match, stats, fidelity, run, summary, TOL };
+module.exports = { match, stats, fidelity, fidelityOfMissing, run, summary, TOL };
 if (require.main === module) {
   const args = process.argv.slice(2), opt = k => { const i = args.indexOf(k); return i >= 0 ? args[i + 1] : null; };
-  const res = run(), md = summary(res);
-  if (opt("--json")) fs.writeFileSync(opt("--json"), JSON.stringify(res, null, 1) + "\n");
-  if (opt("--summary")) fs.writeFileSync(opt("--summary"), md + "\n");
+  const write = (file, text) => { fs.mkdirSync(path.dirname(path.resolve(file)), { recursive: true }); fs.writeFileSync(file, text); };   // bench/out is not committed
+  const res = run(opt("--root") ? { root: path.resolve(opt("--root")) } : {}), md = summary(res);
+  if (opt("--json")) write(opt("--json"), JSON.stringify(res, null, 1) + "\n");
+  if (opt("--summary")) write(opt("--summary"), md + "\n");
   console.log(md);
 }

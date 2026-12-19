@@ -66,5 +66,34 @@ check(f.matched === 2 && f.decoded === 2, "fidelity: a file missing a note shows
   fs.rmSync(root, { recursive: true, force: true });
 }
 
+// 7. a part with no file is an empty prediction, not a part that is skipped (Codex P1 on PR #77). The committed meter_5_4 record
+//    predicts no snare at all, so the package has no snare file; a hash-checked answer key with snares must count every one as a miss.
+//    The CLI must also write its outputs into folders that do not exist yet (Codex P2).
+{
+  const root = fs.mkdtempSync(path.join(os.tmpdir(), "midi-rt-")), w = (rel, data) => { fs.mkdirSync(path.dirname(path.join(root, rel)), { recursive: true }); fs.writeFileSync(path.join(root, rel), data); };
+  const rec = JSON.parse(JSON.stringify(require("../bench/baselines/version-a/time-fixtures/predictions.json").tracks.find(t => t.id === "meter_5_4")));
+  delete rec.annotationSha256;                                          // our answer key is not the one Version A was scored on
+  const fd = rec.full.firstDown, snares = Array.from({ length: 10 }, (_, i) => (fd + 1 + i * 2).toFixed(6));
+  const drums = snares.map(t => `${t}\tsnare\n`).join(""), h = crypto.createHash("sha256").update(drums).digest("hex");
+  w("test-songs/manifest.json", JSON.stringify({ tracks: [] }));
+  w("test-songs/time-fixtures/truth/meter_5_4.drums.txt", drums);
+  w("test-songs/time-fixtures/manifest.json", JSON.stringify({ tracks: [{ id: "meter_5_4", annotations: { drums: "truth/meter_5_4.drums.txt" }, annotationSha256: { drums: h } }] }));
+  w("bench/baselines/version-a/predictions.json", JSON.stringify({ tracks: [] }));
+  w("bench/baselines/version-a/time-fixtures/predictions.json", JSON.stringify({ tracks: [rec] }));
+  const res = B.run({ root }), row = res.rows[0], sn = row.parts && row.parts.snare;
+  check(row.status === "scored" && sn && sn.file === null, "meter_5_4 is scored and its package has no snare file: " + JSON.stringify(sn));
+  const o = sn && sn.truth && sn.truth.onset;
+  check(o && o.tp === 0 && o.fp === 0 && o.fn === 10 && o.R === 0 && o.F === 0, "an absent file scores every true snare as a miss (10 of 10, F 0): " + JSON.stringify(sn && sn.truth));
+  check(sn && sn.fidelity && sn.fidelity.missingFile === true && sn.fidelity.internal === 0 && sn.fidelity.matched === 0, "the absent file is recorded in fidelity: " + JSON.stringify(sn && sn.fidelity));
+  const md = B.summary(res), line = md.split("\n").find(l => l.startsWith("| snare | onset |"));
+  check(line && line.split("|").map(c => c.trim())[3] === "1" && line.split("|").map(c => c.trim())[4] === "10", "the pooled snare row counts the fixture and its 10 true events: " + line);
+  // an absent file while the analysis has events for that part is a fidelity failure, and the summary says so
+  check(typeof B.fidelityOfMissing === "function" && B.fidelityOfMissing(5).missingFile === true && B.fidelityOfMissing(5).internal === 5 && B.fidelityOfMissing(5).matched === 0, "a missing file with 5 internal events matches none of them");
+  const out = path.join(root, "not", "yet", "there");
+  const cli = require("node:child_process").spawnSync(process.execPath, [path.join(__dirname, "..", "bench", "midi-roundtrip.js"), "--root", root, "--json", path.join(out, "r.json"), "--summary", path.join(out, "r.md")], { encoding: "utf8" });
+  check(cli.status === 0 && fs.existsSync(path.join(out, "r.json")) && fs.existsSync(path.join(out, "r.md")), "the CLI creates its output folders: exit " + cli.status + " " + (cli.stderr || "").split("\n")[0]);
+  fs.rmSync(root, { recursive: true, force: true });
+}
+
 console.log(`bench-midi-roundtrip: ${pass} passed, ${fail} failed`);
 process.exit(fail ? 1 : 0);

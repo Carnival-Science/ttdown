@@ -2221,7 +2221,31 @@
     },
     "snare": {
      "file": null,
-     "internal": 0
+     "fidelity": {
+      "internal": 0,
+      "decoded": 0,
+      "matched": 0,
+      "worstOnsetMs": null,
+      "unmatchedNoteOnOff": 0,
+      "missingFile": true
+     },
+     "tempoMatchesGrid": null,
+     "truth": {
+      "events": 48,
+      "beforeBar1": 0,
+      "afterAudio": 0,
+      "onset": {
+       "tp": 0,
+       "fp": 0,
+       "fn": 48,
+       "P": null,
+       "R": 0,
+       "F": 0,
+       "medianSignedMs": null,
+       "p95AbsMs": null,
+       "worstAbsMs": null
+      }
+     }
     },
     "hats": {
      "file": "3 Hi-hats - full song.mid",
