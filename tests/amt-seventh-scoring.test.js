@@ -6,9 +6,11 @@
  *   5. a seventh read on a triad answer is a false seventh, and still right on majmin
  *   6. a wrong root is wrong everywhere; Am7 read for C is a false seventh with the wrong root
  *   7. chord changes: exact, 100 ms late (within 150 ms), 200 ms late (outside), and a reading change at the start is not counted
- *   8. pooling weights by frames, not by track */
+ *   8. pooling weights by frames, not by track
+ *   9. the stored results (bench/baselines/chord-sevenths): each committed summary is what seventh-summary.js writes from its JSON today, and
+ *      every table row of the holdout, dev and existing-song summaries appears in docs/CHORDS.md, so the docs cannot drift from the stored figures */
 "use strict";
-const S = require("../bench/amt/seventh-scoring");
+const S = require("../bench/amt/seventh-scoring"), fs = require("node:fs");
 let pass = 0, fail = 0; const check = (ok, msg) => { if (ok) pass++; else { fail++; console.error("FAIL: " + msg); } };
 const near = (x, y) => Math.abs(x - y) < 1e-9;
 const lab = [{ t0: 0, t1: 2, label: "D:min7" }, { t0: 2, t1: 4, label: "G:7" }, { t0: 4, t1: 6, label: "C:maj7" }, { t0: 6, t1: 8, label: "C:maj" }];
@@ -35,4 +37,9 @@ const reg = names => names.map((c, i) => ({ t0: 2 * i, t1: 2 * i + 2, c }));
   const same = S.score([{ t0: 0, t1: 1, c: "Dm7" }, { t0: 1, t1: 2, c: "Dm7" }, ...reg(["Dm7", "G7", "Cmaj7", "C"]).slice(1)], lab); check(same.changes.est === 3, "7: two equal regions in a row are one chord, no change"); }
 { const a = S.score(reg(["Dm7", "G7", "Cmaj7", "C"]), lab), b = S.score([{ t0: 0, t1: 2, c: "C" }], [{ t0: 0, t1: 2, label: "D:min7" }]), p = S.pool([a, b]);
   check(p.frames === 1000 && near(p.root, 0.8) && near(p.seventhRecall, 600 / 800), `8: pooled by frames (${p.root} ${p.seventhRecall})`); }
+{ const path = require("node:path"), { execFileSync } = require("node:child_process"), ROOT = path.resolve(__dirname, ".."), B = path.join(ROOT, "bench", "baselines", "chord-sevenths"), doc = fs.readFileSync(path.join(ROOT, "docs", "CHORDS.md"), "utf8");
+  for (const f of ["existing", "dev", "holdout", "holdout-incomplete"]) {
+    const out = execFileSync(process.execPath, [path.join(ROOT, "bench", "amt", "seventh-summary.js"), path.join(B, f + ".json"), "--tracks", "--hypotheses"], { encoding: "utf8" });
+    check(out === fs.readFileSync(path.join(B, f + ".summary.md"), "utf8"), `9: ${f}.summary.md is what seventh-summary.js writes from ${f}.json`);
+    if (f !== "holdout-incomplete") { const rows = out.split("\n").filter(l => /^\| (audio|main|this)/.test(l)); check(rows.length >= 3 && rows.every(l => doc.includes(l)), `9: the ${f} table rows are in docs/CHORDS.md (${rows.filter(l => !doc.includes(l)).length} missing)`); } } }
 console.log(`amt-seventh-scoring: ${pass} passed, ${fail} failed`); if (fail) process.exit(1);
