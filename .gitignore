@@ -19,3 +19,6 @@ test-songs/melody-fixtures/truth/
 test-songs/tempo-map-fixtures/*.wav
 test-songs/tempo-map-fixtures/*.json
 test-songs/tempo-map-fixtures/truth/
+test-songs/seventh-fixtures/*.wav
+test-songs/seventh-fixtures/*.json
+test-songs/seventh-fixtures/truth/

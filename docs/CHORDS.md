@@ -57,3 +57,37 @@ The opening of "more please" now reads E♭ → F on beat 4& of bar 1, then a ch
 - the chord names text and the chords MIDI.
 
 `tests/app-pianoroll.test.js` §7 covers the strip, the voicings and the correction in the page.
+
+## Sevenths (#26): pre-registration, 2026-12-19, written before any holdout capture or any change to the reader
+
+**What changes.** The chord reader that works from Basic Pitch's notes (`chordRegionsFromNotes`, the app's default once notes exist) gets dominant, major, minor and half-diminished sevenths (`G7`, `Cmaj7`, `Dm7`, `Bm7b5`) next to its major, minor, diminished, diminished seventh and augmented chords. The audio detector (above, `chords-v2`, used when there are no notes, and the only reader that `npm run benchmark`, `bench:synthetic` and `bench:parity` score) is **not changed**: it stays major and minor.
+
+**Fixtures.** `npm run songs:sevenths` (`test-songs/make_seventh_fixtures.py`, seed 20261219, not committed) writes 16 songs of 16 bars, each with its exact chord answer (`.lab`), every pitched note (`notes.json`) and beats. Eight shapes, each once in `manifest-dev.json` (`dev_*`) and once in `manifest-holdout.json` (`hol_*`). The holdout uses other keys (+5 semitones), other tempi, the pad's first inversion in `ii_V_I` and `subset_root`, the other bass style (808 or held), and another melody seed:
+- `ii_V_I` (ii7 V7 Imaj7 vi7), `minor_ii_V` (iiø7 V7 i), `half_bar` (two chords per bar, sevenths and triads), `no_fifth` (sevenths without their fifth), `open_dom` (dominant sevenths in an open voicing under a random scale melody);
+- traps whose answer has no seventh in some or all chords: `passing7` (triads; the melody passes through each one's seventh as an off-beat 8th), `subset_root` (C, Am7, Cmaj7, Em: the same upper notes with another root, which only the bass tells apart), `triad_scale` (triads under the regression songs' random scale melody).
+
+**Metrics** (`bench/amt/seventh-scoring.js`, tested in `tests/amt-seventh-scoring.test.js`), on 10 ms frames, every frame in the denominator (no reading, "no chord" or an unknown name is a miss):
+- root;
+- majmin (both sides reduced to their triad, so a triad answer on a seventh chord is right here);
+- sevenths (root and the exact quality);
+- seventh recall (on the answer's seventh frames);
+- false-seventh rate (on the answer's triad frames, any chord with a seventh is read);
+- chord-change F1 within ±150 ms.
+
+**Inputs.** Each song is captured once with `bench/amt/app-chord-check.js capture` (the engine's own grid and Basic Pitch's notes, from the app in Chromium, built from the commit that adds this section; captures stay outside the repository). `bench/amt/seventh-bench.js` then reads each capture with main's reader (`2c6a509`) and this branch's, on the captured notes (`bp`) and on the generator's exact notes on the same grid (`exact`). It also scores the captured audio detector regions and stores every figure in one JSON file. `bench/amt/seventh-summary.js` makes the tables from that file.
+
+**Tuning** uses only the dev fixtures and the 22 existing annotated synthetic songs (`test-songs/manifest.json`, the time and arrangement fixtures). The holdout is captured and scored **once**, after the reader is final, and reported as it comes out.
+
+**Hypotheses** (each is checked on the holdout; this branch against main, identical input):
+- **H1.** Exact notes: this branch's seventh recall is above 50%, and higher than main's.
+- **H2.** Exact notes: root and majmin are no lower than main's.
+- **H3.** False-seventh rate on triad frames is at most 5%, on exact notes and on Basic Pitch notes.
+- **H4.** Basic Pitch notes: seventh recall is higher than main's, and majmin is no lower than main's.
+- **H5.** The 22 existing annotated synthetic songs (Basic Pitch notes, not holdout, but not used to choose the seventh constants except as this guard): root and majmin pooled no lower than main's, and false-seventh rate pooled at most 5%.
+- **H6.** `npm run benchmark`, `bench:synthetic` and `bench:parity` give the same results as main: the audio detector does not change.
+
+**Expected weak spots:**
+- `subset_root` in the holdout's inversion, where the pad's lowest note is not the root.
+- `open_dom`, where the random melody adds sixths and ninths.
+- `no_fifth` on Basic Pitch notes.
+- Basic Pitch overtones read as sevenths. The synthetic tones have no 7th harmonic, so these fixtures understate that risk for real instruments.
