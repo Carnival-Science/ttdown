@@ -14,6 +14,7 @@ node tests/tempo-segmentation.test.js   # 18 checks on synthetic evidence (in np
 
 * **Dev and holdout.** `manifest.json` is dev: tune on it. `manifest-holdout.json` is the holdout (other tempi, other transition positions, other seed): look at it once per frozen setting and record it
   (`bench/baselines/tempo-map/holdout-first-look.*` is the first look at the current candidates; `holdout-final.*` is after a change made *because of* that look, so it is not blind for that change).
+  `manifest-holdout2.json` (`h2_*`, 2026-12-19) is a second holdout, pre-registered in the report and run once (`holdout2.*`); it adds tempo going down.
   The repository's own holdout custody (`bench/run.js --holdout`) is for real recordings and is not used here.
 * **`--engine`** adds the engine's own tracked beats as the baseline row (`bench/run.js <manifest> --out DIR` writes `DIR/predictions.json`). `--anchor` folds each stretch's octave by continuity,
   starting from the engine's whole-track tempo (needs `--engine`).
