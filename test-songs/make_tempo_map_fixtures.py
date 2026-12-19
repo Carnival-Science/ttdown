@@ -55,10 +55,10 @@ S = lambda a, b, bpm: (a, b, bpm, bpm)          # a steady region
 R = lambda a, b, b0, b1: (a, b, b0, b1)         # a ramp region
 F = []
 
-def fixtures(split, seed, bpms):
+def fixtures(split, seed, bpms, prefix=None):
     """One set of fixtures. `bpms` picks the tempi (they differ between dev and holdout)."""
     ns["rng"] = np.random.default_rng(seed)            # the sounds' noise (kick click, clap, hats) is seeded per split
-    p = split[:3] + "_"
+    p = prefix or split[:3] + "_"
     lo, hi, lo2, hi2 = bpms["lo"], bpms["hi"], bpms["lo2"], bpms["hi2"]
     out = []
     # 1. a step between two steady tempi (an abrupt tempo change at a bar line)
@@ -116,6 +116,15 @@ ns["rng"] = np.random.default_rng(20261122)
 F.append(make_key("hold_key_const", "holdout", None, 0, PROG_AM, "A minor", "key control: no modulation"))
 F.append(make_key("hold_key_up3", "holdout", 12, 3, PROG_AM, "A minor", "A minor to C minor (up a minor third) at bar 13"))
 F.append(make_key("hold_key_up5", "holdout", 20, 5, PROG_AM, "A minor", "A minor to D minor (up a fourth) at bar 21"))
+# ---- second holdout (2026-12-19): fresh seed and tempi, written AFTER every fixture above so their audio is unchanged.
+# Pre-registered in docs/TEMPO_SEGMENTATION_RESEARCH.md ("Second holdout") before it was first run. Its own manifest.
+# The same eight shapes as dev and the first holdout, at tempi neither used, plus what no earlier fixture had: tempo going DOWN.
+HOLD2 = dict(lo=106, hi=124, lo2=94, hi2=112, c0=118, c1=170, c2=104)
+F += fixtures("holdout2", 20261219, HOLD2, prefix="h2_")
+F.append(make("h2_dnb_double", "holdout2", [S(0, 128, 85)], 32, bar_feel=lambda b: "fills" if b >= 16 else "4/4", kind="constant 85; double-time snare rolls from bar 17 (control)"))
+F.append(make("h2_step_down", "holdout2", [S(0, 64, 136), S(64, 128, 114)], 32, kind="step DOWN 136 to 114 BPM at bar 17"))
+F.append(make("h2_ramp_down", "holdout2", [S(0, 32, 140), R(32, 64, 140, 120), S(64, 96, 120)], 24, kind="ramp DOWN 140 to 120 over bars 9-16, drums throughout"))
+F.append(make("h2_aba_down", "holdout2", [S(0, 48, 126), S(48, 96, 108), S(96, 144, 126)], 36, kind="126 -> 108 -> 126 BPM (down, then back up), 12 bars each"))
 os.chdir(OUT)
 write_set(F, "tempo-map-fixtures", 1,
           "Generated answers, exact by construction (test-songs/make_tempo_map_fixtures.py). Tempo steps, ramps and returns, plus constant-tempo controls whose feel changes. Research (#57): reported, not gated. Not real-world accuracy.",
@@ -134,7 +143,8 @@ for tr, T in zip(man["tracks"], F):
         tr["annotations"]["keymap"] = kp; tr["annotationSha256"]["keymap"] = hashlib.sha256(open(kp, "rb").read()).hexdigest()
 # two manifests, so a candidate is tuned on one and only then looked at on the other
 isKey = lambda T: T["id"] in KEYS          # key fixtures have their own manifest: the tempo manifests stay exactly the tempo fixtures
-for name, split, fn in (("tempo-map-fixtures-dev", "dev", "manifest.json"), ("tempo-map-fixtures-holdout", "holdout", "manifest-holdout.json")):
+for name, split, fn in (("tempo-map-fixtures-dev", "dev", "manifest.json"), ("tempo-map-fixtures-holdout", "holdout", "manifest-holdout.json"),
+                        ("tempo-map-fixtures-holdout2", "holdout2", "manifest-holdout2.json")):
     json.dump({**man, "name": name, "tracks": [t for t, T in zip(man["tracks"], F) if T["split"] == split and not isKey(T)]}, open(fn, "w", newline="\n"), indent=1)
 json.dump({**man, "name": "tempo-map-fixtures-key", "tracks": [t for t, T in zip(man["tracks"], F) if isKey(T)]}, open("manifest-key.json", "w", newline="\n"), indent=1)
 print("ok", len(F), "tempo-map fixtures:", ", ".join(T["id"] for T in F))

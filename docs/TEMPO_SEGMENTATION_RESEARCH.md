@@ -126,6 +126,15 @@ because the first stretch is placed against the engine's whole-track tempo and t
 | hol_aba | 0.778 / 0.709 / 2 of 2 (0) | 0.997 / 1 / 2 of 2 (0) | 0.962 / 0.962 / 1 of 2 (1) |
 | hol_multi | 0.677 / 0.481 / 2 of 3 (0) | 0.874 / 0.69 / 3 of 3 (0) | 0.862 / 0.684 / 3 of 3 (0) |
 
+### Second holdout (pre-registered 2026-12-19, before its first run)
+
+The first holdout is no longer blind for the octave and coalescing changes (above). This is a second one, written and committed before any method was run on it. Its results are recorded whatever they are, and nothing is changed because of them. A change made after looking would make this set non-blind for that change too, and would need a third set.
+
+* **Fixtures** (`manifest-holdout2.json`, ids `h2_*`, seed 20261219, generated after every earlier fixture so their audio is byte-identical, checked with SHA-256 on all 184 files): the same eight shapes as dev and the first holdout, at tempi neither used (step 106 to 124, the drumless-ramp `init_like` 106 to 124, ramp 106 to 124, A-B-A 106/124/106, multi 94 to 106 to 112 then a ramp to 124, controls at 118, 170 half-time and 104 off-beat), plus a double-time-fills control at 85 BPM. It also has a condition no earlier fixture had: **tempo going down** (`h2_step_down` 136 to 114, `h2_ramp_down` 140 to 120, `h2_aba_down` 126/108/126).
+* **Frozen:** the candidates and scorer as of commit `892c762` (`bench/tempo/`, unchanged here), default settings (lambda 12, gamma 0.35, minimum 8 s, z 5, hit rate 0.5, ramps and coalescing on), `--engine --anchor`, exactly as `holdout-final`. Before this, `holdout-final` was reproduced on this machine (Windows 10, Node 24.18.0, numpy 2.5.5, Chromium): the summary tables are identical apart from the timing column.
+* **Run once:** `npm run songs:tempo-map`, `node bench/run.js test-songs/tempo-map-fixtures/manifest-holdout2.json --out bench/out/tm-holdout2`, then `node bench/tempo/run.js test-songs/tempo-map-fixtures/manifest-holdout2.json --engine bench/out/tm-holdout2/predictions.json --anchor` with `--json` and `--summary`. Results go in `bench/baselines/tempo-map/holdout2.*`.
+* **Hypotheses, from the results above:** (H1) on the five upward variable-tempo fixtures, `dp`'s mean beat F and its Acc1 with unknown counted wrong are both higher than the engine's; (H2) on the four controls, `dp` reports no tempo change; (H3) the three downward fixtures are a new condition, so there is no prediction, and they are reported apart. Expected weak spots: the first stretch of `h2_multi` (94 BPM) may be read an octave up, as `hol_multi`'s was, and the drumless ramp of `h2_init_like` may be reported as unknown.
+
 ## What the engine does on these fixtures (the baseline the issue asked for)
 
 The engine's tracker follows the 128 to 150 step, the 128 to 150 ramp of `dev_ramp` and the 120 to 140 two-bar ramp, and fails on others: the pattern is not "tempo changes break it" but "some do". Its constant fit (`tempoFit`)
