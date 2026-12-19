@@ -106,7 +106,7 @@ dev fixture had: `holdout_dnb_double` (constant 87 BPM) was read at 174, because
 engine can, through its own octave rule), and the 90 BPM stretch of `hol_multi` at 180. Control BPM error: 21.8 (dp, ctf). Variable fixtures: dp beat F 0.947, Acc1 0.892 over all time (octave-tolerant 0.947).
 
 **After** (octave continuity added, `holdout-final.*`; the holdout is **no longer blind** for this change, because the failure it fixes was found there. I added two slow dev fixtures to
-check the rule on data that did not influence it, and it held there; a fresh holdout is needed before this number is a claim):
+check the rule on data that did not influence it, and it held there; a fresh holdout was needed before this number is a claim, and is below, "Second holdout"):
 
 | Variable-tempo fixtures (5) | beat F | BPM err | Acc1 over committed stretches | Acc1, unknown counted wrong | octave-tolerant, unknown counted wrong | coverage | transitions found of 8 | missed | extra | median ms |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -125,6 +125,34 @@ because the first stretch is placed against the engine's whole-track tempo and t
 | hol_ramp | 0.654 / 0.475 / 1 of 1 (0) | 0.995 / 1 / 1 of 1 (0) | 0.995 / 1 / 1 of 1 (0) |
 | hol_aba | 0.778 / 0.709 / 2 of 2 (0) | 0.997 / 1 / 2 of 2 (0) | 0.962 / 0.962 / 1 of 2 (1) |
 | hol_multi | 0.677 / 0.481 / 2 of 3 (0) | 0.874 / 0.69 / 3 of 3 (0) | 0.862 / 0.684 / 3 of 3 (0) |
+
+### Second holdout (pre-registered 2026-12-19, before its first run)
+
+The first holdout is no longer blind for the octave and coalescing changes (above). This is a second one, written and committed before any method was run on it. Its results are recorded whatever they are, and nothing is changed because of them. A change made after looking would make this set non-blind for that change too, and would need a third set.
+
+* **Fixtures** (`manifest-holdout2.json`, ids `h2_*`, seed 20261219, generated after every earlier fixture so their audio is byte-identical, checked with SHA-256 on all 184 files): the same eight shapes as dev and the first holdout, at tempi neither used (step 106 to 124, the drumless-ramp `init_like` 106 to 124, ramp 106 to 124, A-B-A 106/124/106, multi 94 to 106 to 112 then a ramp to 124, controls at 118, 170 half-time and 104 off-beat), plus a double-time-fills control at 85 BPM. It also has a condition no earlier fixture had: **tempo going down** (`h2_step_down` 136 to 114, `h2_ramp_down` 140 to 120, `h2_aba_down` 126/108/126).
+* **Frozen:** the candidates and scorer as of commit `892c762` (`bench/tempo/`, unchanged here), default settings (lambda 12, gamma 0.35, minimum 8 s, z 5, hit rate 0.5, ramps and coalescing on), `--engine --anchor`, exactly as `holdout-final`. Before this, `holdout-final` was reproduced on this machine (Windows 10, Node 24.18.0, numpy 2.5.5, Chromium): the summary tables are identical apart from the timing column.
+* **Run once:** `npm run songs:tempo-map`, `node bench/run.js test-songs/tempo-map-fixtures/manifest-holdout2.json --out bench/out/tm-holdout2`, then `node bench/tempo/run.js test-songs/tempo-map-fixtures/manifest-holdout2.json --engine bench/out/tm-holdout2/predictions.json --anchor` with `--json` and `--summary`. Results go in `bench/baselines/tempo-map/holdout2.*`.
+* **Hypotheses, from the results above:** (H1) on the five upward variable-tempo fixtures, `dp`'s mean beat F and its Acc1 with unknown counted wrong are both higher than the engine's; (H2) on the four controls, `dp` reports no tempo change; (H3) the three downward fixtures are a new condition, so there is no prediction, and they are reported apart. Expected weak spots: the first stretch of `h2_multi` (94 BPM) may be read an octave up, as `hol_multi`'s was, and the drumless ramp of `h2_init_like` may be reported as unknown.
+
+**Results** (run once, on 2026-12-19, after the pre-registration was pushed in `9f6a144`; `bench/baselines/tempo-map/holdout2.*`; nothing has been changed since):
+
+| Group | Method | beat F | BPM err | Acc1, unknown counted wrong | octave-tolerant | transitions found / truth | extra |
+|---|---|---|---|---|---|---|---|
+| upward, 5 (H1) | engine | 0.957 | 1.52 | 0.933 | 0.933 | 8 / 8 | 1 |
+| | **dp** | **0.976** | **0.19** | **0.964** | 0.964 | 7 / 8 | 0 |
+| | ctf | 0.978 | 0.22 | 0.968 | 0.968 | 7 / 8 | 0 |
+| controls, 4 (H2) | engine | 0.660 | 21.46 | 0.742 | 0.989 | - | 0 |
+| | dp, ctf, const | 0.663 | 21.25 | 0.750 | 1.000 | - | 0 |
+| downward, 3 (H3) | engine | 0.906 | 4.09 | 0.821 | 0.821 | 3 / 4 | 2 |
+| | **dp** | **0.996** | **0.23** | **0.995** | 0.995 | 4 / 4 | 0 |
+| | ctf | 0.996 | 0.17 | 0.998 | 0.998 | 4 / 4 | 0 |
+
+* **H1 holds, by less than on the first holdout.** `dp` 0.976 against the engine's 0.957 (beat F) and 0.964 against 0.933 (Acc1). The engine's beat F on these five is 0.898 to 0.997. Their changes are 17 % (106 to 124), against 32 % in the first holdout, where its beat F was 0.60 to 0.78. This fits the report's finding that whether the engine follows a change depends on how large and how fast it is. It loses ground in two places: `h2_multi`'s first stretch at 94 BPM (Acc1 0.49; `dp` 0.968 on the whole fixture) and `h2_init_like`'s drumless ramp (below). The octave failure expected on `h2_multi` did not happen.
+* **H2 holds:** no method reports a tempo change on any control. One control is wrong for **every** method, the engine included: `h2_halftime_drop` (170 BPM, half-time feel from bar 17) is read at 85 throughout (BPM error 85, Acc1 0, correct only octave-tolerant). 170 is where drum and bass sits, and a reading at 85 is defensible by ear in the half-time part but not before it. It is the octave limit listed below ("tempo versus feel at the octave"), now seen on a control at a fast tempo. It is not specific to `dp`.
+* **H3, downward changes:** `dp` and `ctf` find all four transitions with no extra one (beat F 0.996). The engine fails the step down: `h2_step_down` (136 to 114) keeps the 136 BPM grid for the whole second half (Acc1 0.05 there, beat F 0.725, two extra changes). It follows the downward ramp and the downward A-B-A.
+* **Weak spot confirmed:** `h2_init_like`'s drumless ramp is reported as unknown by `dp` (coverage 0.86, transition not found), as on dev and the first holdout. The engine places a grid there that is right 39 % of the time.
+* These are **synthetic fixtures** (n = 1 per condition, one sound recipe, 4/4): they rank methods and show conditions. They do not say how often anything works on real music.
 
 ## What the engine does on these fixtures (the baseline the issue asked for)
 
@@ -231,7 +259,7 @@ centres, and not evaluated on Basic Pitch notes or chord regions, which is the o
 * Synthetic fixtures with clean drums and one sound recipe, a handful per condition (n = 1 to 3), 4/4 only, hats on every fixture. The numbers rank methods; they do not predict real-music accuracy. The two real tracks
   with a known tempo are checks for false changes, not accuracy results; the third is an observation without truth.
 * **No DAW-render tempo automation ground truth** (#36) and no independent holdout of real recordings were available. No ear check of any real-music claim was done.
-* **The holdout was looked at once, then the method changed** (octave continuity, and later coalescing): the final holdout rows are development-contaminated for those two changes. The first-look rows are stored.
+* **The holdout was looked at once, then the method changed** (octave continuity, and later coalescing): the final holdout rows are development-contaminated for those two changes. The first-look rows are stored. The second holdout (2026-12-19) was pre-registered, run once, and is blind for every change in this report.
   Settings (lambda, gamma, minimum length, z, hit rate) were not tuned on the holdout. `dev_slow_fills` and `dev_slow_step` were added to dev after the first holdout run, and the two changes were then judged on dev.
 * Candidates keep one independent phase per stretch: beat phase continuity across a change (the issue's "continuous musical position") is not enforced and not measured; a change at a bar line is assumed.
 * Not done: comparison with Essentia, madmom, Beat This! (the issue's hypothesis list names none as required, `TEMPO_VERSION_B.md` plan item 5 does); source separation; per-band periodicity; tempo-region
@@ -241,6 +269,6 @@ centres, and not evaluated on Basic Pitch notes or chord regions, which is the o
 ## Next steps (not started; for the CEO to choose)
 
 1. Annotate the local "Init" file by ear/DAW (tempo regions and transition) and the phase after the return; then this report's real-music paragraph can be scored.
-2. A fresh holdout (new seeds and tempi) before quoting the post-fix numbers, and DAW-rendered tempo automation pairs through #36.
+2. ~~A fresh holdout (new seeds and tempi) before quoting the post-fix numbers~~ (done 2026-12-19: "Second holdout" above), and DAW-rendered tempo automation pairs through #36 (still open).
 3. Fix fragmentation of steady real tracks (a phase model that tolerates real-music wander) and the first-stretch octave (bar-level evidence), the two failures that remain on data where the method otherwise works.
 4. Only then a prototype behind a flag: tempo regions in TimeMap, the tempo lane, and original-timing MIDI with tempo events, tested through `bench/timing-consumers.js`.

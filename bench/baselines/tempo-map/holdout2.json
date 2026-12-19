@@ -1,0 +1,3368 @@
+{
+ "manifest": "test-songs/tempo-map-fixtures/manifest-holdout2.json",
+ "params": {
+  "lambda": 12,
+  "gamma": 0.35,
+  "minSec": 8,
+  "kappa": 0.6,
+  "stepSec": 2,
+  "prior": 0,
+  "windowSec": 12,
+  "zmin": 5,
+  "hmin": 0.5
+ },
+ "flags": [
+  "--engine",
+  "--anchor",
+  "--json"
+ ],
+ "rows": [
+  {
+   "id": "h2_step",
+   "kind": "step 106 to 124 BPM at bar 17",
+   "dur": 68.2,
+   "evidenceMs": 215,
+   "results": {
+    "engine": {
+     "beatF": 0.996,
+     "beatFOff": 0,
+     "beatP": 1,
+     "beatR": 0.992,
+     "beatMsMed": 2.9,
+     "beatMsP95": 7.4,
+     "worstMs": 8.3,
+     "bpmErr": 0.74,
+     "acc1": 1,
+     "acc1oct": 1,
+     "acc1All": 0.985,
+     "acc1octAll": 0.985,
+     "coverage": 0.985,
+     "perRegion": [
+      {
+       "bpm": 106,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0.6,
+       "n": 71
+      },
+      {
+       "bpm": 124,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0.9,
+       "n": 61
+      }
+     ],
+     "nChanges": 1,
+     "truthTransitions": 1,
+     "missed": 0,
+     "extra": 0,
+     "boundaryErrS": 0.01,
+     "boundaryErrsS": [
+      0.01
+     ],
+     "ms": 3136,
+     "variable": true,
+     "source": "dp-tracker"
+    },
+    "const": {
+     "beatF": 0.653,
+     "beatFOff": 0.123,
+     "beatP": 0.684,
+     "beatR": 0.625,
+     "beatMsMed": 1.8,
+     "beatMsP95": 57.7,
+     "worstMs": 69.4,
+     "bpmErr": 8.19,
+     "acc1": 0.545,
+     "acc1oct": 0.545,
+     "acc1All": 0.545,
+     "acc1octAll": 0.545,
+     "coverage": 1,
+     "perRegion": [
+      {
+       "bpm": 106,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0,
+       "n": 73
+      },
+      {
+       "bpm": 124,
+       "acc1": 0,
+       "acc1oct": 0,
+       "bpmErr": 18,
+       "n": 61
+      }
+     ],
+     "nChanges": 0,
+     "truthTransitions": 1,
+     "missed": 1,
+     "extra": 0,
+     "boundaryErrS": null,
+     "boundaryErrsS": [],
+     "ms": 217,
+     "segs": [
+      {
+       "t0": 0,
+       "t1": 68.2,
+       "bpm": 106,
+       "z": 8.1,
+       "hit": 0.59
+      }
+     ]
+    },
+    "dp": {
+     "beatF": 0.996,
+     "beatFOff": 0,
+     "beatP": 1,
+     "beatR": 0.992,
+     "beatMsMed": 1.8,
+     "beatMsP95": 3.6,
+     "worstMs": 3.9,
+     "bpmErr": 0.01,
+     "acc1": 1,
+     "acc1oct": 1,
+     "acc1All": 1,
+     "acc1octAll": 1,
+     "coverage": 1,
+     "perRegion": [
+      {
+       "bpm": 106,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0,
+       "n": 73
+      },
+      {
+       "bpm": 124,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0,
+       "n": 61
+      }
+     ],
+     "nChanges": 1,
+     "truthTransitions": 1,
+     "missed": 0,
+     "extra": 0,
+     "boundaryErrS": 0.01,
+     "boundaryErrsS": [
+      0.01
+     ],
+     "ms": 321,
+     "segs": [
+      {
+       "t0": 0,
+       "t1": 36.2,
+       "bpm": 106,
+       "z": 11.5,
+       "hit": 1
+      },
+      {
+       "t0": 36.2,
+       "t1": 68.2,
+       "bpm": 124.01,
+       "z": 11.5,
+       "hit": 0.97
+      }
+     ]
+    },
+    "ctf": {
+     "beatF": 0.996,
+     "beatFOff": 0,
+     "beatP": 1,
+     "beatR": 0.992,
+     "beatMsMed": 1.8,
+     "beatMsP95": 3.6,
+     "worstMs": 3.9,
+     "bpmErr": 0.01,
+     "acc1": 1,
+     "acc1oct": 1,
+     "acc1All": 1,
+     "acc1octAll": 1,
+     "coverage": 1,
+     "perRegion": [
+      {
+       "bpm": 106,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0,
+       "n": 73
+      },
+      {
+       "bpm": 124,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0,
+       "n": 61
+      }
+     ],
+     "nChanges": 1,
+     "truthTransitions": 1,
+     "missed": 0,
+     "extra": 0,
+     "boundaryErrS": 0.03,
+     "boundaryErrsS": [
+      0.03
+     ],
+     "ms": 259,
+     "segs": [
+      {
+       "t0": 0,
+       "t1": 36.3,
+       "bpm": 106,
+       "z": 11.5,
+       "hit": 1
+      },
+      {
+       "t0": 36.3,
+       "t1": 68.2,
+       "bpm": 124.01,
+       "z": 11.5,
+       "hit": 0.97
+      }
+     ]
+    },
+    "tempogram": {
+     "beatF": 0.996,
+     "beatFOff": 0,
+     "beatP": 1,
+     "beatR": 0.992,
+     "beatMsMed": 1.8,
+     "beatMsP95": 3.6,
+     "worstMs": 3.9,
+     "bpmErr": 0.01,
+     "acc1": 1,
+     "acc1oct": 1,
+     "acc1All": 1,
+     "acc1octAll": 1,
+     "coverage": 1,
+     "perRegion": [
+      {
+       "bpm": 106,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0,
+       "n": 73
+      },
+      {
+       "bpm": 124,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0,
+       "n": 61
+      }
+     ],
+     "nChanges": 1,
+     "truthTransitions": 1,
+     "missed": 0,
+     "extra": 0,
+     "boundaryErrS": 0.22,
+     "boundaryErrsS": [
+      0.22
+     ],
+     "ms": 234,
+     "segs": [
+      {
+       "t0": 0,
+       "t1": 36.4,
+       "bpm": 106,
+       "z": 11.5,
+       "hit": 1
+      },
+      {
+       "t0": 36.4,
+       "t1": 68.2,
+       "bpm": 124.01,
+       "z": 11.5,
+       "hit": 0.97
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "h2_init_like",
+   "kind": "house 106, drumless ramp 106 to 124 over bars 13-20, half-time drop at 124",
+   "dur": 75.9,
+   "evidenceMs": 227,
+   "results": {
+    "engine": {
+     "beatF": 0.898,
+     "beatFOff": 0.028,
+     "beatP": 0.908,
+     "beatR": 0.889,
+     "beatMsMed": 3.1,
+     "beatMsP95": 7.9,
+     "worstMs": 60,
+     "bpmErr": 2.33,
+     "acc1": 0.864,
+     "acc1oct": 0.864,
+     "acc1All": 0.852,
+     "acc1octAll": 0.852,
+     "coverage": 0.987,
+     "perRegion": [
+      {
+       "bpm": 106,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0.5,
+       "n": 53
+      },
+      {
+       "bpm": "106-124",
+       "acc1": 0.39,
+       "acc1oct": 0.39,
+       "bpmErr": 7.8,
+       "n": 33
+      },
+      {
+       "bpm": 124,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0.9,
+       "n": 61
+      }
+     ],
+     "nChanges": 3,
+     "truthTransitions": 1,
+     "missed": 0,
+     "extra": 0,
+     "boundaryErrS": 0,
+     "boundaryErrsS": [
+      0
+     ],
+     "ms": 2681,
+     "variable": true,
+     "source": "dp-tracker"
+    },
+    "const": {
+     "beatF": 0.545,
+     "beatFOff": 0.161,
+     "beatP": 0.573,
+     "beatR": 0.521,
+     "beatMsMed": 2.5,
+     "beatMsP95": 59.2,
+     "worstMs": 69.2,
+     "bpmErr": 9.26,
+     "acc1": 0.43,
+     "acc1oct": 0.43,
+     "acc1All": 0.43,
+     "acc1octAll": 0.43,
+     "coverage": 1,
+     "perRegion": [
+      {
+       "bpm": 106,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0,
+       "n": 55
+      },
+      {
+       "bpm": "106-124",
+       "acc1": 0.27,
+       "acc1oct": 0.27,
+       "bpmErr": 8.5,
+       "n": 33
+      },
+      {
+       "bpm": 124,
+       "acc1": 0,
+       "acc1oct": 0,
+       "bpmErr": 18,
+       "n": 61
+      }
+     ],
+     "nChanges": 0,
+     "truthTransitions": 1,
+     "missed": 1,
+     "extra": 0,
+     "boundaryErrS": null,
+     "boundaryErrsS": [],
+     "ms": 228,
+     "segs": [
+      {
+       "t0": 0,
+       "t1": 75.9,
+       "bpm": 106,
+       "z": 6.9,
+       "hit": 0.4
+      }
+     ]
+    },
+    "dp": {
+     "beatF": 0.917,
+     "beatFOff": 0,
+     "beatP": 1,
+     "beatR": 0.847,
+     "beatMsMed": 3.1,
+     "beatMsP95": 4.8,
+     "worstMs": 39.9,
+     "bpmErr": 0.16,
+     "acc1": 1,
+     "acc1oct": 1,
+     "acc1All": 0.859,
+     "acc1octAll": 0.859,
+     "coverage": 0.859,
+     "perRegion": [
+      {
+       "bpm": 106,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0,
+       "n": 55
+      },
+      {
+       "bpm": "106-124",
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 1.6,
+       "n": 12
+      },
+      {
+       "bpm": 124,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0,
+       "n": 61
+      }
+     ],
+     "nChanges": 0,
+     "truthTransitions": 1,
+     "missed": 1,
+     "extra": 0,
+     "boundaryErrS": null,
+     "boundaryErrsS": [],
+     "ms": 521,
+     "segs": [
+      {
+       "t0": 0,
+       "t1": 31,
+       "bpm": 106,
+       "z": 10.5,
+       "hit": 0.91
+      },
+      {
+       "unknown": true,
+       "t0": 31,
+       "t1": 41.5,
+       "bpm": 84.3,
+       "z": 2.6,
+       "hit": 0.14
+      },
+      {
+       "t0": 41.5,
+       "t1": 75.9,
+       "bpm": 124.01,
+       "z": 9.8,
+       "hit": 0.48
+      }
+     ]
+    },
+    "ctf": {
+     "beatF": 0.915,
+     "beatFOff": 0,
+     "beatP": 0.976,
+     "beatR": 0.861,
+     "beatMsMed": 1.8,
+     "beatMsP95": 12.1,
+     "worstMs": 60.1,
+     "bpmErr": 0.32,
+     "acc1": 0.977,
+     "acc1oct": 0.977,
+     "acc1All": 0.872,
+     "acc1octAll": 0.872,
+     "coverage": 0.893,
+     "perRegion": [
+      {
+       "bpm": 106,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0,
+       "n": 55
+      },
+      {
+       "bpm": "106-124",
+       "acc1": 0.82,
+       "acc1oct": 0.82,
+       "bpmErr": 2.5,
+       "n": 17
+      },
+      {
+       "bpm": 124,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0,
+       "n": 61
+      }
+     ],
+     "nChanges": 0,
+     "truthTransitions": 1,
+     "missed": 1,
+     "extra": 0,
+     "boundaryErrS": null,
+     "boundaryErrsS": [],
+     "ms": 415,
+     "segs": [
+      {
+       "t0": 0,
+       "t1": 33.3,
+       "bpm": 106,
+       "z": 10.4,
+       "hit": 0.84
+      },
+      {
+       "unknown": true,
+       "t0": 33.3,
+       "t1": 41.3,
+       "bpm": 86.14,
+       "z": 3,
+       "hit": 0.18
+      },
+      {
+       "t0": 41.3,
+       "t1": 75.9,
+       "bpm": 124.01,
+       "z": 9.7,
+       "hit": 0.47
+      }
+     ]
+    },
+    "tempogram": {
+     "beatF": 0.896,
+     "beatFOff": 0.035,
+     "beatP": 0.896,
+     "beatR": 0.896,
+     "beatMsMed": 1.4,
+     "beatMsP95": 29.3,
+     "worstMs": 60.1,
+     "bpmErr": 1.2,
+     "acc1": 0.893,
+     "acc1oct": 0.893,
+     "acc1All": 0.893,
+     "acc1octAll": 0.893,
+     "coverage": 1,
+     "perRegion": [
+      {
+       "bpm": 106,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0,
+       "n": 55
+      },
+      {
+       "bpm": "106-124",
+       "acc1": 0.52,
+       "acc1oct": 0.52,
+       "bpmErr": 5.4,
+       "n": 33
+      },
+      {
+       "bpm": 124,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0,
+       "n": 61
+      }
+     ],
+     "nChanges": 1,
+     "truthTransitions": 1,
+     "missed": 0,
+     "extra": 0,
+     "boundaryErrS": 0,
+     "boundaryErrsS": [
+      0
+     ],
+     "ms": 249,
+     "segs": [
+      {
+       "t0": 0,
+       "t1": 32.4,
+       "bpm": 106,
+       "z": 10.4,
+       "hit": 0.86
+      },
+      {
+       "t0": 32.4,
+       "t1": 75.9,
+       "bpm": 123.99,
+       "z": 9.3,
+       "hit": 0.39
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "h2_ramp",
+   "kind": "ramp 106 to 124 over bars 9-16, drums throughout",
+   "dur": 51.4,
+   "evidenceMs": 151,
+   "results": {
+    "engine": {
+     "beatF": 0.995,
+     "beatFOff": 0,
+     "beatP": 1,
+     "beatR": 0.99,
+     "beatMsMed": 2.8,
+     "beatMsP95": 7.6,
+     "worstMs": 8,
+     "bpmErr": 0.7,
+     "acc1": 1,
+     "acc1oct": 1,
+     "acc1All": 0.98,
+     "acc1octAll": 0.98,
+     "coverage": 0.98,
+     "perRegion": [
+      {
+       "bpm": 106,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0.5,
+       "n": 35
+      },
+      {
+       "bpm": "106-124",
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0.6,
+       "n": 33
+      },
+      {
+       "bpm": 124,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0.9,
+       "n": 30
+      }
+     ],
+     "nChanges": 3,
+     "truthTransitions": 1,
+     "missed": 0,
+     "extra": 0,
+     "boundaryErrS": 0,
+     "boundaryErrsS": [
+      0
+     ],
+     "ms": 2043,
+     "variable": true,
+     "source": "dp-tracker"
+    },
+    "const": {
+     "beatF": 0.543,
+     "beatFOff": 0.164,
+     "beatP": 0.568,
+     "beatR": 0.521,
+     "beatMsMed": 3.3,
+     "beatMsP95": 60.9,
+     "worstMs": 69.4,
+     "bpmErr": 8.24,
+     "acc1": 0.46,
+     "acc1oct": 0.46,
+     "acc1All": 0.46,
+     "acc1octAll": 0.46,
+     "coverage": 1,
+     "perRegion": [
+      {
+       "bpm": 106,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0,
+       "n": 37
+      },
+      {
+       "bpm": "106-124",
+       "acc1": 0.27,
+       "acc1oct": 0.27,
+       "bpmErr": 8.6,
+       "n": 33
+      },
+      {
+       "bpm": 124,
+       "acc1": 0,
+       "acc1oct": 0,
+       "bpmErr": 18,
+       "n": 30
+      }
+     ],
+     "nChanges": 0,
+     "truthTransitions": 1,
+     "missed": 1,
+     "extra": 0,
+     "boundaryErrS": null,
+     "boundaryErrsS": [],
+     "ms": 152,
+     "segs": [
+      {
+       "t0": 0,
+       "t1": 51.3,
+       "bpm": 105.98,
+       "z": 6.2,
+       "hit": 0.47
+      }
+     ]
+    },
+    "dp": {
+     "beatF": 0.989,
+     "beatFOff": 0.011,
+     "beatP": 1,
+     "beatR": 0.979,
+     "beatMsMed": 1.4,
+     "beatMsP95": 6.3,
+     "worstMs": 31.7,
+     "bpmErr": 0.24,
+     "acc1": 1,
+     "acc1oct": 1,
+     "acc1All": 1,
+     "acc1octAll": 1,
+     "coverage": 1,
+     "perRegion": [
+      {
+       "bpm": 106,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0,
+       "n": 37
+      },
+      {
+       "bpm": "106-124",
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0.7,
+       "n": 33
+      },
+      {
+       "bpm": 124,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0,
+       "n": 30
+      }
+     ],
+     "nChanges": 2,
+     "truthTransitions": 1,
+     "missed": 0,
+     "extra": 0,
+     "boundaryErrS": 0,
+     "boundaryErrsS": [
+      0
+     ],
+     "ms": 442,
+     "segs": [
+      {
+       "t0": 0,
+       "t1": 20.9,
+       "bpm": 106.03,
+       "z": 9,
+       "hit": 1
+      },
+      {
+       "ramp": true,
+       "t0": 20.9,
+       "t1": 32,
+       "bpm": "109.0->120.6",
+       "z": 22.5,
+       "hit": 1
+      },
+      {
+       "t0": 32,
+       "t1": 51.3,
+       "bpm": 123.99,
+       "z": 9.3,
+       "hit": 0.93
+      }
+     ]
+    },
+    "ctf": {
+     "beatF": 0.995,
+     "beatFOff": 0,
+     "beatP": 1,
+     "beatR": 0.99,
+     "beatMsMed": 1.3,
+     "beatMsP95": 13.7,
+     "worstMs": 39.1,
+     "bpmErr": 0.37,
+     "acc1": 1,
+     "acc1oct": 1,
+     "acc1All": 1,
+     "acc1octAll": 1,
+     "coverage": 1,
+     "perRegion": [
+      {
+       "bpm": 106,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0,
+       "n": 37
+      },
+      {
+       "bpm": "106-124",
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 1.1,
+       "n": 33
+      },
+      {
+       "bpm": 124,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0,
+       "n": 30
+      }
+     ],
+     "nChanges": 2,
+     "truthTransitions": 1,
+     "missed": 0,
+     "extra": 0,
+     "boundaryErrS": 0,
+     "boundaryErrsS": [
+      0
+     ],
+     "ms": 371,
+     "segs": [
+      {
+       "t0": 0,
+       "t1": 21.9,
+       "bpm": 106.03,
+       "z": 9,
+       "hit": 0.95
+      },
+      {
+       "ramp": true,
+       "t0": 21.9,
+       "t1": 32,
+       "bpm": "109.6->121.4",
+       "z": 23,
+       "hit": 1
+      },
+      {
+       "t0": 32,
+       "t1": 51.3,
+       "bpm": 123.99,
+       "z": 9.3,
+       "hit": 0.93
+      }
+     ]
+    },
+    "tempogram": {
+     "beatF": 0.823,
+     "beatFOff": 0.063,
+     "beatP": 0.823,
+     "beatR": 0.823,
+     "beatMsMed": 2.6,
+     "beatMsP95": 41.2,
+     "worstMs": 56.9,
+     "bpmErr": 2.21,
+     "acc1": 0.81,
+     "acc1oct": 0.81,
+     "acc1All": 0.81,
+     "acc1octAll": 0.81,
+     "coverage": 1,
+     "perRegion": [
+      {
+       "bpm": 106,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0,
+       "n": 37
+      },
+      {
+       "bpm": "106-124",
+       "acc1": 0.42,
+       "acc1oct": 0.42,
+       "bpmErr": 6.6,
+       "n": 33
+      },
+      {
+       "bpm": 124,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0,
+       "n": 30
+      }
+     ],
+     "nChanges": 1,
+     "truthTransitions": 1,
+     "missed": 0,
+     "extra": 0,
+     "boundaryErrS": 0,
+     "boundaryErrsS": [
+      0
+     ],
+     "ms": 165,
+     "segs": [
+      {
+       "t0": 0,
+       "t1": 21.5,
+       "bpm": 106.03,
+       "z": 9,
+       "hit": 0.97
+      },
+      {
+       "t0": 21.5,
+       "t1": 51.3,
+       "bpm": 123.96,
+       "z": 8.1,
+       "hit": 0.61
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "h2_aba",
+   "kind": "106 -> 124 -> 106 BPM, 12 bars each",
+   "dur": 78.6,
+   "evidenceMs": 243,
+   "results": {
+    "engine": {
+     "beatF": 0.997,
+     "beatFOff": 0,
+     "beatP": 1,
+     "beatR": 0.993,
+     "beatMsMed": 2.9,
+     "beatMsP95": 7.2,
+     "worstMs": 8.2,
+     "bpmErr": 0.7,
+     "acc1": 1,
+     "acc1oct": 1,
+     "acc1All": 0.987,
+     "acc1octAll": 0.987,
+     "coverage": 0.987,
+     "perRegion": [
+      {
+       "bpm": 106,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0.6,
+       "n": 53
+      },
+      {
+       "bpm": 124,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0.9,
+       "n": 46
+      },
+      {
+       "bpm": 106,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0.6,
+       "n": 53
+      }
+     ],
+     "nChanges": 2,
+     "truthTransitions": 2,
+     "missed": 0,
+     "extra": 0,
+     "boundaryErrS": 0,
+     "boundaryErrsS": [
+      0.01,
+      0
+     ],
+     "ms": 2440,
+     "variable": true,
+     "source": "dp-tracker"
+    },
+    "const": {
+     "beatF": 0.771,
+     "beatFOff": 0.079,
+     "beatP": 0.794,
+     "beatR": 0.75,
+     "beatMsMed": 2.8,
+     "beatMsP95": 45.1,
+     "worstMs": 68.2,
+     "bpmErr": 5.41,
+     "acc1": 0.701,
+     "acc1oct": 0.701,
+     "acc1All": 0.701,
+     "acc1octAll": 0.701,
+     "coverage": 1,
+     "perRegion": [
+      {
+       "bpm": 106,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0,
+       "n": 55
+      },
+      {
+       "bpm": 124,
+       "acc1": 0,
+       "acc1oct": 0,
+       "bpmErr": 18,
+       "n": 46
+      },
+      {
+       "bpm": 106,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0,
+       "n": 53
+      }
+     ],
+     "nChanges": 0,
+     "truthTransitions": 2,
+     "missed": 2,
+     "extra": 0,
+     "boundaryErrS": null,
+     "boundaryErrsS": [],
+     "ms": 244,
+     "segs": [
+      {
+       "t0": 0,
+       "t1": 78.5,
+       "bpm": 105.96,
+       "z": 7.8,
+       "hit": 0.72
+      }
+     ]
+    },
+    "dp": {
+     "beatF": 0.997,
+     "beatFOff": 0,
+     "beatP": 1,
+     "beatR": 0.993,
+     "beatMsMed": 1.9,
+     "beatMsP95": 3.6,
+     "worstMs": 3.8,
+     "bpmErr": 0.12,
+     "acc1": 0.994,
+     "acc1oct": 0.994,
+     "acc1All": 0.994,
+     "acc1octAll": 0.994,
+     "coverage": 1,
+     "perRegion": [
+      {
+       "bpm": 106,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0,
+       "n": 55
+      },
+      {
+       "bpm": 124,
+       "acc1": 0.98,
+       "acc1oct": 0.98,
+       "bpmErr": 0.4,
+       "n": 46
+      },
+      {
+       "bpm": 106,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0,
+       "n": 53
+      }
+     ],
+     "nChanges": 2,
+     "truthTransitions": 2,
+     "missed": 0,
+     "extra": 0,
+     "boundaryErrS": 0.26,
+     "boundaryErrsS": [
+      0.03,
+      0.5
+     ],
+     "ms": 413,
+     "segs": [
+      {
+       "t0": 0,
+       "t1": 27.2,
+       "bpm": 106,
+       "z": 10.4,
+       "hit": 1
+      },
+      {
+       "t0": 27.2,
+       "t1": 49.9,
+       "bpm": 124,
+       "z": 10.4,
+       "hit": 1
+      },
+      {
+       "t0": 49.9,
+       "t1": 78.5,
+       "bpm": 106,
+       "z": 10.1,
+       "hit": 0.98
+      }
+     ]
+    },
+    "ctf": {
+     "beatF": 0.997,
+     "beatFOff": 0,
+     "beatP": 1,
+     "beatR": 0.993,
+     "beatMsMed": 2,
+     "beatMsP95": 3.6,
+     "worstMs": 3.8,
+     "bpmErr": 0,
+     "acc1": 1,
+     "acc1oct": 1,
+     "acc1All": 1,
+     "acc1octAll": 1,
+     "coverage": 1,
+     "perRegion": [
+      {
+       "bpm": 106,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0,
+       "n": 55
+      },
+      {
+       "bpm": 124,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0,
+       "n": 46
+      },
+      {
+       "bpm": 106,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0,
+       "n": 53
+      }
+     ],
+     "nChanges": 2,
+     "truthTransitions": 2,
+     "missed": 0,
+     "extra": 0,
+     "boundaryErrS": 0.05,
+     "boundaryErrsS": [
+      0.06,
+      0.04
+     ],
+     "ms": 320,
+     "segs": [
+      {
+       "t0": 0,
+       "t1": 27.2,
+       "bpm": 106,
+       "z": 10.4,
+       "hit": 1
+      },
+      {
+       "t0": 27.2,
+       "t1": 50.4,
+       "bpm": 124,
+       "z": 7.8,
+       "hit": 1
+      },
+      {
+       "t0": 50.4,
+       "t1": 78.5,
+       "bpm": 106,
+       "z": 10.2,
+       "hit": 0.98
+      }
+     ]
+    },
+    "tempogram": {
+     "beatF": 0.997,
+     "beatFOff": 0,
+     "beatP": 1,
+     "beatR": 0.993,
+     "beatMsMed": 2,
+     "beatMsP95": 3.6,
+     "worstMs": 3.8,
+     "bpmErr": 0,
+     "acc1": 1,
+     "acc1oct": 1,
+     "acc1All": 1,
+     "acc1octAll": 1,
+     "coverage": 1,
+     "perRegion": [
+      {
+       "bpm": 106,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0,
+       "n": 55
+      },
+      {
+       "bpm": 124,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0,
+       "n": 46
+      },
+      {
+       "bpm": 106,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0,
+       "n": 53
+      }
+     ],
+     "nChanges": 2,
+     "truthTransitions": 2,
+     "missed": 0,
+     "extra": 0,
+     "boundaryErrS": 0.16,
+     "boundaryErrsS": [
+      0.29,
+      0.03
+     ],
+     "ms": 266,
+     "segs": [
+      {
+       "t0": 0,
+       "t1": 27.5,
+       "bpm": 106,
+       "z": 10.4,
+       "hit": 1
+      },
+      {
+       "t0": 27.5,
+       "t1": 50.4,
+       "bpm": 124,
+       "z": 10.6,
+       "hit": 1
+      },
+      {
+       "t0": 50.4,
+       "t1": 78.5,
+       "bpm": 106,
+       "z": 10,
+       "hit": 0.98
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "h2_multi",
+   "kind": "94 -> 106 -> 112 steps, then a 4-bar ramp to 124",
+   "dur": 80.3,
+   "evidenceMs": 247,
+   "results": {
+    "engine": {
+     "beatF": 0.9,
+     "beatFOff": 0.028,
+     "beatP": 0.891,
+     "beatR": 0.91,
+     "beatMsMed": 2.3,
+     "beatMsP95": 7.1,
+     "worstMs": 7.9,
+     "bpmErr": 3.14,
+     "acc1": 0.872,
+     "acc1oct": 0.872,
+     "acc1All": 0.861,
+     "acc1octAll": 0.861,
+     "coverage": 0.987,
+     "perRegion": [
+      {
+       "bpm": 94,
+       "acc1": 0.49,
+       "acc1oct": 0.49,
+       "bpmErr": 10.7,
+       "n": 39
+      },
+      {
+       "bpm": 106,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0.6,
+       "n": 37
+      },
+      {
+       "bpm": 112,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0.3,
+       "n": 34
+      },
+      {
+       "bpm": "112-124",
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0.7,
+       "n": 16
+      },
+      {
+       "bpm": 124,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0.9,
+       "n": 30
+      }
+     ],
+     "nChanges": 4,
+     "truthTransitions": 3,
+     "missed": 0,
+     "extra": 1,
+     "boundaryErrS": 0,
+     "boundaryErrsS": [
+      0.01,
+      0,
+      0
+     ],
+     "ms": 2523,
+     "variable": true,
+     "source": "dp-tracker"
+    },
+    "const": {
+     "beatF": 0,
+     "beatFOff": 0,
+     "beatP": 0,
+     "beatR": 0,
+     "beatMsMed": null,
+     "beatMsP95": null,
+     "worstMs": null,
+     "bpmErr": null,
+     "acc1": null,
+     "acc1oct": null,
+     "acc1All": 0,
+     "acc1octAll": 0,
+     "coverage": 0,
+     "perRegion": [
+      {
+       "bpm": 94,
+       "acc1": null,
+       "acc1oct": null,
+       "bpmErr": null,
+       "n": 0
+      },
+      {
+       "bpm": 106,
+       "acc1": null,
+       "acc1oct": null,
+       "bpmErr": null,
+       "n": 0
+      },
+      {
+       "bpm": 112,
+       "acc1": null,
+       "acc1oct": null,
+       "bpmErr": null,
+       "n": 0
+      },
+      {
+       "bpm": "112-124",
+       "acc1": null,
+       "acc1oct": null,
+       "bpmErr": null,
+       "n": 0
+      },
+      {
+       "bpm": 124,
+       "acc1": null,
+       "acc1oct": null,
+       "bpmErr": null,
+       "n": 0
+      }
+     ],
+     "nChanges": 0,
+     "truthTransitions": 3,
+     "missed": 3,
+     "extra": 0,
+     "boundaryErrS": null,
+     "boundaryErrsS": [],
+     "ms": 249,
+     "segs": [
+      {
+       "unknown": true,
+       "t0": 0,
+       "t1": 80.3,
+       "bpm": 94.03,
+       "z": 4.3,
+       "hit": 0.34
+      }
+     ]
+    },
+    "dp": {
+     "beatF": 0.979,
+     "beatFOff": 0,
+     "beatP": 0.986,
+     "beatR": 0.972,
+     "beatMsMed": 2.7,
+     "beatMsP95": 16.2,
+     "worstMs": 69.6,
+     "bpmErr": 0.44,
+     "acc1": 0.968,
+     "acc1oct": 0.968,
+     "acc1All": 0.968,
+     "acc1octAll": 0.968,
+     "coverage": 1,
+     "perRegion": [
+      {
+       "bpm": 94,
+       "acc1": 0.98,
+       "acc1oct": 0.98,
+       "bpmErr": 0.3,
+       "n": 41
+      },
+      {
+       "bpm": 106,
+       "acc1": 0.97,
+       "acc1oct": 0.97,
+       "bpmErr": 0.2,
+       "n": 37
+      },
+      {
+       "bpm": 112,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0,
+       "n": 34
+      },
+      {
+       "bpm": "112-124",
+       "acc1": 0.81,
+       "acc1oct": 0.81,
+       "bpmErr": 3.1,
+       "n": 16
+      },
+      {
+       "bpm": 124,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0,
+       "n": 30
+      }
+     ],
+     "nChanges": 3,
+     "truthTransitions": 3,
+     "missed": 0,
+     "extra": 0,
+     "boundaryErrS": 0.37,
+     "boundaryErrsS": [
+      0.58,
+      0.52,
+      0
+     ],
+     "ms": 445,
+     "segs": [
+      {
+       "t0": 0,
+       "t1": 19.8,
+       "bpm": 93.96,
+       "z": 9.1,
+       "hit": 1
+      },
+      {
+       "t0": 19.8,
+       "t1": 38,
+       "bpm": 105.98,
+       "z": 8.9,
+       "hit": 1
+      },
+      {
+       "t0": 38,
+       "t1": 60.9,
+       "bpm": 112,
+       "z": 8.9,
+       "hit": 0.86
+      },
+      {
+       "t0": 60.9,
+       "t1": 80.3,
+       "bpm": 123.99,
+       "z": 9,
+       "hit": 0.85
+      }
+     ]
+    },
+    "ctf": {
+     "beatF": 0.986,
+     "beatFOff": 0,
+     "beatP": 0.993,
+     "beatR": 0.979,
+     "beatMsMed": 2.7,
+     "beatMsP95": 17.7,
+     "worstMs": 69.6,
+     "bpmErr": 0.39,
+     "acc1": 0.968,
+     "acc1oct": 0.968,
+     "acc1All": 0.968,
+     "acc1octAll": 0.968,
+     "coverage": 1,
+     "perRegion": [
+      {
+       "bpm": 94,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0,
+       "n": 41
+      },
+      {
+       "bpm": 106,
+       "acc1": 0.95,
+       "acc1oct": 0.95,
+       "bpmErr": 0.3,
+       "n": 37
+      },
+      {
+       "bpm": 112,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0,
+       "n": 34
+      },
+      {
+       "bpm": "112-124",
+       "acc1": 0.81,
+       "acc1oct": 0.81,
+       "bpmErr": 3,
+       "n": 16
+      },
+      {
+       "bpm": 124,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0,
+       "n": 30
+      }
+     ],
+     "nChanges": 3,
+     "truthTransitions": 3,
+     "missed": 0,
+     "extra": 0,
+     "boundaryErrS": 0.36,
+     "boundaryErrsS": [
+      0.04,
+      1.03,
+      0
+     ],
+     "ms": 316,
+     "segs": [
+      {
+       "t0": 0,
+       "t1": 20.4,
+       "bpm": 93.97,
+       "z": 9.3,
+       "hit": 1
+      },
+      {
+       "t0": 20.4,
+       "t1": 37.5,
+       "bpm": 105.98,
+       "z": 8.9,
+       "hit": 1
+      },
+      {
+       "t0": 37.5,
+       "t1": 60.4,
+       "bpm": 112,
+       "z": 8.9,
+       "hit": 0.86
+      },
+      {
+       "t0": 60.4,
+       "t1": 80.3,
+       "bpm": 123.99,
+       "z": 8.9,
+       "hit": 0.83
+      }
+     ]
+    },
+    "tempogram": {
+     "beatF": 0.983,
+     "beatFOff": 0,
+     "beatP": 0.986,
+     "beatR": 0.979,
+     "beatMsMed": 2.7,
+     "beatMsP95": 17.7,
+     "worstMs": 69.6,
+     "bpmErr": 0.51,
+     "acc1": 0.962,
+     "acc1oct": 0.962,
+     "acc1All": 0.962,
+     "acc1octAll": 0.962,
+     "coverage": 1,
+     "perRegion": [
+      {
+       "bpm": 94,
+       "acc1": 0.95,
+       "acc1oct": 0.95,
+       "bpmErr": 0.6,
+       "n": 41
+      },
+      {
+       "bpm": 106,
+       "acc1": 0.97,
+       "acc1oct": 0.97,
+       "bpmErr": 0.2,
+       "n": 37
+      },
+      {
+       "bpm": 112,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0,
+       "n": 34
+      },
+      {
+       "bpm": "112-124",
+       "acc1": 0.81,
+       "acc1oct": 0.81,
+       "bpmErr": 3,
+       "n": 16
+      },
+      {
+       "bpm": 124,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0,
+       "n": 30
+      }
+     ],
+     "nChanges": 3,
+     "truthTransitions": 3,
+     "missed": 0,
+     "extra": 0,
+     "boundaryErrS": 0.35,
+     "boundaryErrsS": [
+      0.96,
+      0.1,
+      0
+     ],
+     "ms": 269,
+     "segs": [
+      {
+       "t0": 0,
+       "t1": 19.5,
+       "bpm": 93.96,
+       "z": 9,
+       "hit": 1
+      },
+      {
+       "t0": 19.5,
+       "t1": 38.4,
+       "bpm": 105.98,
+       "z": 8.9,
+       "hit": 0.97
+      },
+      {
+       "t0": 38.4,
+       "t1": 60.4,
+       "bpm": 112,
+       "z": 8.9,
+       "hit": 0.88
+      },
+      {
+       "t0": 60.4,
+       "t1": 80.3,
+       "bpm": 123.99,
+       "z": 8.8,
+       "hit": 0.81
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "h2_const",
+   "kind": "constant (control)",
+   "dur": 66.1,
+   "evidenceMs": 203,
+   "results": {
+    "engine": {
+     "beatF": 0.996,
+     "beatFOff": 0,
+     "beatP": 1,
+     "beatR": 0.992,
+     "beatMsMed": 2.8,
+     "beatMsP95": 7.3,
+     "worstMs": 8.5,
+     "bpmErr": 0.54,
+     "acc1": 1,
+     "acc1oct": 1,
+     "acc1All": 0.985,
+     "acc1octAll": 0.985,
+     "coverage": 0.985,
+     "perRegion": [
+      {
+       "bpm": 118,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0.5,
+       "n": 128
+      }
+     ],
+     "nChanges": 0,
+     "truthTransitions": 0,
+     "missed": 0,
+     "extra": 0,
+     "boundaryErrS": null,
+     "boundaryErrsS": [],
+     "ms": 2375,
+     "variable": false,
+     "source": "dp-tracker"
+    },
+    "const": {
+     "beatF": 0.996,
+     "beatFOff": 0,
+     "beatP": 1,
+     "beatR": 0.992,
+     "beatMsMed": 1.9,
+     "beatMsP95": 2.4,
+     "worstMs": 2.5,
+     "bpmErr": 0,
+     "acc1": 1,
+     "acc1oct": 1,
+     "acc1All": 1,
+     "acc1octAll": 1,
+     "coverage": 1,
+     "perRegion": [
+      {
+       "bpm": 118,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0,
+       "n": 130
+      }
+     ],
+     "nChanges": 0,
+     "truthTransitions": 0,
+     "missed": 0,
+     "extra": 0,
+     "boundaryErrS": null,
+     "boundaryErrsS": [],
+     "ms": 204,
+     "segs": [
+      {
+       "t0": 0,
+       "t1": 66,
+       "bpm": 118,
+       "z": 13.2,
+       "hit": 0.99
+      }
+     ]
+    },
+    "dp": {
+     "beatF": 0.996,
+     "beatFOff": 0,
+     "beatP": 1,
+     "beatR": 0.992,
+     "beatMsMed": 1.9,
+     "beatMsP95": 2.4,
+     "worstMs": 2.5,
+     "bpmErr": 0,
+     "acc1": 1,
+     "acc1oct": 1,
+     "acc1All": 1,
+     "acc1octAll": 1,
+     "coverage": 1,
+     "perRegion": [
+      {
+       "bpm": 118,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0,
+       "n": 130
+      }
+     ],
+     "nChanges": 0,
+     "truthTransitions": 0,
+     "missed": 0,
+     "extra": 0,
+     "boundaryErrS": null,
+     "boundaryErrsS": [],
+     "ms": 302,
+     "segs": [
+      {
+       "t0": 0,
+       "t1": 66,
+       "bpm": 118,
+       "z": 12,
+       "hit": 0.99
+      }
+     ]
+    },
+    "ctf": {
+     "beatF": 0.996,
+     "beatFOff": 0,
+     "beatP": 1,
+     "beatR": 0.992,
+     "beatMsMed": 1.9,
+     "beatMsP95": 2.4,
+     "worstMs": 2.5,
+     "bpmErr": 0,
+     "acc1": 1,
+     "acc1oct": 1,
+     "acc1All": 1,
+     "acc1octAll": 1,
+     "coverage": 1,
+     "perRegion": [
+      {
+       "bpm": 118,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0,
+       "n": 130
+      }
+     ],
+     "nChanges": 0,
+     "truthTransitions": 0,
+     "missed": 0,
+     "extra": 0,
+     "boundaryErrS": null,
+     "boundaryErrsS": [],
+     "ms": 243,
+     "segs": [
+      {
+       "t0": 0,
+       "t1": 66,
+       "bpm": 118,
+       "z": 12,
+       "hit": 0.99
+      }
+     ]
+    },
+    "tempogram": {
+     "beatF": 0.996,
+     "beatFOff": 0,
+     "beatP": 1,
+     "beatR": 0.992,
+     "beatMsMed": 1.9,
+     "beatMsP95": 2.4,
+     "worstMs": 2.5,
+     "bpmErr": 0,
+     "acc1": 1,
+     "acc1oct": 1,
+     "acc1All": 1,
+     "acc1octAll": 1,
+     "coverage": 1,
+     "perRegion": [
+      {
+       "bpm": 118,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0,
+       "n": 130
+      }
+     ],
+     "nChanges": 0,
+     "truthTransitions": 0,
+     "missed": 0,
+     "extra": 0,
+     "boundaryErrS": null,
+     "boundaryErrsS": [],
+     "ms": 220,
+     "segs": [
+      {
+       "t0": 0,
+       "t1": 66,
+       "bpm": 118,
+       "z": 13.2,
+       "hit": 0.99
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "h2_halftime_drop",
+   "kind": "constant 170; half-time feel from bar 17 (control)",
+   "dur": 46.2,
+   "evidenceMs": 139,
+   "results": {
+    "engine": {
+     "beatF": 0.649,
+     "beatFOff": 0.632,
+     "beatP": 0.984,
+     "beatR": 0.484,
+     "beatMsMed": 2.7,
+     "beatMsP95": 7.4,
+     "worstMs": 7.4,
+     "bpmErr": 85.28,
+     "acc1": 0,
+     "acc1oct": 1,
+     "acc1All": 0,
+     "acc1octAll": 0.989,
+     "coverage": 0.989,
+     "perRegion": [
+      {
+       "bpm": 170,
+       "acc1": 0,
+       "acc1oct": 1,
+       "bpmErr": 85.3,
+       "n": 89
+      }
+     ],
+     "nChanges": 0,
+     "truthTransitions": 0,
+     "missed": 0,
+     "extra": 0,
+     "boundaryErrS": null,
+     "boundaryErrsS": [],
+     "ms": 1834,
+     "variable": false,
+     "source": "dp-tracker"
+    },
+    "const": {
+     "beatF": 0.66,
+     "beatFOff": 0.653,
+     "beatP": 1,
+     "beatR": 0.492,
+     "beatMsMed": 1.7,
+     "beatMsP95": 3.6,
+     "worstMs": 3.8,
+     "bpmErr": 84.99,
+     "acc1": 0,
+     "acc1oct": 1,
+     "acc1All": 0,
+     "acc1octAll": 1,
+     "coverage": 1,
+     "perRegion": [
+      {
+       "bpm": 170,
+       "acc1": 0,
+       "acc1oct": 1,
+       "bpmErr": 85,
+       "n": 90
+      }
+     ],
+     "nChanges": 0,
+     "truthTransitions": 0,
+     "missed": 0,
+     "extra": 0,
+     "boundaryErrS": null,
+     "boundaryErrsS": [],
+     "ms": 141,
+     "segs": [
+      {
+       "t0": 0,
+       "t1": 46.1,
+       "bpm": 85.01,
+       "z": 12.3,
+       "hit": 0.98
+      }
+     ]
+    },
+    "dp": {
+     "beatF": 0.66,
+     "beatFOff": 0.653,
+     "beatP": 1,
+     "beatR": 0.492,
+     "beatMsMed": 1.7,
+     "beatMsP95": 3.6,
+     "worstMs": 3.8,
+     "bpmErr": 84.99,
+     "acc1": 0,
+     "acc1oct": 1,
+     "acc1All": 0,
+     "acc1octAll": 1,
+     "coverage": 1,
+     "perRegion": [
+      {
+       "bpm": 170,
+       "acc1": 0,
+       "acc1oct": 1,
+       "bpmErr": 85,
+       "n": 90
+      }
+     ],
+     "nChanges": 0,
+     "truthTransitions": 0,
+     "missed": 0,
+     "extra": 0,
+     "boundaryErrS": null,
+     "boundaryErrsS": [],
+     "ms": 166,
+     "segs": [
+      {
+       "t0": 0,
+       "t1": 46.1,
+       "bpm": 85.01,
+       "z": 12.3,
+       "hit": 0.98
+      }
+     ]
+    },
+    "ctf": {
+     "beatF": 0.66,
+     "beatFOff": 0.653,
+     "beatP": 1,
+     "beatR": 0.492,
+     "beatMsMed": 1.7,
+     "beatMsP95": 3.6,
+     "worstMs": 3.8,
+     "bpmErr": 84.99,
+     "acc1": 0,
+     "acc1oct": 1,
+     "acc1All": 0,
+     "acc1octAll": 1,
+     "coverage": 1,
+     "perRegion": [
+      {
+       "bpm": 170,
+       "acc1": 0,
+       "acc1oct": 1,
+       "bpmErr": 85,
+       "n": 90
+      }
+     ],
+     "nChanges": 0,
+     "truthTransitions": 0,
+     "missed": 0,
+     "extra": 0,
+     "boundaryErrS": null,
+     "boundaryErrsS": [],
+     "ms": 162,
+     "segs": [
+      {
+       "t0": 0,
+       "t1": 46.1,
+       "bpm": 85.01,
+       "z": 12.3,
+       "hit": 0.98
+      }
+     ]
+    },
+    "tempogram": {
+     "beatF": 0.66,
+     "beatFOff": 0.653,
+     "beatP": 1,
+     "beatR": 0.492,
+     "beatMsMed": 1.7,
+     "beatMsP95": 3.6,
+     "worstMs": 3.8,
+     "bpmErr": 84.99,
+     "acc1": 0,
+     "acc1oct": 1,
+     "acc1All": 0,
+     "acc1octAll": 1,
+     "coverage": 1,
+     "perRegion": [
+      {
+       "bpm": 170,
+       "acc1": 0,
+       "acc1oct": 1,
+       "bpmErr": 85,
+       "n": 90
+      }
+     ],
+     "nChanges": 0,
+     "truthTransitions": 0,
+     "missed": 0,
+     "extra": 0,
+     "boundaryErrS": null,
+     "boundaryErrsS": [],
+     "ms": 182,
+     "segs": [
+      {
+       "t0": 0,
+       "t1": 46.1,
+       "bpm": 85.01,
+       "z": 12.3,
+       "hit": 0.98
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "h2_offbeat",
+   "kind": "constant 104; all drums on off-beats (control)",
+   "dur": 74.8,
+   "evidenceMs": 233,
+   "results": {
+    "engine": {
+     "beatF": 0,
+     "beatFOff": 0.992,
+     "beatP": 0,
+     "beatR": 0,
+     "beatMsMed": null,
+     "beatMsP95": null,
+     "worstMs": null,
+     "bpmErr": 0.01,
+     "acc1": 1,
+     "acc1oct": 1,
+     "acc1All": 0.993,
+     "acc1octAll": 0.993,
+     "coverage": 0.993,
+     "perRegion": [
+      {
+       "bpm": 104,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0,
+       "n": 146
+      }
+     ],
+     "nChanges": 0,
+     "truthTransitions": 0,
+     "missed": 0,
+     "extra": 0,
+     "boundaryErrS": null,
+     "boundaryErrsS": [],
+     "ms": 2409,
+     "variable": false,
+     "source": "constant-fit"
+    },
+    "const": {
+     "beatF": 0,
+     "beatFOff": 0.992,
+     "beatP": 0,
+     "beatR": 0,
+     "beatMsMed": null,
+     "beatMsP95": null,
+     "worstMs": null,
+     "bpmErr": 0,
+     "acc1": 1,
+     "acc1oct": 1,
+     "acc1All": 1,
+     "acc1octAll": 1,
+     "coverage": 1,
+     "perRegion": [
+      {
+       "bpm": 104,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0,
+       "n": 147
+      }
+     ],
+     "nChanges": 0,
+     "truthTransitions": 0,
+     "missed": 0,
+     "extra": 0,
+     "boundaryErrS": null,
+     "boundaryErrsS": [],
+     "ms": 234,
+     "segs": [
+      {
+       "t0": 0,
+       "t1": 74.8,
+       "bpm": 104,
+       "z": 15.7,
+       "hit": 0.98
+      }
+     ]
+    },
+    "dp": {
+     "beatF": 0,
+     "beatFOff": 0.992,
+     "beatP": 0,
+     "beatR": 0,
+     "beatMsMed": null,
+     "beatMsP95": null,
+     "worstMs": null,
+     "bpmErr": 0,
+     "acc1": 1,
+     "acc1oct": 1,
+     "acc1All": 1,
+     "acc1octAll": 1,
+     "coverage": 1,
+     "perRegion": [
+      {
+       "bpm": 104,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0,
+       "n": 147
+      }
+     ],
+     "nChanges": 0,
+     "truthTransitions": 0,
+     "missed": 0,
+     "extra": 0,
+     "boundaryErrS": null,
+     "boundaryErrsS": [],
+     "ms": 331,
+     "segs": [
+      {
+       "t0": 0,
+       "t1": 74.8,
+       "bpm": 104,
+       "z": 15.7,
+       "hit": 0.98
+      }
+     ]
+    },
+    "ctf": {
+     "beatF": 0,
+     "beatFOff": 0.992,
+     "beatP": 0,
+     "beatR": 0,
+     "beatMsMed": null,
+     "beatMsP95": null,
+     "worstMs": null,
+     "bpmErr": 0,
+     "acc1": 1,
+     "acc1oct": 1,
+     "acc1All": 1,
+     "acc1octAll": 1,
+     "coverage": 1,
+     "perRegion": [
+      {
+       "bpm": 104,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0,
+       "n": 147
+      }
+     ],
+     "nChanges": 0,
+     "truthTransitions": 0,
+     "missed": 0,
+     "extra": 0,
+     "boundaryErrS": null,
+     "boundaryErrsS": [],
+     "ms": 316,
+     "segs": [
+      {
+       "t0": 0,
+       "t1": 74.8,
+       "bpm": 104,
+       "z": 15.7,
+       "hit": 0.98
+      }
+     ]
+    },
+    "tempogram": {
+     "beatF": 0,
+     "beatFOff": 0.992,
+     "beatP": 0,
+     "beatR": 0,
+     "beatMsMed": null,
+     "beatMsP95": null,
+     "worstMs": null,
+     "bpmErr": 0,
+     "acc1": 1,
+     "acc1oct": 1,
+     "acc1All": 1,
+     "acc1octAll": 1,
+     "coverage": 1,
+     "perRegion": [
+      {
+       "bpm": 104,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0,
+       "n": 147
+      }
+     ],
+     "nChanges": 0,
+     "truthTransitions": 0,
+     "missed": 0,
+     "extra": 0,
+     "boundaryErrS": null,
+     "boundaryErrsS": [],
+     "ms": 255,
+     "segs": [
+      {
+       "t0": 0,
+       "t1": 74.8,
+       "bpm": 104,
+       "z": 15.7,
+       "hit": 0.98
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "h2_dnb_double",
+   "kind": "constant 85; double-time snare rolls from bar 17 (control)",
+   "dur": 91.4,
+   "evidenceMs": 288,
+   "results": {
+    "engine": {
+     "beatF": 0.996,
+     "beatFOff": 0,
+     "beatP": 1,
+     "beatR": 0.992,
+     "beatMsMed": 12.6,
+     "beatMsP95": 13.2,
+     "worstMs": 13.3,
+     "bpmErr": 0,
+     "acc1": 1,
+     "acc1oct": 1,
+     "acc1All": 0.989,
+     "acc1octAll": 0.989,
+     "coverage": 0.989,
+     "perRegion": [
+      {
+       "bpm": 85,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0,
+       "n": 178
+      }
+     ],
+     "nChanges": 0,
+     "truthTransitions": 0,
+     "missed": 0,
+     "extra": 0,
+     "boundaryErrS": null,
+     "boundaryErrsS": [],
+     "ms": 2482,
+     "variable": false,
+     "source": "constant-fit"
+    },
+    "const": {
+     "beatF": 0.996,
+     "beatFOff": 0,
+     "beatP": 1,
+     "beatR": 0.992,
+     "beatMsMed": 3,
+     "beatMsP95": 7.1,
+     "worstMs": 7.5,
+     "bpmErr": 0.01,
+     "acc1": 1,
+     "acc1oct": 1,
+     "acc1All": 1,
+     "acc1octAll": 1,
+     "coverage": 1,
+     "perRegion": [
+      {
+       "bpm": 85,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0,
+       "n": 180
+      }
+     ],
+     "nChanges": 0,
+     "truthTransitions": 0,
+     "missed": 0,
+     "extra": 0,
+     "boundaryErrS": null,
+     "boundaryErrsS": [],
+     "ms": 290,
+     "segs": [
+      {
+       "t0": 0,
+       "t1": 91.3,
+       "bpm": 84.99,
+       "z": 15.9,
+       "hit": 0.98
+      }
+     ]
+    },
+    "dp": {
+     "beatF": 0.996,
+     "beatFOff": 0,
+     "beatP": 1,
+     "beatR": 0.992,
+     "beatMsMed": 3,
+     "beatMsP95": 7.1,
+     "worstMs": 7.5,
+     "bpmErr": 0.01,
+     "acc1": 1,
+     "acc1oct": 1,
+     "acc1All": 1,
+     "acc1octAll": 1,
+     "coverage": 1,
+     "perRegion": [
+      {
+       "bpm": 85,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0,
+       "n": 180
+      }
+     ],
+     "nChanges": 0,
+     "truthTransitions": 0,
+     "missed": 0,
+     "extra": 0,
+     "boundaryErrS": null,
+     "boundaryErrsS": [],
+     "ms": 447,
+     "segs": [
+      {
+       "t0": 0,
+       "t1": 91.3,
+       "bpm": 84.99,
+       "z": 15.9,
+       "hit": 0.98
+      }
+     ]
+    },
+    "ctf": {
+     "beatF": 0.996,
+     "beatFOff": 0,
+     "beatP": 1,
+     "beatR": 0.992,
+     "beatMsMed": 3,
+     "beatMsP95": 7.1,
+     "worstMs": 7.5,
+     "bpmErr": 0.01,
+     "acc1": 1,
+     "acc1oct": 1,
+     "acc1All": 1,
+     "acc1octAll": 1,
+     "coverage": 1,
+     "perRegion": [
+      {
+       "bpm": 85,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0,
+       "n": 180
+      }
+     ],
+     "nChanges": 0,
+     "truthTransitions": 0,
+     "missed": 0,
+     "extra": 0,
+     "boundaryErrS": null,
+     "boundaryErrsS": [],
+     "ms": 435,
+     "segs": [
+      {
+       "t0": 0,
+       "t1": 91.3,
+       "bpm": 84.99,
+       "z": 15.9,
+       "hit": 0.98
+      }
+     ]
+    },
+    "tempogram": {
+     "beatF": 0.996,
+     "beatFOff": 0,
+     "beatP": 1,
+     "beatR": 0.992,
+     "beatMsMed": 3,
+     "beatMsP95": 7.1,
+     "worstMs": 7.5,
+     "bpmErr": 0.01,
+     "acc1": 1,
+     "acc1oct": 1,
+     "acc1All": 1,
+     "acc1octAll": 1,
+     "coverage": 1,
+     "perRegion": [
+      {
+       "bpm": 85,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0,
+       "n": 180
+      }
+     ],
+     "nChanges": 0,
+     "truthTransitions": 0,
+     "missed": 0,
+     "extra": 0,
+     "boundaryErrS": null,
+     "boundaryErrsS": [],
+     "ms": 316,
+     "segs": [
+      {
+       "t0": 0,
+       "t1": 91.3,
+       "bpm": 84.99,
+       "z": 15.9,
+       "hit": 0.98
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "h2_step_down",
+   "kind": "step DOWN 136 to 114 BPM at bar 17",
+   "dur": 62.9,
+   "evidenceMs": 188,
+   "results": {
+    "engine": {
+     "beatF": 0.725,
+     "beatFOff": 0.152,
+     "beatP": 0.701,
+     "beatR": 0.75,
+     "beatMsMed": 2.7,
+     "beatMsP95": 6.4,
+     "worstMs": 6.5,
+     "bpmErr": 11.66,
+     "acc1": 0.484,
+     "acc1oct": 0.484,
+     "acc1All": 0.48,
+     "acc1octAll": 0.48,
+     "coverage": 0.992,
+     "perRegion": [
+      {
+       "bpm": 136,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0,
+       "n": 56
+      },
+      {
+       "bpm": 114,
+       "acc1": 0.05,
+       "acc1oct": 0.05,
+       "bpmErr": 21.5,
+       "n": 66
+      }
+     ],
+     "nChanges": 2,
+     "truthTransitions": 1,
+     "missed": 1,
+     "extra": 2,
+     "boundaryErrS": null,
+     "boundaryErrsS": [],
+     "ms": 2288,
+     "variable": true,
+     "source": "dp-tracker"
+    },
+    "const": {
+     "beatF": 0.622,
+     "beatFOff": 0.15,
+     "beatP": 0.597,
+     "beatR": 0.648,
+     "beatMsMed": 3.2,
+     "beatMsP95": 51,
+     "worstMs": 66.4,
+     "bpmErr": 11.81,
+     "acc1": 0.463,
+     "acc1oct": 0.463,
+     "acc1All": 0.463,
+     "acc1octAll": 0.463,
+     "coverage": 1,
+     "perRegion": [
+      {
+       "bpm": 136,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0,
+       "n": 57
+      },
+      {
+       "bpm": 114,
+       "acc1": 0,
+       "acc1oct": 0,
+       "bpmErr": 22,
+       "n": 66
+      }
+     ],
+     "nChanges": 0,
+     "truthTransitions": 1,
+     "missed": 1,
+     "extra": 0,
+     "boundaryErrS": null,
+     "boundaryErrsS": [],
+     "ms": 189,
+     "segs": [
+      {
+       "t0": 0,
+       "t1": 62.9,
+       "bpm": 136.01,
+       "z": 8.1,
+       "hit": 0.51
+      }
+     ]
+    },
+    "dp": {
+     "beatF": 0.996,
+     "beatFOff": 0,
+     "beatP": 1,
+     "beatR": 0.992,
+     "beatMsMed": 3,
+     "beatMsP95": 4.1,
+     "worstMs": 4.2,
+     "bpmErr": 0,
+     "acc1": 1,
+     "acc1oct": 1,
+     "acc1All": 1,
+     "acc1octAll": 1,
+     "coverage": 1,
+     "perRegion": [
+      {
+       "bpm": 136,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0,
+       "n": 57
+      },
+      {
+       "bpm": 114,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0,
+       "n": 66
+      }
+     ],
+     "nChanges": 1,
+     "truthTransitions": 1,
+     "missed": 0,
+     "extra": 0,
+     "boundaryErrS": 0.01,
+     "boundaryErrsS": [
+      0.01
+     ],
+     "ms": 277,
+     "segs": [
+      {
+       "t0": 0,
+       "t1": 28.2,
+       "bpm": 136.01,
+       "z": 12.3,
+       "hit": 1
+      },
+      {
+       "t0": 28.2,
+       "t1": 62.9,
+       "bpm": 114,
+       "z": 10.6,
+       "hit": 0.97
+      }
+     ]
+    },
+    "ctf": {
+     "beatF": 0.996,
+     "beatFOff": 0,
+     "beatP": 1,
+     "beatR": 0.992,
+     "beatMsMed": 3,
+     "beatMsP95": 4.1,
+     "worstMs": 4.2,
+     "bpmErr": 0,
+     "acc1": 1,
+     "acc1oct": 1,
+     "acc1All": 1,
+     "acc1octAll": 1,
+     "coverage": 1,
+     "perRegion": [
+      {
+       "bpm": 136,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0,
+       "n": 57
+      },
+      {
+       "bpm": 114,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0,
+       "n": 66
+      }
+     ],
+     "nChanges": 1,
+     "truthTransitions": 1,
+     "missed": 0,
+     "extra": 0,
+     "boundaryErrS": 0.04,
+     "boundaryErrsS": [
+      0.04
+     ],
+     "ms": 224,
+     "segs": [
+      {
+       "t0": 0,
+       "t1": 28.3,
+       "bpm": 136.01,
+       "z": 12.3,
+       "hit": 1
+      },
+      {
+       "t0": 28.3,
+       "t1": 62.9,
+       "bpm": 114,
+       "z": 10.6,
+       "hit": 0.97
+      }
+     ]
+    },
+    "tempogram": {
+     "beatF": 0.98,
+     "beatFOff": 0,
+     "beatP": 0.984,
+     "beatR": 0.977,
+     "beatMsMed": 2.9,
+     "beatMsP95": 4,
+     "worstMs": 4.1,
+     "bpmErr": 0.36,
+     "acc1": 0.984,
+     "acc1oct": 0.984,
+     "acc1All": 0.984,
+     "acc1octAll": 0.984,
+     "coverage": 1,
+     "perRegion": [
+      {
+       "bpm": 136,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0,
+       "n": 57
+      },
+      {
+       "bpm": 114,
+       "acc1": 0.97,
+       "acc1oct": 0.97,
+       "bpmErr": 0.7,
+       "n": 66
+      }
+     ],
+     "nChanges": 1,
+     "truthTransitions": 1,
+     "missed": 0,
+     "extra": 0,
+     "boundaryErrS": 1.22,
+     "boundaryErrsS": [
+      1.22
+     ],
+     "ms": 204,
+     "segs": [
+      {
+       "t0": 0,
+       "t1": 29.5,
+       "bpm": 136.01,
+       "z": 12.2,
+       "hit": 0.97
+      },
+      {
+       "t0": 29.5,
+       "t1": 62.9,
+       "bpm": 114,
+       "z": 10.5,
+       "hit": 0.97
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "h2_ramp_down",
+   "kind": "ramp DOWN 140 to 120 over bars 9-16, drums throughout",
+   "dur": 45.5,
+   "evidenceMs": 139,
+   "results": {
+    "engine": {
+     "beatF": 0.995,
+     "beatFOff": 0,
+     "beatP": 1,
+     "beatR": 0.99,
+     "beatMsMed": 3.1,
+     "beatMsP95": 7.5,
+     "worstMs": 8.4,
+     "bpmErr": 0.44,
+     "acc1": 1,
+     "acc1oct": 1,
+     "acc1All": 0.989,
+     "acc1octAll": 0.989,
+     "coverage": 0.989,
+     "perRegion": [
+      {
+       "bpm": 140,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0.3,
+       "n": 27
+      },
+      {
+       "bpm": "140-120",
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0.8,
+       "n": 29
+      },
+      {
+       "bpm": 120,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0.2,
+       "n": 31
+      }
+     ],
+     "nChanges": 3,
+     "truthTransitions": 1,
+     "missed": 0,
+     "extra": 0,
+     "boundaryErrS": 0,
+     "boundaryErrsS": [
+      0
+     ],
+     "ms": 2020,
+     "variable": true,
+     "source": "dp-tracker"
+    },
+    "const": {
+     "beatF": 0.554,
+     "beatFOff": 0.175,
+     "beatP": 0.58,
+     "beatR": 0.531,
+     "beatMsMed": 4,
+     "beatMsP95": 65.6,
+     "worstMs": 69.2,
+     "bpmErr": 9.7,
+     "acc1": 0.432,
+     "acc1oct": 0.432,
+     "acc1All": 0.432,
+     "acc1octAll": 0.432,
+     "coverage": 1,
+     "perRegion": [
+      {
+       "bpm": 140,
+       "acc1": 0,
+       "acc1oct": 0,
+       "bpmErr": 19.9,
+       "n": 28
+      },
+      {
+       "bpm": "140-120",
+       "acc1": 0.24,
+       "acc1oct": 0.24,
+       "bpmErr": 10.1,
+       "n": 29
+      },
+      {
+       "bpm": 120,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0.1,
+       "n": 31
+      }
+     ],
+     "nChanges": 0,
+     "truthTransitions": 1,
+     "missed": 1,
+     "extra": 0,
+     "boundaryErrS": null,
+     "boundaryErrsS": [],
+     "ms": 140,
+     "segs": [
+      {
+       "t0": 0,
+       "t1": 45.4,
+       "bpm": 120.1,
+       "z": 6.1,
+       "hit": 0.49
+      }
+     ]
+    },
+    "dp": {
+     "beatF": 0.995,
+     "beatFOff": 0,
+     "beatP": 1,
+     "beatR": 0.99,
+     "beatMsMed": 2,
+     "beatMsP95": 27.3,
+     "worstMs": 55.1,
+     "bpmErr": 0.41,
+     "acc1": 1,
+     "acc1oct": 1,
+     "acc1All": 1,
+     "acc1octAll": 1,
+     "coverage": 1,
+     "perRegion": [
+      {
+       "bpm": 140,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0,
+       "n": 28
+      },
+      {
+       "bpm": "140-120",
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 1.2,
+       "n": 29
+      },
+      {
+       "bpm": 120,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0,
+       "n": 31
+      }
+     ],
+     "nChanges": 2,
+     "truthTransitions": 1,
+     "missed": 0,
+     "extra": 0,
+     "boundaryErrS": 0,
+     "boundaryErrsS": [
+      0
+     ],
+     "ms": 346,
+     "segs": [
+      {
+       "t0": 0,
+       "t1": 17.1,
+       "bpm": 140.02,
+       "z": 8.6,
+       "hit": 0.95
+      },
+      {
+       "ramp": true,
+       "t0": 17.1,
+       "t1": 25.1,
+       "bpm": "135.2->124.3",
+       "z": 19.1,
+       "hit": 1
+      },
+      {
+       "t0": 25.1,
+       "t1": 45.4,
+       "bpm": 120,
+       "z": 8.8,
+       "hit": 0.93
+      }
+     ]
+    },
+    "ctf": {
+     "beatF": 0.995,
+     "beatFOff": 0,
+     "beatP": 1,
+     "beatR": 0.99,
+     "beatMsMed": 1.6,
+     "beatMsP95": 17.1,
+     "worstMs": 55.1,
+     "bpmErr": 0.37,
+     "acc1": 1,
+     "acc1oct": 1,
+     "acc1All": 1,
+     "acc1octAll": 1,
+     "coverage": 1,
+     "perRegion": [
+      {
+       "bpm": 140,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0,
+       "n": 28
+      },
+      {
+       "bpm": "140-120",
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 1.1,
+       "n": 29
+      },
+      {
+       "bpm": 120,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0,
+       "n": 31
+      }
+     ],
+     "nChanges": 2,
+     "truthTransitions": 1,
+     "missed": 0,
+     "extra": 0,
+     "boundaryErrS": 0,
+     "boundaryErrsS": [
+      0
+     ],
+     "ms": 329,
+     "segs": [
+      {
+       "t0": 0,
+       "t1": 16.5,
+       "bpm": 139.96,
+       "z": 8.8,
+       "hit": 0.97
+      },
+      {
+       "ramp": true,
+       "t0": 16.5,
+       "t1": 25,
+       "bpm": "136.0->124.3",
+       "z": 21.6,
+       "hit": 1
+      },
+      {
+       "t0": 25,
+       "t1": 45.4,
+       "bpm": 120,
+       "z": 8.8,
+       "hit": 0.93
+      }
+     ]
+    },
+    "tempogram": {
+     "beatF": 0.857,
+     "beatFOff": 0.043,
+     "beatP": 0.871,
+     "beatR": 0.844,
+     "beatMsMed": 2,
+     "beatMsP95": 41,
+     "worstMs": 63.5,
+     "bpmErr": 2.15,
+     "acc1": 0.818,
+     "acc1oct": 0.818,
+     "acc1All": 0.818,
+     "acc1octAll": 0.818,
+     "coverage": 1,
+     "perRegion": [
+      {
+       "bpm": 140,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0,
+       "n": 28
+      },
+      {
+       "bpm": "140-120",
+       "acc1": 0.45,
+       "acc1oct": 0.45,
+       "bpmErr": 6.5,
+       "n": 29
+      },
+      {
+       "bpm": 120,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0,
+       "n": 31
+      }
+     ],
+     "nChanges": 1,
+     "truthTransitions": 1,
+     "missed": 0,
+     "extra": 0,
+     "boundaryErrS": 0,
+     "boundaryErrsS": [
+      0
+     ],
+     "ms": 151,
+     "segs": [
+      {
+       "t0": 0,
+       "t1": 17.5,
+       "bpm": 140.02,
+       "z": 8.5,
+       "hit": 0.93
+      },
+      {
+       "t0": 17.5,
+       "t1": 45.4,
+       "bpm": 119.99,
+       "z": 8.1,
+       "hit": 0.71
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "h2_aba_down",
+   "kind": "126 -> 108 -> 126 BPM (down, then back up), 12 bars each",
+   "dur": 73.4,
+   "evidenceMs": 220,
+   "results": {
+    "engine": {
+     "beatF": 0.997,
+     "beatFOff": 0,
+     "beatP": 1,
+     "beatR": 0.993,
+     "beatMsMed": 3.2,
+     "beatMsP95": 7.2,
+     "worstMs": 8,
+     "bpmErr": 0.17,
+     "acc1": 1,
+     "acc1oct": 1,
+     "acc1All": 0.993,
+     "acc1octAll": 0.993,
+     "coverage": 0.993,
+     "perRegion": [
+      {
+       "bpm": 126,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0.1,
+       "n": 45
+      },
+      {
+       "bpm": 108,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0.4,
+       "n": 54
+      },
+      {
+       "bpm": 126,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0,
+       "n": 44
+      }
+     ],
+     "nChanges": 2,
+     "truthTransitions": 2,
+     "missed": 0,
+     "extra": 0,
+     "boundaryErrS": 0,
+     "boundaryErrsS": [
+      0,
+      0
+     ],
+     "ms": 2425,
+     "variable": true,
+     "source": "dp-tracker"
+    },
+    "const": {
+     "beatF": 0.698,
+     "beatFOff": 0.054,
+     "beatP": 0.682,
+     "beatR": 0.715,
+     "beatMsMed": 3.5,
+     "beatMsP95": 4.4,
+     "worstMs": 4.5,
+     "bpmErr": 6.75,
+     "acc1": 0.625,
+     "acc1oct": 0.625,
+     "acc1All": 0.625,
+     "acc1octAll": 0.625,
+     "coverage": 1,
+     "perRegion": [
+      {
+       "bpm": 126,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0,
+       "n": 46
+      },
+      {
+       "bpm": 108,
+       "acc1": 0,
+       "acc1oct": 0,
+       "bpmErr": 18,
+       "n": 54
+      },
+      {
+       "bpm": 126,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0,
+       "n": 44
+      }
+     ],
+     "nChanges": 0,
+     "truthTransitions": 2,
+     "missed": 2,
+     "extra": 0,
+     "boundaryErrS": null,
+     "boundaryErrsS": [],
+     "ms": 221,
+     "segs": [
+      {
+       "t0": 0,
+       "t1": 73.3,
+       "bpm": 126,
+       "z": 11.3,
+       "hit": 0.67
+      }
+     ]
+    },
+    "dp": {
+     "beatF": 0.997,
+     "beatFOff": 0,
+     "beatP": 1,
+     "beatR": 0.993,
+     "beatMsMed": 1,
+     "beatMsP95": 6.3,
+     "worstMs": 7.6,
+     "bpmErr": 0.28,
+     "acc1": 0.986,
+     "acc1oct": 0.986,
+     "acc1All": 0.986,
+     "acc1octAll": 0.986,
+     "coverage": 1,
+     "perRegion": [
+      {
+       "bpm": 126,
+       "acc1": 0.98,
+       "acc1oct": 0.98,
+       "bpmErr": 0.4,
+       "n": 46
+      },
+      {
+       "bpm": 108,
+       "acc1": 0.98,
+       "acc1oct": 0.98,
+       "bpmErr": 0.3,
+       "n": 54
+      },
+      {
+       "bpm": 126,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0,
+       "n": 44
+      }
+     ],
+     "nChanges": 2,
+     "truthTransitions": 2,
+     "missed": 0,
+     "extra": 0,
+     "boundaryErrS": 0.27,
+     "boundaryErrsS": [
+      0.5,
+      0.04
+     ],
+     "ms": 365,
+     "segs": [
+      {
+       "t0": 0,
+       "t1": 22.4,
+       "bpm": 125.97,
+       "z": 10.4,
+       "hit": 1
+      },
+      {
+       "t0": 22.4,
+       "t1": 49.5,
+       "bpm": 108,
+       "z": 10.3,
+       "hit": 1
+      },
+      {
+       "t0": 49.5,
+       "t1": 73.3,
+       "bpm": 126.05,
+       "z": 10.2,
+       "hit": 0.94
+      }
+     ]
+    },
+    "ctf": {
+     "beatF": 0.997,
+     "beatFOff": 0,
+     "beatP": 1,
+     "beatR": 0.993,
+     "beatMsMed": 1.7,
+     "beatMsP95": 4.5,
+     "worstMs": 5.4,
+     "bpmErr": 0.15,
+     "acc1": 0.993,
+     "acc1oct": 0.993,
+     "acc1All": 0.993,
+     "acc1octAll": 0.993,
+     "coverage": 1,
+     "perRegion": [
+      {
+       "bpm": 126,
+       "acc1": 0.98,
+       "acc1oct": 0.98,
+       "bpmErr": 0.4,
+       "n": 46
+      },
+      {
+       "bpm": 108,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0,
+       "n": 54
+      },
+      {
+       "bpm": 126,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0,
+       "n": 44
+      }
+     ],
+     "nChanges": 2,
+     "truthTransitions": 2,
+     "missed": 0,
+     "extra": 0,
+     "boundaryErrS": 0.25,
+     "boundaryErrsS": [
+      0.47,
+      0.02
+     ],
+     "ms": 271,
+     "segs": [
+      {
+       "t0": 0,
+       "t1": 22.4,
+       "bpm": 125.97,
+       "z": 10.4,
+       "hit": 1
+      },
+      {
+       "t0": 22.4,
+       "t1": 49.5,
+       "bpm": 107.99,
+       "z": 10.3,
+       "hit": 1
+      },
+      {
+       "t0": 49.5,
+       "t1": 73.3,
+       "bpm": 126.03,
+       "z": 10.3,
+       "hit": 0.94
+      }
+     ]
+    },
+    "tempogram": {
+     "beatF": 0.99,
+     "beatFOff": 0,
+     "beatP": 0.993,
+     "beatR": 0.986,
+     "beatMsMed": 1.6,
+     "beatMsP95": 6.3,
+     "worstMs": 7.6,
+     "bpmErr": 0.28,
+     "acc1": 0.986,
+     "acc1oct": 0.986,
+     "acc1All": 0.986,
+     "acc1octAll": 0.986,
+     "coverage": 1,
+     "perRegion": [
+      {
+       "bpm": 126,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0,
+       "n": 46
+      },
+      {
+       "bpm": 108,
+       "acc1": 0.96,
+       "acc1oct": 0.96,
+       "bpmErr": 0.7,
+       "n": 54
+      },
+      {
+       "bpm": 126,
+       "acc1": 1,
+       "acc1oct": 1,
+       "bpmErr": 0,
+       "n": 44
+      }
+     ],
+     "nChanges": 2,
+     "truthTransitions": 2,
+     "missed": 0,
+     "extra": 0,
+     "boundaryErrS": 0.35,
+     "boundaryErrsS": [
+      0.61,
+      0.1
+     ],
+     "ms": 239,
+     "segs": [
+      {
+       "t0": 0,
+       "t1": 23.5,
+       "bpm": 125.97,
+       "z": 10.6,
+       "hit": 0.98
+      },
+      {
+       "t0": 23.5,
+       "t1": 49.4,
+       "bpm": 107.99,
+       "z": 10,
+       "hit": 1
+      },
+      {
+       "t0": 49.4,
+       "t1": 73.3,
+       "bpm": 126.05,
+       "z": 10.2,
+       "hit": 0.94
+      }
+     ]
+    }
+   }
+  }
+ ]
+}
