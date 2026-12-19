@@ -1,6 +1,7 @@
 Linda: audio measurement in WebAssembly, with its JavaScript bindings. Third-party code, unmodified.
 Version 0.1.0, measurements only (--measure-only). Licence: MIT OR Apache-2.0 (LICENSE in this folder). https://github.com/samanshaiza004/punks, folders crates/linda and crates/linda-wasm.
 Built by GitHub Actions from commit 46b335abc797a08ace2e3494bb00eb9f5be66674, artifact "linda-wasm" of https://github.com/samanshaiza004/punks/actions/runs/49636535399
+Linda has since moved to its own repository, https://github.com/Carnival-Science/Linda (2026-12-19, history kept; its docs/extraction.md says how). The Punks commit and build above stay valid: these files were not rebuilt.
 Copied byte for byte. SHA-256 (checked by tests/linda-levels.test.js):
 7209329e8c967a580c4d1e8861f4f8a13736f74b0470a6741efa0b9564abb2c0  linda_wasm.js
 a436a34d0844a1c40f887781bf67972e794ef2ef1438bf9d15e9bb3ccc2d3035  linda_wasm.d.ts

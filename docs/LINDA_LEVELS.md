@@ -2,7 +2,7 @@
 
 **Off by default.** Add `?linda=1` to the address to turn it on. Nothing changes for anyone who does not, except that the analysis worker's script is 9 kB larger.
 
-[Linda](https://github.com/samanshaiza004/punks/tree/main/docs/research/linda) is an audio measurement library in Rust, built here as WebAssembly (`src/linda/`, see its `SOURCE.txt`). The question is whether Teardown can use it in place of its own measurement code and get better numbers.
+[Linda](https://github.com/Carnival-Science/Linda) is an audio measurement library in Rust, built here as WebAssembly (`src/linda/`, see its `SOURCE.txt`). The question is whether Teardown can use it in place of its own measurement code and get better numbers.
 
 ## What it replaces, and what it does not
 
