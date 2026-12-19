@@ -46,3 +46,19 @@ Independent review before merge. No authorization to release private data.
 ## HANDOFF TO
 
 Benchmark reviewers should verify matching, origin handling and family separation before candidate evaluation. Reserve the sanity split until candidate settings are fixed.
+
+### Paired timbre rehearsal
+
+The two rehearsal pieces were rendered again at the pinned build with the same velocity, common envelope, peak normalization, timing and sample rate. Only integrated app notes are compared here. The synthetic piano adds stretched partials and frequency-dependent decay. Saw and triangle use up to 32 partials below 19 kHz. Distortion applies tanh at gain four to the saw before the envelope. The octave condition adds a real sine voice 12 semitones above each note and expands the reference accordingly.
+
+| Sound | Hits / authored | Extras | Precision | Recall | Pitch F1 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Original six-partial control | 250/252 | 169 | 59.7% | 99.2% | 74.5% |
+| Sine | 228/252 | 36 | 86.4% | 90.5% | 88.4% |
+| Triangle | 221/252 | 33 | 87.0% | 87.7% | 87.4% |
+| Synthetic piano | 252/252 | 69 | 78.5% | 100% | 88.0% |
+| Saw | 241/252 | 62 | 79.5% | 95.6% | 86.8% |
+| Distorted saw | 244/252 | 37 | 86.8% | 96.8% | 91.6% |
+| Genuine octave doubles | 372/504 | 91 | 80.3% | 73.8% | 76.9% |
+
+Timbre matters, but extras persist on sine and distortion reduced extras versus saw. The six-partial control appears particularly difficult. Avoid inferring a monotonic relationship or deleting octaves. The same 140 BPM reference returned 140 on sine, 91.3 on saw and 93.3 on distorted saw. Include timbre sensitivity in the timing investigation. These two known pieces cannot establish unseen performance.
