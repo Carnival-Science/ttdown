@@ -55,9 +55,33 @@ The SMF spec does not say what overlapping notes of one pitch mean, and players 
 
 * Importing into two DAWs and checking the result by ear and by eye: **manual, not done**.
 * The symbolic event contract (pitch bend, voice labels, provenance and correction state per event). Original timing and tempo-map exports exist for the transcribed parts (above); the drum parts are still quantized only.
-* The round trip is in the unit and product tests, not yet in the product benchmark (`bench/`) as a scored dimension.
-* Comparing exported notes against the reference audio (onset detection on the WAV) rather than against the internal events and the tracked beats.
+* ~~The round trip is in the unit and product tests, not yet in the product benchmark (`bench/`) as a scored dimension.~~ Done for the full-song package (next section). Not yet for the piano roll's original-timing and tempo-map files: the Version A records have no transcription, and the one transcribed fixture has no answer key in the benchmark's manifests.
+* Comparing exported notes against the answer key is now done (next section). Comparing them with onsets detected in the lined-up WAV, which would also work for recordings with no answer key, is not.
+* The quantized package writes straight 16ths and ignores the analysis' swing: on `swing100_Dmin` every hat plays a median 37.5 ms early (next section).
 * Real-music fixtures: everything here ran on the synthetic fixtures.
+
+## The round trip as a benchmark dimension (`npm run bench:midi`)
+
+`bench/midi-roundtrip.js` writes the full-song package for every Version A fixture (committed predictions, no browser), reads each file back with `tests/lib/smf.js`, and reports two things apart. It is reported, not gated, and the stored result is `bench/baselines/midi-roundtrip/version-a.*`.
+
+* **Fidelity:** the decoded notes against the internal events the writer was given, within 1 ms with equal pitch. On all 17 exportable fixtures every part matches exactly (15,757 notes, worst onset error 0 ms), and every file's tempo is the export grid's.
+* **Against the answer key:** the decoded notes as a DAW plays them next to the lined-up WAV (tick 0 is bar 1, at audio time `firstDown`), against the generated truth. Matching is one to one within 50 ms: as many pairs as possible, closer pairs first (`tests/bench-midi-roundtrip.test.js`, 17 checks, which fail on a sign flip, on a matcher that takes a true event twice, and on a closest-first greedy matcher). This error is the analysis' error, quantization and the grid's error together.
+* The three fixtures whose tempo moves (`drift_slow`, `drift_fast`, `tempo_change_step`) are refused by the export gate, so they are listed and not scored. Truth files are checked against their recorded SHA-256 first, and a changed one stops the run.
+
+| Part | fixtures | true events | P | R | F | lowest F | median signed ms | p95 abs ms |
+|---|---|---|---|---|---|---|---|---|
+| kick | 17 | 2012 | 0.907 | 0.943 | 0.925 | 0.419 (`meter_5_4`) | -1.0 | 4.2 |
+| snare or clap | 16 | 1446 | 0.972 | 0.967 | 0.970 | 0.784 (`meter_3_4`) | -1.0 | 5.1 |
+| hi-hats | 17 | 6702 | 0.997 | 0.672 | 0.802 | 0.507 (`halftime_breakdown`) | -1.2 | 37.6 |
+| 808 / bass, onset | 8 | 921 | 0.813 | 0.883 | 0.846 | 0.743 (`lead120_Amin`) | -0.8 | 4.4 |
+| 808 / bass, onset and pitch | 8 | 921 | 0.763 | 0.828 | 0.794 | 0.643 (`fast808_142`) | -0.8 | 4.5 |
+| hook, onset and pitch | 1 | 150 | 0.949 | 1.000 | 0.974 | 0.974 | -2.7 | 5.7 |
+
+What the numbers say, on synthetic audio only:
+
+* **Timing is good where the grid is right:** the median signed error of every part on every fixture is within 5 ms of the truth (most within 3 ms; `meter_3_4` -5.0, `dnb_174` -3.4), and pooled p95 is about 5 ms, with one exception. The exception is the hats of `swing100_Dmin`: the package quantizes to straight 16ths, so the swung hats play a median **37.5 ms early** (still within 50 ms, so F stays 1). That is a real loss in the file, not a scoring artefact.
+* **The losses are the analysis', not the writer's:** fidelity is exact everywhere. Hat recall (0.67) is the known hi-hat detection problem: on the time fixtures about 3 of the 8 hats in each bar are found. Kick and snare fall on `meter_3_4` and `meter_5_4` (the analysis reads 4/4 only), and the kick on `dnb_174` (read at 87 BPM). The bass is a 4-bar loop repeated, so a bass line that changes after bar 4 loses notes.
+* Chords are generated voicings, with nothing in the audio to compare, so they get fidelity only. Only `lead120_Amin` has a melody answer key.
 
 ## Per-part MIDI (beside the piano rolls and chords)
 

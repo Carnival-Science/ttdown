@@ -1,0 +1,2420 @@
+{
+ "version": 1,
+ "tolMs": 50,
+ "rows": [
+  {
+   "id": "pop127_Amaj",
+   "set": "songs",
+   "exportState": "needs-confirmation",
+   "exportReasons": [],
+   "status": "scored",
+   "bpm": 127.0018,
+   "firstDown": 0,
+   "parts": {
+    "kick": {
+     "file": "1 Kick - full song.mid",
+     "fidelity": {
+      "internal": 74,
+      "decoded": 74,
+      "matched": 74,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": {
+      "events": 74,
+      "beforeBar1": 0,
+      "afterAudio": 0,
+      "onset": {
+       "tp": 74,
+       "fp": 0,
+       "fn": 0,
+       "P": 1,
+       "R": 1,
+       "F": 1,
+       "medianSignedMs": -0.5,
+       "p95AbsMs": 1,
+       "worstAbsMs": 1
+      }
+     }
+    },
+    "snare": {
+     "file": "2 Snare or clap - full song.mid",
+     "fidelity": {
+      "internal": 111,
+      "decoded": 111,
+      "matched": 111,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": {
+      "events": 111,
+      "beforeBar1": 0,
+      "afterAudio": 0,
+      "onset": {
+       "tp": 111,
+       "fp": 0,
+       "fn": 0,
+       "P": 1,
+       "R": 1,
+       "F": 1,
+       "medianSignedMs": -0.5,
+       "p95AbsMs": 1,
+       "worstAbsMs": 1
+      }
+     }
+    },
+    "hats": {
+     "file": "3 Hi-hats - full song.mid",
+     "fidelity": {
+      "internal": 259,
+      "decoded": 259,
+      "matched": 259,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": {
+      "events": 296,
+      "beforeBar1": 0,
+      "afterAudio": 0,
+      "onset": {
+       "tp": 259,
+       "fp": 0,
+       "fn": 37,
+       "P": 1,
+       "R": 0.875,
+       "F": 0.933,
+       "medianSignedMs": -0.5,
+       "p95AbsMs": 1,
+       "worstAbsMs": 1
+      }
+     }
+    },
+    "bass": {
+     "file": "4 808 - full song.mid",
+     "fidelity": {
+      "internal": 102,
+      "decoded": 102,
+      "matched": 102,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": {
+      "events": 74,
+      "beforeBar1": 0,
+      "afterAudio": 0,
+      "onset": {
+       "tp": 74,
+       "fp": 28,
+       "fn": 0,
+       "P": 0.725,
+       "R": 1,
+       "F": 0.841,
+       "medianSignedMs": -0.5,
+       "p95AbsMs": 1,
+       "worstAbsMs": 1
+      },
+      "note": {
+       "tp": 74,
+       "fp": 28,
+       "fn": 0,
+       "P": 0.725,
+       "R": 1,
+       "F": 0.841,
+       "medianSignedMs": -0.5,
+       "p95AbsMs": 1,
+       "worstAbsMs": 1
+      }
+     }
+    },
+    "chords": {
+     "file": "5 Chords (suggested) - full song.mid",
+     "fidelity": {
+      "internal": 111,
+      "decoded": 111,
+      "matched": 111,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": null
+    },
+    "hook": {
+     "file": "6 Hook (rough) - full song.mid",
+     "fidelity": {
+      "internal": 194,
+      "decoded": 194,
+      "matched": 194,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": null
+    }
+   }
+  },
+  {
+   "id": "trap142_Fsmin",
+   "set": "songs",
+   "exportState": "needs-confirmation",
+   "exportReasons": [],
+   "status": "scored",
+   "bpm": 142.0096,
+   "firstDown": 0.002,
+   "parts": {
+    "kick": {
+     "file": "1 Kick - full song.mid",
+     "fidelity": {
+      "internal": 164,
+      "decoded": 164,
+      "matched": 164,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": {
+      "events": 123,
+      "beforeBar1": 0,
+      "afterAudio": 0,
+      "onset": {
+       "tp": 123,
+       "fp": 41,
+       "fn": 0,
+       "P": 0.75,
+       "R": 1,
+       "F": 0.857,
+       "medianSignedMs": -0.3,
+       "p95AbsMs": 2.3,
+       "worstAbsMs": 2.6
+      }
+     }
+    },
+    "snare": {
+     "file": "2 Snare or clap - full song.mid",
+     "fidelity": {
+      "internal": 41,
+      "decoded": 41,
+      "matched": 41,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": {
+      "events": 41,
+      "beforeBar1": 0,
+      "afterAudio": 0,
+      "onset": {
+       "tp": 41,
+       "fp": 0,
+       "fn": 0,
+       "P": 1,
+       "R": 1,
+       "F": 1,
+       "medianSignedMs": -0.3,
+       "p95AbsMs": 2.3,
+       "worstAbsMs": 2.6
+      }
+     }
+    },
+    "hats": {
+     "file": "3 Hi-hats - full song.mid",
+     "fidelity": {
+      "internal": 615,
+      "decoded": 615,
+      "matched": 615,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": {
+      "events": 656,
+      "beforeBar1": 0,
+      "afterAudio": 0,
+      "onset": {
+       "tp": 615,
+       "fp": 0,
+       "fn": 41,
+       "P": 1,
+       "R": 0.938,
+       "F": 0.968,
+       "medianSignedMs": -0.3,
+       "p95AbsMs": 2.4,
+       "worstAbsMs": 2.6
+      }
+     }
+    },
+    "bass": {
+     "file": "4 808 - full song.mid",
+     "fidelity": {
+      "internal": 164,
+      "decoded": 164,
+      "matched": 164,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": {
+      "events": 123,
+      "beforeBar1": 0,
+      "afterAudio": 0,
+      "onset": {
+       "tp": 123,
+       "fp": 41,
+       "fn": 0,
+       "P": 0.75,
+       "R": 1,
+       "F": 0.857,
+       "medianSignedMs": -0.3,
+       "p95AbsMs": 2.3,
+       "worstAbsMs": 2.6
+      },
+      "note": {
+       "tp": 113,
+       "fp": 51,
+       "fn": 10,
+       "P": 0.689,
+       "R": 0.919,
+       "F": 0.787,
+       "medianSignedMs": -0.3,
+       "p95AbsMs": 2.3,
+       "worstAbsMs": 2.6
+      }
+     }
+    },
+    "chords": {
+     "file": "5 Chords (suggested) - full song.mid",
+     "fidelity": {
+      "internal": 123,
+      "decoded": 123,
+      "matched": 123,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": null
+    },
+    "hook": {
+     "file": "6 Hook (rough) - full song.mid",
+     "fidelity": {
+      "internal": 192,
+      "decoded": 192,
+      "matched": 192,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": null
+    }
+   }
+  },
+  {
+   "id": "house124_Cmin",
+   "set": "songs",
+   "exportState": "needs-confirmation",
+   "exportReasons": [],
+   "status": "scored",
+   "bpm": 124.0064,
+   "firstDown": 0.001,
+   "parts": {
+    "kick": {
+     "file": "1 Kick - full song.mid",
+     "fidelity": {
+      "internal": 132,
+      "decoded": 132,
+      "matched": 132,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": {
+      "events": 144,
+      "beforeBar1": 0,
+      "afterAudio": 0,
+      "onset": {
+       "tp": 132,
+       "fp": 0,
+       "fn": 12,
+       "P": 1,
+       "R": 0.917,
+       "F": 0.957,
+       "medianSignedMs": -0.6,
+       "p95AbsMs": 2.1,
+       "worstAbsMs": 2.2
+      }
+     }
+    },
+    "snare": {
+     "file": "2 Snare or clap - full song.mid",
+     "fidelity": {
+      "internal": 66,
+      "decoded": 66,
+      "matched": 66,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": {
+      "events": 72,
+      "beforeBar1": 0,
+      "afterAudio": 0,
+      "onset": {
+       "tp": 66,
+       "fp": 0,
+       "fn": 6,
+       "P": 1,
+       "R": 0.917,
+       "F": 0.957,
+       "medianSignedMs": -0.7,
+       "p95AbsMs": 2.1,
+       "worstAbsMs": 2.2
+      }
+     }
+    },
+    "hats": {
+     "file": "3 Hi-hats - full song.mid",
+     "fidelity": {
+      "internal": 132,
+      "decoded": 132,
+      "matched": 132,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": {
+      "events": 144,
+      "beforeBar1": 0,
+      "afterAudio": 0,
+      "onset": {
+       "tp": 132,
+       "fp": 0,
+       "fn": 12,
+       "P": 1,
+       "R": 0.917,
+       "F": 0.957,
+       "medianSignedMs": -0.7,
+       "p95AbsMs": 2.1,
+       "worstAbsMs": 2.3
+      }
+     }
+    },
+    "bass": {
+     "file": "4 808 - full song.mid",
+     "fidelity": {
+      "internal": 132,
+      "decoded": 132,
+      "matched": 132,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": {
+      "events": 144,
+      "beforeBar1": 0,
+      "afterAudio": 0,
+      "onset": {
+       "tp": 132,
+       "fp": 0,
+       "fn": 12,
+       "P": 1,
+       "R": 0.917,
+       "F": 0.957,
+       "medianSignedMs": -0.6,
+       "p95AbsMs": 2.1,
+       "worstAbsMs": 2.2
+      },
+      "note": {
+       "tp": 132,
+       "fp": 0,
+       "fn": 12,
+       "P": 1,
+       "R": 0.917,
+       "F": 0.957,
+       "medianSignedMs": -0.6,
+       "p95AbsMs": 2.1,
+       "worstAbsMs": 2.2
+      }
+     }
+    },
+    "chords": {
+     "file": "5 Chords (suggested) - full song.mid",
+     "fidelity": {
+      "internal": 108,
+      "decoded": 108,
+      "matched": 108,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": null
+    },
+    "hook": {
+     "file": "6 Hook (rough) - full song.mid",
+     "fidelity": {
+      "internal": 162,
+      "decoded": 162,
+      "matched": 162,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": null
+    }
+   }
+  },
+  {
+   "id": "swing100_Dmin",
+   "set": "songs",
+   "exportState": "needs-confirmation",
+   "exportReasons": [],
+   "status": "scored",
+   "bpm": 100.0043,
+   "firstDown": 0,
+   "parts": {
+    "kick": {
+     "file": "1 Kick - full song.mid",
+     "fidelity": {
+      "internal": 58,
+      "decoded": 58,
+      "matched": 58,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": {
+      "events": 58,
+      "beforeBar1": 0,
+      "afterAudio": 0,
+      "onset": {
+       "tp": 58,
+       "fp": 0,
+       "fn": 0,
+       "P": 1,
+       "R": 1,
+       "F": 1,
+       "medianSignedMs": -1.5,
+       "p95AbsMs": 2.9,
+       "worstAbsMs": 3
+      }
+     }
+    },
+    "snare": {
+     "file": "2 Snare or clap - full song.mid",
+     "fidelity": {
+      "internal": 58,
+      "decoded": 58,
+      "matched": 58,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": {
+      "events": 58,
+      "beforeBar1": 0,
+      "afterAudio": 0,
+      "onset": {
+       "tp": 58,
+       "fp": 0,
+       "fn": 0,
+       "P": 1,
+       "R": 1,
+       "F": 1,
+       "medianSignedMs": -1.5,
+       "p95AbsMs": 2.9,
+       "worstAbsMs": 3
+      }
+     }
+    },
+    "hats": {
+     "file": "3 Hi-hats - full song.mid",
+     "fidelity": {
+      "internal": 464,
+      "decoded": 464,
+      "matched": 464,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": {
+      "events": 464,
+      "beforeBar1": 0,
+      "afterAudio": 0,
+      "onset": {
+       "tp": 464,
+       "fp": 0,
+       "fn": 0,
+       "P": 1,
+       "R": 1,
+       "F": 1,
+       "medianSignedMs": -37.5,
+       "p95AbsMs": 40.2,
+       "worstAbsMs": 40.5
+      }
+     }
+    },
+    "bass": {
+     "file": "4 808 - full song.mid",
+     "fidelity": {
+      "internal": 58,
+      "decoded": 58,
+      "matched": 58,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": {
+      "events": 58,
+      "beforeBar1": 0,
+      "afterAudio": 0,
+      "onset": {
+       "tp": 58,
+       "fp": 0,
+       "fn": 0,
+       "P": 1,
+       "R": 1,
+       "F": 1,
+       "medianSignedMs": -1.5,
+       "p95AbsMs": 2.9,
+       "worstAbsMs": 3
+      },
+      "note": {
+       "tp": 58,
+       "fp": 0,
+       "fn": 0,
+       "P": 1,
+       "R": 1,
+       "F": 1,
+       "medianSignedMs": -1.5,
+       "p95AbsMs": 2.9,
+       "worstAbsMs": 3
+      }
+     }
+    },
+    "chords": {
+     "file": "5 Chords (suggested) - full song.mid",
+     "fidelity": {
+      "internal": 87,
+      "decoded": 87,
+      "matched": 87,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": null
+    },
+    "hook": {
+     "file": "6 Hook (rough) - full song.mid",
+     "fidelity": {
+      "internal": 123,
+      "decoded": 123,
+      "matched": 123,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": null
+    }
+   }
+  },
+  {
+   "id": "lead120_Amin",
+   "set": "songs",
+   "exportState": "needs-confirmation",
+   "exportReasons": [],
+   "status": "scored",
+   "bpm": 119.9886,
+   "firstDown": -0.006,
+   "parts": {
+    "kick": {
+     "file": "1 Kick - full song.mid",
+     "fidelity": {
+      "internal": 99,
+      "decoded": 99,
+      "matched": 99,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": {
+      "events": 105,
+      "beforeBar1": 0,
+      "afterAudio": 0,
+      "onset": {
+       "tp": 99,
+       "fp": 0,
+       "fn": 6,
+       "P": 1,
+       "R": 0.943,
+       "F": 0.971,
+       "medianSignedMs": -2.9,
+       "p95AbsMs": 5.7,
+       "worstAbsMs": 6
+      }
+     }
+    },
+    "snare": {
+     "file": "2 Snare or clap - full song.mid",
+     "fidelity": {
+      "internal": 66,
+      "decoded": 66,
+      "matched": 66,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": {
+      "events": 70,
+      "beforeBar1": 0,
+      "afterAudio": 0,
+      "onset": {
+       "tp": 66,
+       "fp": 0,
+       "fn": 4,
+       "P": 1,
+       "R": 0.943,
+       "F": 0.971,
+       "medianSignedMs": -2.9,
+       "p95AbsMs": 5.7,
+       "worstAbsMs": 6
+      }
+     }
+    },
+    "hats": {
+     "file": "3 Hi-hats - full song.mid",
+     "fidelity": {
+      "internal": 231,
+      "decoded": 231,
+      "matched": 231,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": {
+      "events": 280,
+      "beforeBar1": 0,
+      "afterAudio": 0,
+      "onset": {
+       "tp": 231,
+       "fp": 0,
+       "fn": 49,
+       "P": 1,
+       "R": 0.825,
+       "F": 0.904,
+       "medianSignedMs": -2.9,
+       "p95AbsMs": 5.7,
+       "worstAbsMs": 6
+      }
+     }
+    },
+    "bass": {
+     "file": "4 808 - full song.mid",
+     "fidelity": {
+      "internal": 115,
+      "decoded": 115,
+      "matched": 115,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": {
+      "events": 87,
+      "beforeBar1": 0,
+      "afterAudio": 0,
+      "onset": {
+       "tp": 75,
+       "fp": 40,
+       "fn": 12,
+       "P": 0.652,
+       "R": 0.862,
+       "F": 0.743,
+       "medianSignedMs": -2.9,
+       "p95AbsMs": 5.8,
+       "worstAbsMs": 6
+      },
+      "note": {
+       "tp": 75,
+       "fp": 40,
+       "fn": 12,
+       "P": 0.652,
+       "R": 0.862,
+       "F": 0.743,
+       "medianSignedMs": -2.9,
+       "p95AbsMs": 5.8,
+       "worstAbsMs": 6
+      }
+     }
+    },
+    "chords": {
+     "file": "5 Chords (suggested) - full song.mid",
+     "fidelity": {
+      "internal": 105,
+      "decoded": 105,
+      "matched": 105,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": null
+    },
+    "hook": {
+     "file": "6 Hook (rough) - full song.mid",
+     "fidelity": {
+      "internal": 158,
+      "decoded": 158,
+      "matched": 158,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": {
+      "events": 150,
+      "beforeBar1": 0,
+      "afterAudio": 0,
+      "onset": {
+       "tp": 150,
+       "fp": 8,
+       "fn": 0,
+       "P": 0.949,
+       "R": 1,
+       "F": 0.974,
+       "medianSignedMs": -2.7,
+       "p95AbsMs": 5.7,
+       "worstAbsMs": 6
+      },
+      "note": {
+       "tp": 150,
+       "fp": 8,
+       "fn": 0,
+       "P": 0.949,
+       "R": 1,
+       "F": 0.974,
+       "medianSignedMs": -2.7,
+       "p95AbsMs": 5.7,
+       "worstAbsMs": 6
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "fast808_142",
+   "set": "songs",
+   "exportState": "needs-confirmation",
+   "exportReasons": [],
+   "status": "scored",
+   "bpm": 142.0096,
+   "firstDown": 0.002,
+   "parts": {
+    "kick": {
+     "file": "1 Kick - full song.mid",
+     "fidelity": {
+      "internal": 164,
+      "decoded": 164,
+      "matched": 164,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": {
+      "events": 164,
+      "beforeBar1": 0,
+      "afterAudio": 0,
+      "onset": {
+       "tp": 164,
+       "fp": 0,
+       "fn": 0,
+       "P": 1,
+       "R": 1,
+       "F": 1,
+       "medianSignedMs": -0.3,
+       "p95AbsMs": 2.3,
+       "worstAbsMs": 2.6
+      }
+     }
+    },
+    "snare": {
+     "file": "2 Snare or clap - full song.mid",
+     "fidelity": {
+      "internal": 41,
+      "decoded": 41,
+      "matched": 41,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": {
+      "events": 41,
+      "beforeBar1": 0,
+      "afterAudio": 0,
+      "onset": {
+       "tp": 41,
+       "fp": 0,
+       "fn": 0,
+       "P": 1,
+       "R": 1,
+       "F": 1,
+       "medianSignedMs": -0.3,
+       "p95AbsMs": 2.3,
+       "worstAbsMs": 2.6
+      }
+     }
+    },
+    "hats": {
+     "file": "3 Hi-hats - full song.mid",
+     "fidelity": {
+      "internal": 615,
+      "decoded": 615,
+      "matched": 615,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": {
+      "events": 656,
+      "beforeBar1": 0,
+      "afterAudio": 0,
+      "onset": {
+       "tp": 615,
+       "fp": 0,
+       "fn": 41,
+       "P": 1,
+       "R": 0.938,
+       "F": 0.968,
+       "medianSignedMs": -0.3,
+       "p95AbsMs": 2.4,
+       "worstAbsMs": 2.6
+      }
+     }
+    },
+    "bass": {
+     "file": "4 808 - full song.mid",
+     "fidelity": {
+      "internal": 226,
+      "decoded": 226,
+      "matched": 226,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": {
+      "events": 287,
+      "beforeBar1": 0,
+      "afterAudio": 0,
+      "onset": {
+       "tp": 205,
+       "fp": 21,
+       "fn": 82,
+       "P": 0.907,
+       "R": 0.714,
+       "F": 0.799,
+       "medianSignedMs": -0.3,
+       "p95AbsMs": 2.3,
+       "worstAbsMs": 2.6
+      },
+      "note": {
+       "tp": 165,
+       "fp": 61,
+       "fn": 122,
+       "P": 0.73,
+       "R": 0.575,
+       "F": 0.643,
+       "medianSignedMs": -0.3,
+       "p95AbsMs": 2.3,
+       "worstAbsMs": 2.6
+      }
+     }
+    },
+    "chords": {
+     "file": "5 Chords (suggested) - full song.mid",
+     "fidelity": {
+      "internal": 123,
+      "decoded": 123,
+      "matched": 123,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": null
+    },
+    "hook": {
+     "file": "6 Hook (rough) - full song.mid",
+     "fidelity": {
+      "internal": 192,
+      "decoded": 192,
+      "matched": 192,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": null
+    }
+   }
+  },
+  {
+   "id": "pop127_pad300",
+   "set": "songs",
+   "exportState": "needs-confirmation",
+   "exportReasons": [],
+   "status": "scored",
+   "bpm": 126.9995,
+   "firstDown": 0.299,
+   "parts": {
+    "kick": {
+     "file": "1 Kick - full song.mid",
+     "fidelity": {
+      "internal": 74,
+      "decoded": 74,
+      "matched": 74,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": {
+      "events": 74,
+      "beforeBar1": 0,
+      "afterAudio": 0,
+      "onset": {
+       "tp": 74,
+       "fp": 0,
+       "fn": 0,
+       "P": 1,
+       "R": 1,
+       "F": 1,
+       "medianSignedMs": -0.8,
+       "p95AbsMs": 1,
+       "worstAbsMs": 1
+      }
+     }
+    },
+    "snare": {
+     "file": "2 Snare or clap - full song.mid",
+     "fidelity": {
+      "internal": 111,
+      "decoded": 111,
+      "matched": 111,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": {
+      "events": 111,
+      "beforeBar1": 0,
+      "afterAudio": 0,
+      "onset": {
+       "tp": 111,
+       "fp": 0,
+       "fn": 0,
+       "P": 1,
+       "R": 1,
+       "F": 1,
+       "medianSignedMs": -0.8,
+       "p95AbsMs": 1,
+       "worstAbsMs": 1
+      }
+     }
+    },
+    "hats": {
+     "file": "3 Hi-hats - full song.mid",
+     "fidelity": {
+      "internal": 259,
+      "decoded": 259,
+      "matched": 259,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": {
+      "events": 296,
+      "beforeBar1": 0,
+      "afterAudio": 0,
+      "onset": {
+       "tp": 259,
+       "fp": 0,
+       "fn": 37,
+       "P": 1,
+       "R": 0.875,
+       "F": 0.933,
+       "medianSignedMs": -0.8,
+       "p95AbsMs": 1,
+       "worstAbsMs": 1
+      }
+     }
+    },
+    "bass": {
+     "file": "4 808 - full song.mid",
+     "fidelity": {
+      "internal": 102,
+      "decoded": 102,
+      "matched": 102,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": {
+      "events": 74,
+      "beforeBar1": 0,
+      "afterAudio": 0,
+      "onset": {
+       "tp": 74,
+       "fp": 28,
+       "fn": 0,
+       "P": 0.725,
+       "R": 1,
+       "F": 0.841,
+       "medianSignedMs": -0.8,
+       "p95AbsMs": 1,
+       "worstAbsMs": 1
+      },
+      "note": {
+       "tp": 74,
+       "fp": 28,
+       "fn": 0,
+       "P": 0.725,
+       "R": 1,
+       "F": 0.841,
+       "medianSignedMs": -0.8,
+       "p95AbsMs": 1,
+       "worstAbsMs": 1
+      }
+     }
+    },
+    "chords": {
+     "file": "5 Chords (suggested) - full song.mid",
+     "fidelity": {
+      "internal": 111,
+      "decoded": 111,
+      "matched": 111,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": null
+    },
+    "hook": {
+     "file": "6 Hook (rough) - full song.mid",
+     "fidelity": {
+      "internal": 203,
+      "decoded": 203,
+      "matched": 203,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": null
+    }
+   }
+  },
+  {
+   "id": "pop127_pad1200",
+   "set": "songs",
+   "exportState": "needs-confirmation",
+   "exportReasons": [],
+   "status": "scored",
+   "bpm": 126.9833,
+   "firstDown": -0.697,
+   "parts": {
+    "kick": {
+     "file": "1 Kick - full song.mid",
+     "fidelity": {
+      "internal": 111,
+      "decoded": 111,
+      "matched": 111,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": {
+      "events": 74,
+      "beforeBar1": 0,
+      "afterAudio": 0,
+      "onset": {
+       "tp": 72,
+       "fp": 39,
+       "fn": 2,
+       "P": 0.649,
+       "R": 0.973,
+       "F": 0.778,
+       "medianSignedMs": -2.6,
+       "p95AbsMs": 6.6,
+       "worstAbsMs": 7
+      }
+     }
+    },
+    "snare": {
+     "file": "2 Snare or clap - full song.mid",
+     "fidelity": {
+      "internal": 111,
+      "decoded": 111,
+      "matched": 111,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": {
+      "events": 111,
+      "beforeBar1": 0,
+      "afterAudio": 0,
+      "onset": {
+       "tp": 108,
+       "fp": 3,
+       "fn": 3,
+       "P": 0.973,
+       "R": 0.973,
+       "F": 0.973,
+       "medianSignedMs": -2.5,
+       "p95AbsMs": 6.5,
+       "worstAbsMs": 6.9
+      }
+     }
+    },
+    "hats": {
+     "file": "3 Hi-hats - full song.mid",
+     "fidelity": {
+      "internal": 259,
+      "decoded": 259,
+      "matched": 259,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": {
+      "events": 296,
+      "beforeBar1": 0,
+      "afterAudio": 0,
+      "onset": {
+       "tp": 252,
+       "fp": 7,
+       "fn": 44,
+       "P": 0.973,
+       "R": 0.851,
+       "F": 0.908,
+       "medianSignedMs": -2.5,
+       "p95AbsMs": 6.5,
+       "worstAbsMs": 7
+      }
+     }
+    },
+    "bass": {
+     "file": "4 808 - full song.mid",
+     "fidelity": {
+      "internal": 101,
+      "decoded": 101,
+      "matched": 101,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": {
+      "events": 74,
+      "beforeBar1": 0,
+      "afterAudio": 0,
+      "onset": {
+       "tp": 72,
+       "fp": 29,
+       "fn": 2,
+       "P": 0.713,
+       "R": 0.973,
+       "F": 0.823,
+       "medianSignedMs": -2.6,
+       "p95AbsMs": 6.6,
+       "worstAbsMs": 7
+      },
+      "note": {
+       "tp": 72,
+       "fp": 29,
+       "fn": 2,
+       "P": 0.713,
+       "R": 0.973,
+       "F": 0.823,
+       "medianSignedMs": -2.6,
+       "p95AbsMs": 6.6,
+       "worstAbsMs": 7
+      }
+     }
+    },
+    "chords": {
+     "file": "5 Chords (suggested) - full song.mid",
+     "fidelity": {
+      "internal": 111,
+      "decoded": 111,
+      "matched": 111,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": null
+    },
+    "hook": {
+     "file": "6 Hook (rough) - full song.mid",
+     "fidelity": {
+      "internal": 154,
+      "decoded": 154,
+      "matched": 154,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": null
+    }
+   }
+  },
+  {
+   "id": "leading_silence_2s",
+   "set": "time-fixtures",
+   "exportState": "needs-confirmation",
+   "exportReasons": [],
+   "status": "scored",
+   "bpm": 119.9846,
+   "firstDown": -0.006,
+   "parts": {
+    "kick": {
+     "file": "1 Kick - full song.mid",
+     "fidelity": {
+      "internal": 75,
+      "decoded": 75,
+      "matched": 75,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": {
+      "events": 72,
+      "beforeBar1": 0,
+      "afterAudio": 0,
+      "onset": {
+       "tp": 72,
+       "fp": 3,
+       "fn": 0,
+       "P": 0.96,
+       "R": 1,
+       "F": 0.98,
+       "medianSignedMs": -2.8,
+       "p95AbsMs": 5.5,
+       "worstAbsMs": 5.7
+      }
+     }
+    },
+    "snare": {
+     "file": "2 Snare or clap - full song.mid",
+     "fidelity": {
+      "internal": 50,
+      "decoded": 50,
+      "matched": 50,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": {
+      "events": 48,
+      "beforeBar1": 0,
+      "afterAudio": 0,
+      "onset": {
+       "tp": 48,
+       "fp": 2,
+       "fn": 0,
+       "P": 0.96,
+       "R": 1,
+       "F": 0.98,
+       "medianSignedMs": -2.7,
+       "p95AbsMs": 5.4,
+       "worstAbsMs": 5.7
+      }
+     }
+    },
+    "hats": {
+     "file": "3 Hi-hats - full song.mid",
+     "fidelity": {
+      "internal": 75,
+      "decoded": 75,
+      "matched": 75,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": {
+      "events": 192,
+      "beforeBar1": 0,
+      "afterAudio": 0,
+      "onset": {
+       "tp": 72,
+       "fp": 3,
+       "fn": 120,
+       "P": 0.96,
+       "R": 0.375,
+       "F": 0.539,
+       "medianSignedMs": -2.7,
+       "p95AbsMs": 5.5,
+       "worstAbsMs": 5.7
+      }
+     }
+    },
+    "bass": {
+     "file": "4 808 - full song.mid",
+     "fidelity": {
+      "internal": 81,
+      "decoded": 81,
+      "matched": 81,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": null
+    },
+    "chords": {
+     "file": "5 Chords (suggested) - full song.mid",
+     "fidelity": {
+      "internal": 72,
+      "decoded": 72,
+      "matched": 72,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": null
+    },
+    "hook": {
+     "file": "6 Hook (rough) - full song.mid",
+     "fidelity": {
+      "internal": 69,
+      "decoded": 69,
+      "matched": 69,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": null
+    }
+   }
+  },
+  {
+   "id": "pickup_1beat",
+   "set": "time-fixtures",
+   "exportState": "needs-confirmation",
+   "exportReasons": [],
+   "status": "scored",
+   "bpm": 119.9939,
+   "firstDown": 0.496,
+   "parts": {
+    "kick": {
+     "file": "1 Kick - full song.mid",
+     "fidelity": {
+      "internal": 72,
+      "decoded": 72,
+      "matched": 72,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": {
+      "events": 72,
+      "beforeBar1": 0,
+      "afterAudio": 0,
+      "onset": {
+       "tp": 72,
+       "fp": 0,
+       "fn": 0,
+       "P": 1,
+       "R": 1,
+       "F": 1,
+       "medianSignedMs": -2.8,
+       "p95AbsMs": 3.9,
+       "worstAbsMs": 4
+      }
+     }
+    },
+    "snare": {
+     "file": "2 Snare or clap - full song.mid",
+     "fidelity": {
+      "internal": 48,
+      "decoded": 48,
+      "matched": 48,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": {
+      "events": 48,
+      "beforeBar1": 1,
+      "afterAudio": 0,
+      "onset": {
+       "tp": 48,
+       "fp": 0,
+       "fn": 0,
+       "P": 1,
+       "R": 1,
+       "F": 1,
+       "medianSignedMs": -2.8,
+       "p95AbsMs": 3.9,
+       "worstAbsMs": 4
+      }
+     }
+    },
+    "hats": {
+     "file": "3 Hi-hats - full song.mid",
+     "fidelity": {
+      "internal": 72,
+      "decoded": 72,
+      "matched": 72,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": {
+      "events": 192,
+      "beforeBar1": 2,
+      "afterAudio": 0,
+      "onset": {
+       "tp": 72,
+       "fp": 0,
+       "fn": 120,
+       "P": 1,
+       "R": 0.375,
+       "F": 0.545,
+       "medianSignedMs": -2.8,
+       "p95AbsMs": 3.9,
+       "worstAbsMs": 4
+      }
+     }
+    },
+    "bass": {
+     "file": "4 808 - full song.mid",
+     "fidelity": {
+      "internal": 78,
+      "decoded": 78,
+      "matched": 78,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": null
+    },
+    "chords": {
+     "file": "5 Chords (suggested) - full song.mid",
+     "fidelity": {
+      "internal": 72,
+      "decoded": 72,
+      "matched": 72,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": null
+    },
+    "hook": {
+     "file": "6 Hook (rough) - full song.mid",
+     "fidelity": {
+      "internal": 66,
+      "decoded": 66,
+      "matched": 66,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": null
+    }
+   }
+  },
+  {
+   "id": "pickup_2beats_late",
+   "set": "time-fixtures",
+   "exportState": "needs-confirmation",
+   "exportReasons": [],
+   "status": "scored",
+   "bpm": 117.9976,
+   "firstDown": 0.181,
+   "parts": {
+    "kick": {
+     "file": "1 Kick - full song.mid",
+     "fidelity": {
+      "internal": 75,
+      "decoded": 75,
+      "matched": 75,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": {
+      "events": 72,
+      "beforeBar1": 0,
+      "afterAudio": 0,
+      "onset": {
+       "tp": 72,
+       "fp": 3,
+       "fn": 0,
+       "P": 0.96,
+       "R": 1,
+       "F": 0.98,
+       "medianSignedMs": -1.5,
+       "p95AbsMs": 2,
+       "worstAbsMs": 2
+      }
+     }
+    },
+    "snare": {
+     "file": "2 Snare or clap - full song.mid",
+     "fidelity": {
+      "internal": 50,
+      "decoded": 50,
+      "matched": 50,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": {
+      "events": 49,
+      "beforeBar1": 0,
+      "afterAudio": 0,
+      "onset": {
+       "tp": 49,
+       "fp": 1,
+       "fn": 0,
+       "P": 0.98,
+       "R": 1,
+       "F": 0.99,
+       "medianSignedMs": -1.5,
+       "p95AbsMs": 2,
+       "worstAbsMs": 2
+      }
+     }
+    },
+    "hats": {
+     "file": "3 Hi-hats - full song.mid",
+     "fidelity": {
+      "internal": 75,
+      "decoded": 75,
+      "matched": 75,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": {
+      "events": 196,
+      "beforeBar1": 0,
+      "afterAudio": 0,
+      "onset": {
+       "tp": 73,
+       "fp": 2,
+       "fn": 123,
+       "P": 0.973,
+       "R": 0.372,
+       "F": 0.539,
+       "medianSignedMs": -1.5,
+       "p95AbsMs": 2,
+       "worstAbsMs": 2
+      }
+     }
+    },
+    "bass": {
+     "file": "4 808 - full song.mid",
+     "fidelity": {
+      "internal": 81,
+      "decoded": 81,
+      "matched": 81,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": null
+    },
+    "chords": {
+     "file": "5 Chords (suggested) - full song.mid",
+     "fidelity": {
+      "internal": 72,
+      "decoded": 72,
+      "matched": 72,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": null
+    },
+    "hook": {
+     "file": "6 Hook (rough) - full song.mid",
+     "fidelity": {
+      "internal": 79,
+      "decoded": 79,
+      "matched": 79,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": null
+    }
+   }
+  },
+  {
+   "id": "halftime_140",
+   "set": "time-fixtures",
+   "exportState": "needs-confirmation",
+   "exportReasons": [],
+   "status": "scored",
+   "bpm": 140.0102,
+   "firstDown": 0.001,
+   "parts": {
+    "kick": {
+     "file": "1 Kick - full song.mid",
+     "fidelity": {
+      "internal": 50,
+      "decoded": 50,
+      "matched": 50,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": {
+      "events": 56,
+      "beforeBar1": 0,
+      "afterAudio": 0,
+      "onset": {
+       "tp": 50,
+       "fp": 0,
+       "fn": 6,
+       "P": 1,
+       "R": 0.893,
+       "F": 0.943,
+       "medianSignedMs": -0.6,
+       "p95AbsMs": 1.9,
+       "worstAbsMs": 2.1
+      }
+     }
+    },
+    "snare": {
+     "file": "2 Snare or clap - full song.mid",
+     "fidelity": {
+      "internal": 25,
+      "decoded": 25,
+      "matched": 25,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": {
+      "events": 28,
+      "beforeBar1": 0,
+      "afterAudio": 0,
+      "onset": {
+       "tp": 25,
+       "fp": 0,
+       "fn": 3,
+       "P": 1,
+       "R": 0.893,
+       "F": 0.943,
+       "medianSignedMs": -0.5,
+       "p95AbsMs": 1.9,
+       "worstAbsMs": 2.1
+      }
+     }
+    },
+    "hats": {
+     "file": "3 Hi-hats - full song.mid",
+     "fidelity": {
+      "internal": 125,
+      "decoded": 125,
+      "matched": 125,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": {
+      "events": 224,
+      "beforeBar1": 0,
+      "afterAudio": 0,
+      "onset": {
+       "tp": 125,
+       "fp": 0,
+       "fn": 99,
+       "P": 1,
+       "R": 0.558,
+       "F": 0.716,
+       "medianSignedMs": -0.5,
+       "p95AbsMs": 2,
+       "worstAbsMs": 2.1
+      }
+     }
+    },
+    "bass": {
+     "file": "4 808 - full song.mid",
+     "fidelity": {
+      "internal": 75,
+      "decoded": 75,
+      "matched": 75,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": null
+    },
+    "chords": {
+     "file": "5 Chords (suggested) - full song.mid",
+     "fidelity": {
+      "internal": 84,
+      "decoded": 84,
+      "matched": 84,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": null
+    },
+    "hook": {
+     "file": "6 Hook (rough) - full song.mid",
+     "fidelity": {
+      "internal": 98,
+      "decoded": 98,
+      "matched": 98,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": null
+    }
+   }
+  },
+  {
+   "id": "dnb_174",
+   "set": "time-fixtures",
+   "exportState": "needs-confirmation",
+   "exportReasons": [],
+   "status": "scored",
+   "bpm": 86.9955,
+   "firstDown": 1.03,
+   "parts": {
+    "kick": {
+     "file": "1 Kick - full song.mid",
+     "fidelity": {
+      "internal": 32,
+      "decoded": 32,
+      "matched": 32,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": {
+      "events": 78,
+      "beforeBar1": 2,
+      "afterAudio": 0,
+      "onset": {
+       "tp": 32,
+       "fp": 0,
+       "fn": 46,
+       "P": 1,
+       "R": 0.41,
+       "F": 0.582,
+       "medianSignedMs": -3.4,
+       "p95AbsMs": 4.4,
+       "worstAbsMs": 4.5
+      }
+     }
+    },
+    "snare": {
+     "file": "2 Snare or clap - full song.mid",
+     "fidelity": {
+      "internal": 64,
+      "decoded": 64,
+      "matched": 64,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": {
+      "events": 79,
+      "beforeBar1": 1,
+      "afterAudio": 0,
+      "onset": {
+       "tp": 64,
+       "fp": 0,
+       "fn": 15,
+       "P": 1,
+       "R": 0.81,
+       "F": 0.895,
+       "medianSignedMs": -3.4,
+       "p95AbsMs": 4.4,
+       "worstAbsMs": 4.5
+      }
+     }
+    },
+    "hats": {
+     "file": "3 Hi-hats - full song.mid",
+     "fidelity": {
+      "internal": 256,
+      "decoded": 256,
+      "matched": 256,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": {
+      "events": 314,
+      "beforeBar1": 6,
+      "afterAudio": 0,
+      "onset": {
+       "tp": 256,
+       "fp": 0,
+       "fn": 58,
+       "P": 1,
+       "R": 0.815,
+       "F": 0.898,
+       "medianSignedMs": -3.4,
+       "p95AbsMs": 4.4,
+       "worstAbsMs": 4.5
+      }
+     }
+    },
+    "bass": {
+     "file": "4 808 - full song.mid",
+     "fidelity": {
+      "internal": 64,
+      "decoded": 64,
+      "matched": 64,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": null
+    },
+    "chords": {
+     "file": "5 Chords (suggested) - full song.mid",
+     "fidelity": {
+      "internal": 60,
+      "decoded": 60,
+      "matched": 60,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": null
+    },
+    "hook": {
+     "file": "6 Hook (rough) - full song.mid",
+     "fidelity": {
+      "internal": 95,
+      "decoded": 95,
+      "matched": 95,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": null
+    }
+   }
+  },
+  {
+   "id": "drift_slow",
+   "set": "time-fixtures",
+   "exportState": "refused",
+   "exportReasons": [
+    "tempo-drift"
+   ],
+   "status": "refused"
+  },
+  {
+   "id": "drift_fast",
+   "set": "time-fixtures",
+   "exportState": "refused",
+   "exportReasons": [
+    "tempo-changes"
+   ],
+   "status": "refused"
+  },
+  {
+   "id": "tempo_change_step",
+   "set": "time-fixtures",
+   "exportState": "refused",
+   "exportReasons": [
+    "tempo-changes"
+   ],
+   "status": "refused"
+  },
+  {
+   "id": "halftime_breakdown",
+   "set": "time-fixtures",
+   "exportState": "needs-confirmation",
+   "exportReasons": [],
+   "status": "scored",
+   "bpm": 128.0148,
+   "firstDown": 0.003,
+   "parts": {
+    "kick": {
+     "file": "1 Kick - full song.mid",
+     "fidelity": {
+      "internal": 83,
+      "decoded": 83,
+      "matched": 83,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": {
+      "events": 92,
+      "beforeBar1": 0,
+      "afterAudio": 0,
+      "onset": {
+       "tp": 77,
+       "fp": 6,
+       "fn": 15,
+       "P": 0.928,
+       "R": 0.837,
+       "F": 0.88,
+       "medianSignedMs": 0.3,
+       "p95AbsMs": 3.8,
+       "worstAbsMs": 4
+      }
+     }
+    },
+    "snare": {
+     "file": "2 Snare or clap - full song.mid",
+     "fidelity": {
+      "internal": 50,
+      "decoded": 50,
+      "matched": 50,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": {
+      "events": 60,
+      "beforeBar1": 0,
+      "afterAudio": 0,
+      "onset": {
+       "tp": 48,
+       "fp": 2,
+       "fn": 12,
+       "P": 0.96,
+       "R": 0.8,
+       "F": 0.873,
+       "medianSignedMs": 0.4,
+       "p95AbsMs": 3.9,
+       "worstAbsMs": 4.1
+      }
+     }
+    },
+    "hats": {
+     "file": "3 Hi-hats - full song.mid",
+     "fidelity": {
+      "internal": 91,
+      "decoded": 91,
+      "matched": 91,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": {
+      "events": 256,
+      "beforeBar1": 0,
+      "afterAudio": 0,
+      "onset": {
+       "tp": 88,
+       "fp": 3,
+       "fn": 168,
+       "P": 0.967,
+       "R": 0.344,
+       "F": 0.507,
+       "medianSignedMs": -0.2,
+       "p95AbsMs": 3.8,
+       "worstAbsMs": 4.1
+      }
+     }
+    },
+    "bass": {
+     "file": "4 808 - full song.mid",
+     "fidelity": {
+      "internal": 132,
+      "decoded": 132,
+      "matched": 132,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": null
+    },
+    "chords": {
+     "file": "5 Chords (suggested) - full song.mid",
+     "fidelity": {
+      "internal": 108,
+      "decoded": 108,
+      "matched": 108,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": null
+    },
+    "hook": {
+     "file": "6 Hook (rough) - full song.mid",
+     "fidelity": {
+      "internal": 98,
+      "decoded": 98,
+      "matched": 98,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": null
+    }
+   }
+  },
+  {
+   "id": "meter_3_4",
+   "set": "time-fixtures",
+   "exportState": "needs-confirmation",
+   "exportReasons": [],
+   "status": "scored",
+   "bpm": 119.9902,
+   "firstDown": 0.993,
+   "parts": {
+    "kick": {
+     "file": "1 Kick - full song.mid",
+     "fidelity": {
+      "internal": 100,
+      "decoded": 100,
+      "matched": 100,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": {
+      "events": 35,
+      "beforeBar1": 1,
+      "afterAudio": 0,
+      "onset": {
+       "tp": 33,
+       "fp": 67,
+       "fn": 2,
+       "P": 0.33,
+       "R": 0.943,
+       "F": 0.489,
+       "medianSignedMs": -5,
+       "p95AbsMs": 6.8,
+       "worstAbsMs": 7
+      }
+     }
+    },
+    "snare": {
+     "file": "2 Snare or clap - full song.mid",
+     "fidelity": {
+      "internal": 100,
+      "decoded": 100,
+      "matched": 100,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": {
+      "events": 71,
+      "beforeBar1": 1,
+      "afterAudio": 0,
+      "onset": {
+       "tp": 67,
+       "fp": 33,
+       "fn": 4,
+       "P": 0.67,
+       "R": 0.944,
+       "F": 0.784,
+       "medianSignedMs": -5,
+       "p95AbsMs": 6.8,
+       "worstAbsMs": 7
+      }
+     }
+    },
+    "hats": {
+     "file": "3 Hi-hats - full song.mid",
+     "fidelity": {
+      "internal": 200,
+      "decoded": 200,
+      "matched": 200,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": {
+      "events": 212,
+      "beforeBar1": 4,
+      "afterAudio": 0,
+      "onset": {
+       "tp": 200,
+       "fp": 0,
+       "fn": 12,
+       "P": 1,
+       "R": 0.943,
+       "F": 0.971,
+       "medianSignedMs": -5,
+       "p95AbsMs": 6.8,
+       "worstAbsMs": 7
+      }
+     }
+    },
+    "bass": {
+     "file": "4 808 - full song.mid",
+     "fidelity": {
+      "internal": 100,
+      "decoded": 100,
+      "matched": 100,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": null
+    },
+    "chords": {
+     "file": "5 Chords (suggested) - full song.mid",
+     "fidelity": {
+      "internal": 81,
+      "decoded": 81,
+      "matched": 81,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": null
+    },
+    "hook": {
+     "file": "6 Hook (rough) - full song.mid",
+     "fidelity": {
+      "internal": 102,
+      "decoded": 102,
+      "matched": 102,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": null
+    }
+   }
+  },
+  {
+   "id": "meter_5_4",
+   "set": "time-fixtures",
+   "exportState": "needs-confirmation",
+   "exportReasons": [],
+   "status": "scored",
+   "bpm": 140.0042,
+   "firstDown": 0.856,
+   "parts": {
+    "kick": {
+     "file": "1 Kick - full song.mid",
+     "fidelity": {
+      "internal": 58,
+      "decoded": 58,
+      "matched": 58,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": {
+      "events": 47,
+      "beforeBar1": 1,
+      "afterAudio": 0,
+      "onset": {
+       "tp": 22,
+       "fp": 36,
+       "fn": 25,
+       "P": 0.379,
+       "R": 0.468,
+       "F": 0.419,
+       "medianSignedMs": -1.8,
+       "p95AbsMs": 2.5,
+       "worstAbsMs": 2.5
+      }
+     }
+    },
+    "snare": {
+     "file": null,
+     "internal": 0
+    },
+    "hats": {
+     "file": "3 Hi-hats - full song.mid",
+     "fidelity": {
+      "internal": 116,
+      "decoded": 116,
+      "matched": 116,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": {
+      "events": 236,
+      "beforeBar1": 4,
+      "afterAudio": 0,
+      "onset": {
+       "tp": 116,
+       "fp": 0,
+       "fn": 120,
+       "P": 1,
+       "R": 0.492,
+       "F": 0.659,
+       "medianSignedMs": -1.8,
+       "p95AbsMs": 2.5,
+       "worstAbsMs": 2.6
+      }
+     }
+    },
+    "bass": {
+     "file": "4 808 - full song.mid",
+     "fidelity": {
+      "internal": 130,
+      "decoded": 130,
+      "matched": 130,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": null
+    },
+    "chords": {
+     "file": "5 Chords (suggested) - full song.mid",
+     "fidelity": {
+      "internal": 90,
+      "decoded": 90,
+      "matched": 90,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": null
+    },
+    "hook": {
+     "file": "6 Hook (rough) - full song.mid",
+     "fidelity": {
+      "internal": 112,
+      "decoded": 112,
+      "matched": 112,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": null
+    }
+   }
+  },
+  {
+   "id": "long_7min",
+   "set": "time-fixtures",
+   "exportState": "needs-confirmation",
+   "exportReasons": [],
+   "status": "scored",
+   "bpm": 128.0023,
+   "firstDown": 0.003,
+   "parts": {
+    "kick": {
+     "file": "1 Kick - full song.mid",
+     "fidelity": {
+      "internal": 672,
+      "decoded": 672,
+      "matched": 672,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": {
+      "events": 672,
+      "beforeBar1": 0,
+      "afterAudio": 0,
+      "onset": {
+       "tp": 672,
+       "fp": 0,
+       "fn": 0,
+       "P": 1,
+       "R": 1,
+       "F": 1,
+       "medianSignedMs": -0.6,
+       "p95AbsMs": 3.8,
+       "worstAbsMs": 4.2
+      }
+     }
+    },
+    "snare": {
+     "file": "2 Snare or clap - full song.mid",
+     "fidelity": {
+      "internal": 448,
+      "decoded": 448,
+      "matched": 448,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": {
+      "events": 448,
+      "beforeBar1": 0,
+      "afterAudio": 0,
+      "onset": {
+       "tp": 448,
+       "fp": 0,
+       "fn": 0,
+       "P": 1,
+       "R": 1,
+       "F": 1,
+       "medianSignedMs": -0.6,
+       "p95AbsMs": 3.8,
+       "worstAbsMs": 4.2
+      }
+     }
+    },
+    "hats": {
+     "file": "3 Hi-hats - full song.mid",
+     "fidelity": {
+      "internal": 672,
+      "decoded": 672,
+      "matched": 672,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": {
+      "events": 1792,
+      "beforeBar1": 0,
+      "afterAudio": 0,
+      "onset": {
+       "tp": 672,
+       "fp": 0,
+       "fn": 1120,
+       "P": 1,
+       "R": 0.375,
+       "F": 0.545,
+       "medianSignedMs": -0.6,
+       "p95AbsMs": 3.8,
+       "worstAbsMs": 4.2
+      }
+     }
+    },
+    "bass": {
+     "file": "4 808 - full song.mid",
+     "fidelity": {
+      "internal": 896,
+      "decoded": 896,
+      "matched": 896,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": null
+    },
+    "chords": {
+     "file": "5 Chords (suggested) - full song.mid",
+     "fidelity": {
+      "internal": 672,
+      "decoded": 672,
+      "matched": 672,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": null
+    },
+    "hook": {
+     "file": "6 Hook (rough) - full song.mid",
+     "fidelity": {
+      "internal": 784,
+      "decoded": 784,
+      "matched": 784,
+      "worstOnsetMs": 0,
+      "unmatchedNoteOnOff": 0
+     },
+     "tempoMatchesGrid": true,
+     "truth": null
+    }
+   }
+  }
+ ]
+}
